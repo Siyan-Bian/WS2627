@@ -321,3 +321,146 @@
 | sich ansiedeln                       | 落地设立      | 企业在某地点建立经营或生产活动。                             | 可分反身动词；siedelt sich an – siedelte sich an – hat sich angesiedelt       |
 | erwirtschaften                       | 创造经济产出    | 通过经济活动获得收入、产出或其他经济成果。                        | 动词；erwirtschaftet – erwirtschaftete – hat erwirtschaftet               |
 | sich spezialisieren                  | 专业化       | 把活动集中于某类产品、服务或生产环节。                          | 反身动词；spezialisiert sich – spezialisierte sich – hat sich spezialisiert |
+
+# 人口地理
+
+| 单词 | 中文 | 解释 | 词形与用法 |
+| --- | --- | --- | --- |
+| die Bevölkerungsgeographie | 人口地理学 | 研究人口数量、构成、分布和迁移的空间差异及其变化。 | 通常无复数 |
+| die Bevölkerung | 人口 | 一定地区和时点所统计的人群，数量和构成需依据明确统计口径。 | 复数：Bevölkerungen |
+| die Weltbevölkerung | 世界人口 | 全球人口的总和，具体数值随时间变化。 | 通常单数 |
+| die Bevölkerungsentwicklung | 人口发展变化 | 一定地区人口数量和构成随时间的变化，受出生、死亡和迁移共同影响。 | 复数：Bevölkerungsentwicklungen |
+| die Bevölkerungsverteilung | 人口分布 | 人口在不同地区和空间单元中的分布状况。 | 复数：Bevölkerungsverteilungen |
+| die Bevölkerungsstruktur | 人口结构 | 人口按年龄、性别、家庭状况等特征形成的构成。 | 复数：Bevölkerungsstrukturen |
+| die Bevölkerungsdichte | 人口密度 | 某地区人口数与面积之比，不能单凭平均值判断内部聚居格局。 | 复数：Bevölkerungsdichten；常用单位：人/km² |
+| das Bevölkerungswachstum | 人口增长 | 人口总量增加的过程，须同时考虑自然增长和迁移余额。 | 通常无复数 |
+| der Bevölkerungsrückgang | 人口减少 | 一定时期内人口总量下降的现象。 | 复数：Bevölkerungsrückgänge |
+| der Geburtenrückgang | 出生减少 | 出生人数或相应出生指标下降，需明确具体统计量。 | 复数：Geburtenrückgänge |
+| der Einwohner | 居民 | 居住在某地区、按规定口径计入人口统计的人。 | 复数：Einwohner；阴性：die Einwohnerin |
+| der Zensus | 人口普查 | 以规定时点为参照，统计人口及相关特征的调查。 | 复数：Zensus |
+| die Altersstruktur | 年龄结构 | 人口在不同年龄或年龄组之间的构成。 | 复数：Altersstrukturen |
+| der Altersaufbau | 年龄构成 | 不同年龄人口的数量分布，常与性别一起绘制成人口结构图。 | 通常单数 |
+| die Altersgruppe | 年龄组 | 按照年龄界限划分的人群，比较指标时需统一分组口径。 | 复数：Altersgruppen |
+| der Familienstand | 婚姻状况 | 按未婚、已婚、离婚、丧偶等类别描述个人婚姻状态。 | 通常单数 |
+| ledig | 未婚的 | 婚姻状况中的未婚类别，不等于所有目前没有伴侣的人。 | 形容词 |
+| verheiratet | 已婚的 | 婚姻状况中的已婚类别。 | 形容词 |
+| geschieden | 离婚的 | 婚姻关系已经离婚终止的状态。 | 形容词；分词形式 |
+| verwitwet | 丧偶的 | 配偶死亡后的婚姻状态类别。 | 形容词；分词形式 |
+| der Babyboom | 生育高峰 | 某一时期出生人数明显增多的现象，其年龄群体会影响后续人口结构。 | 复数：Babybooms |
+| der Babyboomer | 生育高峰世代成员 | 出生于生育高峰时期的人，群体进入老年会改变年龄结构。 | 复数：Babyboomer；阴性：die Babyboomerin |
+| die Lebenserwartung | 预期寿命 | 按一定死亡水平估计的平均生存年数，并非对每个人寿命的确定预测。 | 复数：Lebenserwartungen |
+| die natürliche Bevölkerungsentwicklung | 人口自然变动 | 由出生和死亡造成的人口变化，不包括迁移。 | 复数：natürliche Bevölkerungsentwicklungen |
+| die demographische Grundgleichung | 人口平衡方程 | 期末人口等于期初人口加出生、减死亡、加迁入、减迁出。 | 复数：demographische Grundgleichungen；公式：P₂ = P₁ + B − D + Z − A |
+| die Geburt | 出生 | 新增生命的发生，人口自然变动统计通常使用活产数。 | 复数：Geburten |
+| der Sterbefall | 死亡事件 | 统计期内一人的死亡，作为人口平衡方程中的减少项。 | 复数：Sterbefälle |
+| die Lebendgeburt | 活产 | 婴儿出生后显示生命迹象的出生事件，用于出生和生育指标计算。 | 复数：Lebendgeburten |
+| der Lebendgeborene | 活产婴儿 | 以活产方式出生并计入相关统计的婴儿。 | 名词化分词；复数：Lebendgeborene；阴性：die Lebendgeborene |
+| die rohe Geburtenrate | 粗出生率 | 统计期内活产数与平均人口数之比，通常按每千人表示。 | 复数：rohe Geburtenraten；常用单位：‰/年 |
+| die Geburtenziffer | 出生指标或出生率 | 反映出生水平的统计指标统称，须区分粗出生率与总和生育率等口径。 | 复数：Geburtenziffern |
+| die Gesamtfruchtbarkeitsrate | 总和生育率 | 按某时期各年龄生育率保持不变的假设，推算一名妇女一生平均生育的子女数。 | 复数：Gesamtfruchtbarkeitsraten；缩写：TFR；单位：子女数/妇女 |
+| die zusammengefasste Geburtenziffer | 总和生育率 | 总和生育率的另一德语名称，不是某时期实际完成生育妇女的平均子女数。 | 复数：zusammengefasste Geburtenziffern；缩写：TFR |
+| die altersspezifische Fruchtbarkeitsrate | 年龄别生育率 | 某年龄组妇女生育的活产数与该年龄组妇女人数之比。 | 复数：altersspezifische Fruchtbarkeitsraten；缩写：ASFR；常按每千名妇女表示 |
+| die Fertilität | 生育水平 | 人口实际生育行为及其统计水平，不等同于生物学上的生育能力。 | 通常无复数 |
+| das reproduktionsfähige Alter | 生育年龄 | 人口统计分析中用于研究生育的年龄范围，具体界限须按资料口径说明。 | 通常单数 |
+| das Bestandserhaltungsniveau | 世代更替水平 | 在一定死亡水平下，使下一代数量能够替代上一代的生育水平。 | 通常单数；低死亡水平下 TFR 常约为 2.1，不能据此断言人口立即停止增长 |
+| die rohe Sterberate | 粗死亡率 | 统计期内死亡人数与平均人口数之比，会受到年龄结构影响。 | 复数：rohe Sterberaten；缩写：CDR；常用单位：‰/年 |
+| die Sterblichkeit | 死亡水平 | 人口中死亡发生的程度，评价时应考虑年龄结构和具体指标。 | 通常无复数 |
+| das Geburtendefizit | 出生赤字 | 死亡人数多于出生人数的情况，意味着自然人口变动为负。 | 复数：Geburtendefizite |
+| der natürliche Saldo | 自然增长余额 | 统计期内出生人数减去死亡人数，可为正、零或负。 | 复数：natürliche Salden |
+| die Zuwachsrate | 增长率 | 一定时期内人口增加量相对于人口基数的比例；应注明是否只计算自然增长。 | 复数：Zuwachsraten |
+| der demographische Übergang | 人口转变 | 出生率和死亡率由较高水平向较低水平转变的历史过程及其阶段模型。 | 复数：demographische Übergänge |
+| die prätransformative Phase | 转变前阶段 | 模型中出生率和死亡率均较高，人口增长较小且可能波动的阶段。 | 复数：prätransformative Phasen |
+| die frühtransformative Phase | 转变早期 | 模型中死亡率先下降、出生率仍较高，人口增长加快的阶段。 | 复数：frühtransformative Phasen |
+| die mitteltransformative Phase | 转变中期 | 模型中死亡率继续下降、出生率也开始明显下降，增长率经过高点后回落。 | 复数：mitteltransformative Phasen |
+| die spättransformative Phase | 转变后期 | 模型中出生率继续降低、死亡率趋稳，人口增速下降的阶段。 | 复数：spättransformative Phasen |
+| die posttransformative Phase | 转变后阶段 | 模型中出生率和死亡率均处于较低水平，增长率接近零的阶段。 | 复数：posttransformative Phasen |
+| der demographische Umsatz | 人口自然更替量 | 本讲强调出生和死亡引起的人口更替规模，不能与二者之差的自然增长混淆。 | 通常单数 |
+| die Seuche | 大规模流行病 | 在人口中广泛传播、可能造成死亡人数增加的疾病暴发。 | 复数：Seuchen |
+| die Ernährung | 营养与食物供给 | 食物获取和营养条件，可影响死亡水平和健康状况。 | 通常无复数 |
+| die Hygiene | 卫生 | 环境和生活中的卫生条件，改善卫生是讲义解释死亡率下降的因素之一。 | 通常无复数 |
+| der Wertewandel | 价值观变迁 | 人们对家庭、性别角色和生活目标等的看法随时间变化。 | 通常无复数 |
+| der Erklärungswert | 解释力 | 模型或理论能够说明过程为何发生的程度，不等同于描述曲线的能力。 | 通常单数 |
+| idealtypisch | 理想类型化的 | 通过简化和突出特征建立分析模型，不代表现实均按同一路径发展。 | 形容词 |
+| der demographische Wandel | 人口结构变迁 | 人口规模、年龄、构成和家庭生活形式等长期变化的总体过程。 | 通常单数 |
+| die zweite demographische Transformation | 第二次人口转变 | 与低生育、家庭形成方式和价值观变化等相联系的进一步人口转变。 | 通常单数 |
+| die Schrumpfung | 收缩 | 本章主要指人口规模缩减，可能与低生育和人口外迁共同相关。 | 复数：Schrumpfungen |
+| die Alterung | 老龄化 | 人口中老年群体的相对比重增大、年龄构成发生变化的过程。 | 通常无复数 |
+| die Heterogenisierung | 异质化 | 人口在来源、文化或社会特征等方面变得更加多样。 | 通常无复数 |
+| die Pluralisierung | 多元化 | 人口构成与生活形式的多样性增加。 | 通常无复数 |
+| die Singularisierung | 独居化 | 单人生活和单人家庭的重要性增加，通常伴随家庭规模缩小。 | 通常无复数 |
+| die Bevölkerungsvorausberechnung | 人口推算 | 在生育、死亡和迁移等假设下计算未来人口，不等于必然发生的结果。 | 复数：Bevölkerungsvorausberechnungen |
+| der Altenquotient | 老年抚养比 | 老年人口与劳动年龄人口之比；分子、分母的年龄界限须保持一致。 | 复数：Altenquotienten；本讲口径：65 岁及以上人数 ÷ 18–64 岁人数 |
+| das Erwerbsalter | 劳动年龄 | 统计上用于界定潜在劳动人口的年龄段，不表示其中每个人都实际就业。 | 通常单数 |
+| das Ruhestandsalter | 退休年龄段 | 人口分析中与退出劳动活动相关的年龄阶段，不等同于每人的实际退休时间。 | 通常单数 |
+| die Hochbetagten | 高龄老人 | 老年人口中年龄更高的群体，具体界限需查看图表或资料说明。 | 复数；名词化形容词 |
+| der Ausländeranteil | 外国籍人口比例 | 未持所研究国家国籍的人占当地人口的比例，不等同于所有有移民经历的人口。 | 通常单数；常用单位：% |
+| die Bevölkerung mit Einwanderungsgeschichte | 有移民史的人口 | 按资料规定的本人及父母移民经历划分的统计人群，不能仅凭国籍判断。 | 集合名词词组；统计定义须与资料口径一致 |
+| der Haushalt | 住户或家庭户 | 共同居住并按统计口径组织生活的单位，可只有一个人，不等同于亲属家庭。 | 复数：Haushalte |
+| die Haushaltsgröße | 户规模 | 一户包含的人数，用于分析人口生活安排的变化。 | 复数：Haushaltsgrößen |
+| der Einpersonenhaushalt | 单人户 | 只有一名成员的住户，不必然意味着没有伴侣或社会联系。 | 复数：Einpersonenhaushalte |
+| die Haushaltsstruktur | 家庭户结构 | 住户按人数、类型等特征形成的构成。 | 复数：Haushaltsstrukturen |
+| der Fachkräftemangel | 专业劳动力短缺 | 具备特定技能或资格的劳动者供给不足。 | 通常无复数 |
+| die Barrierefreiheit | 无障碍性 | 设施、住房和服务等可被不同身体条件的人方便使用的程度。 | 通常无复数 |
+| der Pflegeplatz | 护理床位或照护名额 | 能够提供专业照护服务的接收位置。 | 复数：Pflegeplätze |
+| die Kinderbetreuung | 儿童照护 | 为儿童提供日常照料的服务，其需求随人口和家庭结构变化。 | 通常无复数 |
+| das Sozialsystem | 社会保障体系 | 提供养老、照护及其他社会支持的制度体系。 | 复数：Sozialsysteme |
+| die Wohnungswirtschaft | 住房产业 | 涉及住房建设、经营和管理的经济活动领域。 | 通常无复数 |
+| die Bevölkerungsmobilität | 人口流动性 | 人口发生位置变化的总体概念，讲义区分空间流动与社会流动。 | 通常无复数 |
+| die räumliche Mobilität | 空间流动 | 人在不同地点之间移动的现象，包括迁居和不改变住所的循环移动。 | 通常无复数 |
+| die soziale Mobilität | 社会流动 | 个人或群体社会位置发生变化，可表现为上升、下降或同层级转换。 | 通常无复数 |
+| die Migration | 迁移 | 通常涉及常住地改变并跨越一定行政边界的人口空间移动。 | 复数：Migrationen |
+| die Wanderung | 人口迁居 | 本章中与 Migration 近义，指伴随住所地点改变的人口移动。 | 复数：Wanderungen |
+| die Wohnsitzverlagerung | 住所迁移 | 个人主要居住地点从一个位置移到另一个位置。 | 复数：Wohnsitzverlagerungen |
+| die Zirkulation | 循环流动 | 不伴随住所迁移的反复空间移动，如通勤和往返访问。 | 复数：Zirkulationen |
+| die internationale Migration | 国际迁移 | 跨越国界并改变常住地的迁移。 | 复数：internationale Migrationen |
+| die Binnenmigration | 国内迁移 | 在同一国家内部改变居住地点的迁移。 | 通常无复数 |
+| die interregionale Wanderung | 跨区域迁移 | 从一个地区迁往另一个地区，需先明确地区边界。 | 复数：interregionale Wanderungen |
+| die intraregionale Wanderung | 区域内迁移 | 在同一地区内部不同地点之间发生的迁居。 | 复数：intraregionale Wanderungen |
+| die interurbane Wanderung | 城市间迁移 | 在不同城市之间改变居住地点。 | 复数：interurbane Wanderungen |
+| die intraurbane Wanderung | 城市内迁移 | 在同一城市内部迁居。 | 复数：intraurbane Wanderungen |
+| die Land-Stadt-Wanderung | 乡城迁移 | 人口由农村地区迁向城市。 | 复数：Land-Stadt-Wanderungen |
+| die Suburbanisierung | 郊区化 | 人口或活动从城市核心区向城市周边地区转移。 | 通常无复数 |
+| die Exurbanisierung | 远郊化 | 人口或城市相关居住活动进一步向较远外围地区转移。 | 通常无复数 |
+| die Arbeitsmobilität | 劳动相关流动 | 因工作产生的空间移动，图示包括通勤和出差等。 | 通常无复数 |
+| der Berufspendler | 通勤者 | 在住所与工作地点之间经常往返、通常不因此改变住所的人。 | 复数：Berufspendler；阴性：die Berufspendlerin |
+| die Distanz | 距离 | 迁移地点之间的间隔，本章既涉及空间距离，也涉及社会和信息距离。 | 复数：Distanzen |
+| das Distanzmodell | 距离模型 | 用地点间距离等因素解释迁移频率的模型。 | 复数：Distanzmodelle |
+| das Gravitationsmodell | 引力模型 | 用地区规模和距离等解释两地之间人口流动强度的模型。 | 复数：Gravitationsmodelle |
+| das Push-Pull-Modell | 推拉模型 | 从原居地的推动条件与目的地的吸引条件解释迁移。 | 复数：Push-Pull-Modelle |
+| der Push-Faktor | 推力因素 | 使人倾向离开原居地的条件，如失业、战争或迫害。 | 复数：Push-Faktoren |
+| der Pull-Faktor | 拉力因素 | 吸引人前往目的地的条件，如工作机会、较高工资或家庭团聚。 | 复数：Pull-Faktoren |
+| das Herkunftsgebiet | 原居地 | 迁移者出发前生活的地区，与迁入目的地区相对。 | 复数：Herkunftsgebiete |
+| das Abwanderungsgebiet | 人口迁出地区 | 在所研究流动中作为人口外迁来源的地区。 | 复数：Abwanderungsgebiete |
+| das Wanderungsverhalten | 迁移行为 | 个人是否迁移、何时迁移以及选择何地等行动。 | 通常无复数 |
+| das verhaltensorientierte Modell | 行为导向模型 | 强调个人对地方条件的感知、解释与评价如何影响迁移决定。 | 复数：verhaltensorientierte Modelle |
+| das Constraints-Modell | 约束模型 | 同时考虑主观判断与金钱、时间等外部限制对迁移的影响。 | 复数：Constraints-Modelle；constraints 为英语 |
+| der Handlungsspielraum | 行动空间 | 在资源、制度及其他约束下，个人实际能够选择和实施行动的范围。 | 复数：Handlungsspielräume |
+| die Theorie der dualen Arbeitsmärkte | 双重劳动力市场理论 | 从劳动力市场内部不同部门或岗位结构解释迁移需求与机会。 | 固定理论名称 |
+| das Migrationsnetzwerk | 迁移网络 | 迁移者及相关个人通过关系提供信息、资源和支持的网络。 | 复数：Migrationsnetzwerke |
+| das Migrationssystem | 迁移系统 | 多个地区通过持续人口流动及社会经济联系构成的整体。 | 复数：Migrationssysteme |
+| die Translokalität | 跨地方性 | 至少两个地方通过迁移及持续的人际、经济、文化等联系被连接起来。 | 通常无复数 |
+| die Multilokalität | 多地生活 | 一个人或家庭的生活安排分布在多个地点的状况。 | 通常无复数 |
+| die Verknüpfung | 联结 | 地方或主体通过关系、交换和往来形成的联系。 | 复数：Verknüpfungen |
+| die Unterstützung | 支持 | 通过信息、资金或其他帮助降低迁移和异地生活的困难。 | 复数：Unterstützungen |
+| die Unterbeschäftigung | 就业不足 | 劳动者的工作机会或工时不足，可能形成迁出的经济动因。 | 通常无复数 |
+| die Arbeitskräftenachfrage | 劳动力需求 | 企业或地区对劳动者的需求，可能吸引人口迁入。 | 通常无复数 |
+| die Familienzusammenführung | 家庭团聚 | 因与家属共同生活而发生的迁移，不等同于以就业为主要目的的迁移。 | 复数：Familienzusammenführungen |
+| die Verfolgung | 迫害 | 因政治等原因遭受压迫和威胁，可成为被迫迁移的原因。 | 此义通常无复数 |
+| die Flucht | 逃离或避难迁移 | 因暴力、迫害、危险等因素被迫离开原居地的流动。 | 复数：Fluchten |
+| die Vertreibung | 驱逐流离 | 人口被迫离开原居地的过程，不必然跨越国界。 | 复数：Vertreibungen |
+| die Zuwanderung | 迁入 | 人口从所考察地区之外进入该地区并改变常住地。 | 复数：Zuwanderungen |
+| die Abwanderung | 迁出 | 人口离开所考察地区，到其他地区居住。 | 复数：Abwanderungen |
+| der Zuzug | 迁入事件 | 人口统计中某人迁入指定地区的一次事件。 | 复数：Zuzüge |
+| der Fortzug | 迁出事件 | 人口统计中某人迁出指定地区的一次事件。 | 复数：Fortzüge |
+| die Bruttowanderung | 迁移总量 | 统计期内迁入与迁出之和，反映流动规模而非人口净增加。 | 通常无复数；公式：Zuzüge + Fortzüge |
+| das Wanderungsvolumen | 迁移总量 | 迁入与迁出合计的另一种表达。 | 复数：Wanderungsvolumina |
+| die Nettowanderung | 净迁移 | 统计期内迁入减去迁出，决定迁移对当地人口增减的净作用。 | 通常无复数；公式：Zuzüge − Fortzüge |
+| der Wanderungssaldo | 迁移余额 | 净迁移的另一名称，正值为净迁入，负值为净迁出。 | 复数：Wanderungssalden |
+| die Wanderungsbilanz | 迁移收支 | 迁入与迁出比较所得的净结果，与 Wanderungssaldo 近义。 | 复数：Wanderungsbilanzen |
+| der Wanderungsgewinn | 迁移净增 | 迁入多于迁出造成的人口增加。 | 复数：Wanderungsgewinne |
+| die Ost-West-Wanderung | 东西向迁移 | 本讲主要指德国东部与西部之间的人口迁移。 | 复数：Ost-West-Wanderungen |
+| der Strukturwandel | 结构转型 | 地区产业和社会经济结构的变化，可能影响就业和人口迁移。 | 通常无复数 |
+| strukturschwach | 结构薄弱的 | 经济发展条件和就业基础等相对不利，不能仅凭人口多少判断。 | 形容词 |
+| ländlich | 乡村的 | 与农村聚落、土地利用或生活空间相关。 | 形容词 |
+| peripher | 边缘的 | 相对于中心地区，在位置、可达性或功能联系中处于外围。 | 形容词 |
+| heterogen | 异质的 | 内部组成或发展情况存在差异，并非均一。 | 形容词 |

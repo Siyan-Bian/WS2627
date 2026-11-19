@@ -341,3 +341,61 @@
 | konzentrisch | 同心的 | 多个圆或圆弧具有同一中心，常用于描述纬线的图形结构。 | 形容词 |
 | rechtwinklig | 直角的或正交的 | 以 90° 相交，本讲用于描述经纬网的相交关系。 | 形容词 |
 | gekrümmt | 弯曲的 | 线条呈曲线状，与投影平面上的直线相对。 | 形容词 |
+
+# 高斯克吕格与 UTM 分带及坐标
+
+| 单词 | 中文 | 解释 | 词形与用法 |
+| --- | --- | --- | --- |
+| die transversale Mercatorprojektion | 横轴墨卡托投影 | 横轴形式的保角圆柱投影，是 GK 与 UTM 所用投影方法的基础。 | 复数：transversale Mercatorprojektionen |
+| der Hauptmeridian | 主经线或中央经线 | 投影带的主要参照经线；本讲与 Mittelmeridian 近义。 | 复数：Hauptmeridiane |
+| die Meridianebene | 子午面 | 包含地球自转轴及某条经线的平面，本讲用于说明瑞士投影的方位。 | 复数：Meridianebenen |
+| die Sternwarte | 天文台 | 进行天文观测的机构或设施，历史测绘中可作为基础点所在地。 | 复数：Sternwarten |
+| die ordinatentreue Abbildung | 纵坐标保距映射 | 本讲指保留自中央经线沿垂线量取的 y 距离的映射；其他方向的长度可能改变。 | 复数：ordinatentreue Abbildungen；Ordinate 在本讲指向东的 y 坐标 |
+| die Cassini-Abbildung | 卡西尼投影 | 与本讲 Soldner 系统相关的横轴等距投影构造，既不普遍保角也不普遍等积。 | 复数：Cassini-Abbildungen |
+| die Soldner-Koordinate | 索尔德纳坐标 | 在 Soldner 系统中，利用参考经线及其垂向距离确定的平面坐标。 | 复数：Soldner-Koordinaten |
+| das Soldner-System | 索尔德纳系统 | 历史大地测量中的局部直角坐标系统，需限制远离参考经线的使用范围。 | 复数：Soldner-Systeme |
+| die Soldner’sche Polyederprojektion | 索尔德纳多面体投影 | 把地表划为经纬度小区，各区分别投影，限制区内变形但可能产生接边缝隙。 | 复数：Soldner’sche Polyederprojektionen；讲义写作 Soldnersche Polyederprojektion |
+| die Polyederprojektion | 多面体投影 | 把地表分区后分别表示在多个局部平面上的投影方法。 | 复数：Polyederprojektionen |
+| die Gradabteilung | 经纬度分幅小区 | 由指定经差和纬差划定的小区域，本讲用于多面体投影与历史分幅。 | 复数：Gradabteilungen；讲义也写 Grad-Abteilung |
+| das Gradfeld | 经纬度格区 | 由经纬线围成的区域，区别于以米为单位的直角坐标方格。 | 复数：Gradfelder |
+| die Fehlerfortpflanzung | 误差传播 | 前一计算或测量环节的误差影响后续结果的过程。 | 通常无复数 |
+| die Klaffung | 接边缝隙 | 相邻分区分别投影后出现的图形不吻合或间隙。 | 复数：Klaffungen |
+| die Soldner-Kugel | 索尔德纳球 | 历史巴伐利亚测绘中采用的辅助球面，以简化椭球上的计算。 | 复数：Soldner-Kugeln |
+| das Laplace-Ellipsoid | 拉普拉斯椭球 | 讲义介绍巴伐利亚历史测绘时提及的地球椭球模型。 | 复数：Laplace-Ellipsoide |
+| die Dreiecksseite | 三角形边 | 三角网中连接两个测量点的边，其长度可由测量或计算确定。 | 复数：Dreiecksseiten |
+| das Dreiecksnetz | 三角网 | 由相连三角形组成的测量控制网络。 | 复数：Dreiecksnetze |
+| die Systembreite | 系统覆盖宽度 | 局部投影系统在横向可使用的范围，需根据变形限制确定。 | 复数：Systembreiten |
+| die Gebietsmitte | 区域中心 | 所考察地区的中部，地方坐标系统可在此附近设置原点。 | 复数：Gebietsmitten |
+| das konforme Gauß’sche Koordinatensystem | 高斯等角坐标系统 | 协调两个方向的局部比例因子，使微小图形保持角度和形状的坐标构造。 | 复数：konforme Gauß’sche Koordinatensysteme |
+| die Ähnlichkeit | 相似性 | 图形在缩放后保持角度和形状的关系；保角投影强调微小范围内的相似。 | 复数：Ähnlichkeiten |
+| das Teilsystem | 子系统 | 完整分带坐标体系中的一个组成部分，可有自己的中央经线和坐标定义。 | 复数：Teilsysteme |
+| die Streifenkennziffer | 分带带号 | 标识某个经线带的数字；德国传统 GK 完整右值前常加入带号。 | 复数：Streifenkennziffern |
+| die Überlagerung | 重叠 | 相邻投影带或图幅共同覆盖一段区域的情况。 | 复数：Überlagerungen |
+| False Easting | 假东偏移 | 给东向坐标统一增加的常数；GK 和 UTM 常将中央经线东向值设为 500 000 m。 | 英语术语；读取 GK 完整右值时，先分离带号再判断带内位置 |
+| der Abszissenwert | 第一坐标值 | x 轴方向的坐标数值，本讲传统测量约定中对应北向坐标。 | 复数：Abszissenwerte |
+| der Ordinatenwert | 第二坐标值 | y 轴方向的坐标数值，本讲传统测量约定中对应东向坐标。 | 复数：Ordinatenwerte |
+| das Kartenfeld | 地图内容区 | 图幅中实际表示地理内容的区域。 | 复数：Kartenfelder |
+| der Kartenrahmen | 图廓 | 围定地图内容区的边界，可标注坐标或经纬度。 | 复数：Kartenrahmen |
+| der Kartenrand | 图边区域 | 图廓外的区域，常用于放置图名、图例和其他说明。 | 复数：Kartenränder |
+| das Hayford-Ellipsoid | 海福德椭球 | 讲义提及的早期 UTM 参考椭球；UTM 本身并不固定绑定某一个椭球。 | 复数：Hayford-Ellipsoide |
+| die Schnittparallele | 相交平行线 | 本讲图示中位于中央经线两侧的长度不变线，用于说明 UTM 的变形分配。 | 复数：Schnittparallelen；不能理解为整条带处处等距 |
+| das Meridianstreifensystem | 经线分带系统 | 把地球按经度划分成狭长带，并为各带建立投影与坐标的体系。 | 复数：Meridianstreifensysteme |
+| das Planquadrat | 定位方格 | 用于确定位置的规则方格，本讲 UTMREF 使用百公里方格。 | 复数：Planquadrate |
+| das Gitterfeld | 格网单元 | 格网中的一个单元；本讲用两个字母标识百公里方格。 | 复数：Gitterfelder |
+| die Maschenweite | 格网间距 | 相邻格网线之间的距离，本讲百公里方格的间距为 100 km。 | 复数：Maschenweiten |
+| das UTM-Referenzsystem | UTM 参考格网系统 | 在 UTM 和极区 UPS 基础上，通过分区、方格与格内偏移编码位置。 | 缩写：UTMREF；英语名称：Military Grid Reference System，MGRS；格内每方向 3 位数字表示 100 m 网格，5 位表示 1 m，编码分辨率不等于实测精度 |
+| das UPS-Koordinatensystem | 通用极地立体坐标系统 | 用于极区的极射赤面投影坐标体系，补充 UTM 在高纬极区的覆盖。 | 复数：UPS-Koordinatensysteme；UPS：Universal Polar Stereographic |
+| die Positionsangabe | 位置表达 | 用于指明位置的一组坐标或格网编码，读取前需明确其规则。 | 复数：Positionsangaben |
+| das Zahlenpaar | 数字对 | 两个按规定顺序使用的数值，本讲 UTMREF 中先东向、后北向。 | 复数：Zahlenpaare |
+| der Offset | 偏移量 | 相对于规定起算位置的坐标差，本讲 UTMREF 从指定方格西南角起算。 | 复数：Offsets；英语借词 |
+| die Südwestecke | 西南角 | 方格的西南顶点，是本讲 UTMREF 格内数字的起算点。 | 复数：Südwestecken；讲义缩写：SW-Ecke |
+| die Koordinatenangabe | 坐标表示 | 按规定参照系统、坐标顺序及单位给出位置数值。 | 复数：Koordinatenangaben |
+| der Streifenrand | 投影带边缘 | 经线带的东西边界附近，长度变形通常比带内某些区域更明显。 | 复数：Streifenränder |
+| die Maßstabsreduktion | 尺度归算 | 把测得的长度与投影尺度影响统一处理，以便与平面坐标距离比较。 | 复数：Maßstabsreduktionen |
+| die Präzisionsmessung | 精密测量 | 对精度要求较高的测量，不能忽略投影造成的细小尺度变化。 | 复数：Präzisionsmessungen |
+| das Potsdam-Datum | 波茨坦基准 | 讲义中传统德国 GK 坐标所用的大地基准背景，与贝塞尔椭球相联系。 | 大地基准专名 |
+| das Europäische Datum 1950 | 欧洲基准 1950 | 讲义地图示例中与 UTM 配合使用的大地基准，说明 UTM 不等同于 ETRS89。 | 缩写：ED50 |
+| die Beispielumrechnung | 示例换算 | 用具体数据演示从一种坐标表达转换到另一种表达的计算。 | 复数：Beispielumrechnungen |
+| östlich | 在东侧的 | 说明某点相对于参考经线或地点处于东边。 | 形容词或副词；常用：östlich des Hauptmeridians |
+| westlich | 在西侧的 | 说明某点相对于参考经线或地点处于西边。 | 形容词或副词；常用：westlich des Hauptmeridians |
+| nördlich | 在北侧的 | 说明某点相对于赤道或另一地点处于北边。 | 形容词或副词；常用：nördlich des Äquators |
