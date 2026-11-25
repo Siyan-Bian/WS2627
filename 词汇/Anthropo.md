@@ -464,3 +464,127 @@
 | ländlich | 乡村的 | 与农村聚落、土地利用或生活空间相关。 | 形容词 |
 | peripher | 边缘的 | 相对于中心地区，在位置、可达性或功能联系中处于外围。 | 形容词 |
 | heterogen | 异质的 | 内部组成或发展情况存在差异，并非均一。 | 形容词 |
+
+# 全球化
+
+| 单词                                 | 中文        | 解释                                   | 词形与用法                                                 |
+| ---------------------------------- | --------- | ------------------------------------ | ----------------------------------------------------- |
+| die Globalisierung                 | 全球化       | 社会、经济和文化联系跨越国家边界并在全球尺度上扩展、深化的过程。     | 通常无复数                                                 |
+| die wirtschaftliche Globalisierung | 经济全球化     | 经济关系的空间组织发生变化，使生产、交换与资源配置跨越国家和地区。    | 通常无复数                                                 |
+| die Internationalisierung          | 国际化       | 活动跨越国界并向更多国家扩展，分析中仍以国家及国家间关系为主要单位。   | 通常无复数                                                 |
+| die Transnationalisierung          | 跨国化       | 强调跨越国家边界、连接地方与主体的社会经济关系，不局限于国家之间的联系。 | 通常无复数                                                 |
+| die Denationalisierung             | 去国家化      | 社会行动关系的范围超出国家社会边界，但不一定已经覆盖全球。        | 通常无复数                                                 |
+| der methodologische Nationalismus  | 方法论民族国家主义 | 把民族国家默认作为社会研究的自然分析单位，可能忽略跨境联系。       | 通常无复数                                                 |
+| der Nationalstaat                  | 民族国家      | 以国家疆域、政治权力及民族认同等关系组织的政治空间。           | 复数：Nationalstaaten                                    |
+| das Territorium                    | 领土或辖域     | 受特定权力或制度管辖的地理范围。                     | 复数：Territorien                                        |
+| die Territorialität                | 领域性       | 社会关系和权力如何与边界、辖域及空间控制相联系。             | 通常无复数                                                 |
+| die Souveränität                   | 主权        | 国家对其政治事务进行自主决策的权力及地位。                | 通常无复数                                                 |
+| die Staatsmacht                    | 国家权力      | 国家制定、执行规则和组织社会经济事务的能力。               | 复数：Staatsmächte                                       |
+| die Weltgesellschaft               | 世界社会      | 把跨国家的社会联系作为整体理解的概念。                  | 通常单数                                                  |
+| die Homogenität                    | 同质性       | 不同地方或群体趋于相似的状态；全球化不必然消除地方差异。         | 通常无复数                                                 |
+| der Hyperglobalist                 | 超全球化论者    | 强调全球市场整合及国家边界重要性下降的一类全球化观点的支持者。      | 复数：Hyperglobalisten；阴性：die Hyperglobalistin           |
+| der Skeptiker                      | 怀疑论者      | 本讲指质疑全球化的新颖性或全球程度、强调区域贸易集团和国家作用的论者。  | 复数：Skeptiker；阴性：die Skeptikerin                       |
+| der Transformationalist            | 转型论者      | 强调全球化重塑主权、国家与空间关系，同时不预设唯一未来结局的论者。    | 复数：Transformationalisten；阴性：die Transformationalistin |
+| neoliberal                         | 新自由主义的    | 强调市场竞争和市场机制在经济组织中的作用，本讲用于描述一种全球化立场。  | 形容词                                                   |
+| die Regionalisierung               | 区域化       | 经济联系更多在特定区域内部集中，或区域层级的重要性上升。         | 通常无复数                                                 |
+| der Handelsblock                   | 贸易集团      | 内部经济联系较紧密、采用一定共同贸易安排的一组经济体。          | 复数：Handelsblöcke                                      |
+| die Verflechtung                   | 相互联结      | 主体和地区通过贸易、资本、人员或知识等形成交织的联系。          | 复数：Verflechtungen                                     |
+| die Extension                      | 空间扩展      | 全球网络覆盖范围的扩大，是本讲衡量全球化的一个维度。           | 复数：Extensionen                                        |
+| die Intensität                     | 强度        | 跨地区联系和交换的密集程度，不同于联系覆盖范围。             | 复数：Intensitäten                                       |
+| die Wirkmächtigkeit                | 影响力       | 跨地区联系能够改变其他地方社会经济状况的程度。              | 通常无复数                                                 |
+| die Interdependenz                 | 相互依赖      | 主体或地区之间彼此影响并受对方变化制约的关系。              | 复数：Interdependenzen                                   |
+| die dichte Globalisierung          | 密集型全球化    | 本讲类型中兼具广泛覆盖、较高交换强度与速度、较大影响力的全球化。     | 通常无复数                                                 |
+| die verteilte Globalisierung       | 分散型全球化    | 本讲类型中覆盖广、交换较密集快速，但整体影响力较低的情形。        | 通常无复数；讲义指出缺乏明确历史对应                                    |
+| die expansive Globalisierung       | 扩张型全球化    | 覆盖范围较广、交换强度相对较低，却可能产生重大影响的全球化类型。     | 通常无复数                                                 |
+| die lose Globalisierung            | 松散型全球化    | 联系覆盖范围较广，但交换强度、速度和整体影响力较低的类型。        | 通常无复数                                                 |
+| die Vormoderne                     | 前现代时期     | 现代化之前的历史时期，本讲以其说明松散全球联系。             | 历史分期名词，通常单数                                           |
+| die frühe Moderne                  | 早期现代时期    | 本讲讨论欧洲扩张、跨洲贸易和殖民联系发展的历史阶段。           | 历史分期名词，通常单数                                           |
+| das Herrschaftsregime              | 统治体制      | 以一定政治和军事权力维持统治关系的组织方式。               | 复数：Herrschaftsregime                                  |
+| die Weltreligion                   | 世界性宗教     | 跨越多个地区传播、形成广泛联系的宗教。                  | 复数：Weltreligionen                                     |
+| die Regulierung                    | 规制        | 通过制度和规则协调、约束经济或社会活动。                 | 复数：Regulierungen                                      |
+| die Kolonialisierung               | 殖民化       | 外来权力控制其他地区并重组其政治经济与资源利用关系的过程。        | 通常无复数                                                 |
+| das Kolonialreich                  | 殖民帝国      | 由宗主国及其控制的殖民地构成的政治空间体系。               | 复数：Kolonialreiche                                     |
+| die Kolonie                        | 殖民地       | 受外部殖民权力控制、其发展受到这种关系塑造的地区。            | 复数：Kolonien                                           |
+| die Handelsgesellschaft            | 贸易公司      | 组织商品流通和商业活动的企业，本讲特别涉及早期跨洲贸易公司。       | 复数：Handelsgesellschaften                              |
+| die Extraktion                     | 提取或开采     | 从某地区获取资源或经济收益的活动，本讲涉及殖民资源关系。         | 复数：Extraktionen                                       |
+| der Bodenschatz                    | 矿产资源      | 地下蕴藏、可供经济利用的自然资源。                    | 复数：Bodenschätze                                       |
+| die Rente                          | 经济租金      | 本讲指依靠资源控制、垄断等获得的经济收益，不是退休金含义。        | 复数：Renten                                             |
+| die Versklavung                    | 奴役        | 以强制手段剥夺人的自由、将其置于奴隶地位的过程。             | 复数：Versklavungen                                      |
+| die Unabhängigkeit                 | 独立        | 摆脱外部统治并取得自主地位，本讲主要涉及殖民地独立。           | 通常无复数                                                 |
+| die Telegrafie                     | 电报通信      | 以电信号远距离传送信息的技术，改变了跨地区信息交换速度。         | 通常无复数                                                 |
+| der Goldstandard                   | 金本位制      | 以黄金作为货币价值及兑换关系基础的历史货币制度。             | 通常单数                                                  |
+| die industrielle Revolution        | 工业革命      | 生产技术、动力和组织方式发生重大变化的历史过程。             | 复数：industrielle Revolutionen                          |
+| das Dampfschiff                    | 蒸汽船       | 以蒸汽动力航行的船舶，本讲用于说明跨洲运输速度的变化。          | 复数：Dampfschiffe                                       |
+| die Weltwirtschaftskrise           | 世界经济危机    | 波及多个经济体、严重冲击生产和交换的危机。                | 复数：Weltwirtschaftskrisen                              |
+| die Neuordnung                     | 秩序重组      | 政治或经济关系被重新安排的过程，本讲讨论战后全球秩序变化。        | 复数：Neuordnungen                                       |
+| das Bretton-Woods-System           | 布雷顿森林体系   | 战后形成、以固定但可调整汇率等安排为特征的国际货币体系。         | 历史体系名称，通常单数                                           |
+| der Wechselkurs                    | 汇率        | 一种货币相对于另一种货币的兑换价格。                   | 复数：Wechselkurse                                       |
+| der Kapitalzufluss                 | 资本流入      | 资金或资本进入某企业、地区或经济体的流动。                | 复数：Kapitalzuflüsse                                    |
+| der Kapitalmarkt                   | 资本市场      | 进行股权、债券等资本融资与交易的市场。                  | 复数：Kapitalmärkte                                      |
+| die internationale Arbeitsteilung  | 国际分工      | 不同国家或地区承担不同生产活动、环节或职能的组织方式。          | 通常无复数                                                 |
+| die Hyperglobalisierung            | 超全球化      | 描述全球经济联系高度扩展和深化的一种概念，本讲以问句讨论其适用性。    | 通常无复数                                                 |
+| die Raum-Zeit-Kompression          | 时空压缩      | 交通和通信加速，使跨距离联系所需时间缩短、远近体验发生变化。       | 通常无复数；对应讲义 Time-Space-Compression                     |
+| die Logistik                       | 物流        | 组织货物运输、储存和交付等活动的体系。                  | 通常无复数                                                 |
+| die Massenmotorisierung            | 大众机动化     | 机动车在社会中的大规模普及，改变人员和货物的移动条件。          | 通常无复数                                                 |
+| die Kommunikationstechnologie      | 通信技术      | 支持信息传输与交流的技术，使跨地区协作成为可能。             | 复数：Kommunikationstechnologien                         |
+| die Echtzeit                       | 实时        | 信息或互动以极短延迟传递的时间状态。                   | 通常单数；常用：in Echtzeit                                   |
+| die virtuelle Nähe                 | 虚拟接近性     | 通过通信技术维持的紧密联系，不要求参与者地理上相邻。           | 通常无复数                                                 |
+| die Handelsbarriere                | 贸易壁垒      | 限制跨境商品或服务交换的制度、成本或其他障碍。              | 复数：Handelsbarrieren                                   |
+| die Deregulierung                  | 放松规制      | 减少或改变对经济活动的管制规则。                     | 复数：Deregulierungen                                    |
+| der Finanzmarkt                    | 金融市场      | 组织资金、金融资产和相关权利交易的市场。                 | 复数：Finanzmärkte                                       |
+| der Binnenmarkt                    | 内部统一市场    | 一定政治或经济区域内，商品、服务及要素依共同规则流动的市场空间。     | 复数：Binnenmärkte                                       |
+| die räumliche Arbeitsteilung       | 空间分工      | 不同地点分别承担生产或服务环节，并通过交换相互连接。           | 通常无复数                                                 |
+| der Arbeitsschritt                 | 工作环节      | 完整生产或服务过程中的一个具体步骤，可被配置在不同地点。         | 复数：Arbeitsschritte                                    |
+| die Produktionskosten              | 生产成本      | 完成生产所需投入的成本，区位分工中的节约还要与交易和协调成本比较。    | 复数词                                                   |
+| der Produktionsfaktor              | 生产要素      | 投入生产活动的资源，如劳动、资本等。                   | 复数：Produktionsfaktoren                                |
+| das Zwischengut                    | 中间产品      | 被进一步加工或投入其他产品生产的商品。                  | 复数：Zwischengüter                                      |
+| das Endprodukt                     | 最终产品      | 某生产链形成、供最终用途的产品，区别于继续投入加工的中间品。       | 复数：Endprodukte                                        |
+| das Nutzungsrecht                  | 使用权       | 依一定安排使用技术、品牌或其他资源的权利，也是跨境交换对象。       | 复数：Nutzungsrechte                                     |
+| die Konsumpräferenz                | 消费偏好      | 消费者对产品、服务或消费方式的倾向。                   | 复数：Konsumpräferenzen                                  |
+| der Außenhandel                    | 对外贸易      | 一个经济体与外部经济体之间的商品及服务交换。               | 通常无复数                                                 |
+| der intersektorale Handel          | 产业间贸易     | 不同产业的商品或服务之间的交换。                     | 通常无复数                                                 |
+| der intrasektorale Handel          | 产业内贸易     | 同一产业内部不同产品或品种之间的交换。                  | 通常无复数                                                 |
+| die ausländische Direktinvestition | 外国直接投资    | 投资者跨境建立持久经营联系并对企业产生重要影响的投资。          | 复数：ausländische Direktinvestitionen；缩写：ADI；英语：FDI     |
+| die Greenfield-Investition         | 绿地投资      | 通过新建设施或企业单位开展跨境投资。                   | 复数：Greenfield-Investitionen；讲义英语标签：greenfield         |
+| die Brownfield-Investition         | 存量企业投资    | 本讲指通过参与、合并或收购既有企业开展的投资。              | 复数：Brownfield-Investitionen；讲义英语标签：brownfield         |
+| die Kapitalbeteiligung             | 资本参股      | 持有企业一定比例资本权益的安排。                     | 复数：Kapitalbeteiligungen                               |
+| die Portfolioinvestition           | 证券组合投资    | 跨境持有股票、债券等金融资产，区别于建立持久经营影响的直接投资。     | 复数：Portfolioinvestitionen                             |
+| die Fusion                         | 企业合并      | 两个或多个企业合并为同一组织或经营整体。                 | 复数：Fusionen                                           |
+| die Übernahme                      | 企业收购      | 取得既有企业所有权或控制权的行为。                    | 复数：Übernahmen                                         |
+| die Forschung und Entwicklung      | 研究与开发     | 创造新知识并将其用于产品、技术或过程改进的活动。             | 固定词组；缩写：F&E                                           |
+| der Technologietransfer            | 技术转移      | 技术知识和使用能力在主体或地区之间传播。                 | 通常无复数                                                 |
+| die Lizenzierung                   | 许可授权      | 允许另一主体在规定条件下使用技术、品牌等权利。              | 复数：Lizenzierungen                                     |
+| die Patentierung                   | 申请专利保护    | 通过专利制度为技术发明取得相应保护的过程。                | 复数：Patentierungen                                     |
+| die Marke                          | 品牌或商标     | 用于识别产品或服务来源的标识，也是跨境授权和交易的对象。         | 复数：Marken                                             |
+| das Franchising                    | 特许经营      | 依约使用品牌和经营体系开展经营的组织形式。                | 通常无复数；英语借词                                            |
+| das Humankapital                   | 人力资本      | 个人通过知识、技能和经验形成的生产能力。                 | 通常无复数                                                 |
+| der Expatriate                     | 海外工作者     | 因职业安排等在国外工作的人员，讲义特别讨论高技能劳动者。         | 复数：Expatriates；英语借词                                   |
+| die globale Personalbesetzung      | 全球人员配置    | 在跨国项目和企业网络中安排来自不同地点的劳动者。             | 通常无复数；学习译名，对应讲义 global staffing                       |
+| die Triade                         | 三极格局      | 本讲指世界经济联系长期集中于北美、西欧和日本等主要经济区域的格局。    | 复数：Triaden                                            |
+| die Triadisierung                  | 三极化       | 世界贸易与经济联系在三大核心区域内部和相互之间集中的过程。        | 通常无复数                                                 |
+| die multipolare Weltwirtschaft     | 多极世界经济    | 多个经济中心共同参与和塑造全球经济联系的格局。              | 通常单数                                                  |
+| das Schwellenland                  | 新兴经济体     | 在工业化和经济发展中处于转型、国际经济地位上升的国家类别。        | 复数：Schwellenländer                                    |
+| der Weltexport                     | 世界出口      | 全球出口总量，分析份额时须明确商品、服务和统计时期。           | 复数：Weltexporte                                        |
+| die globale Wertschöpfungskette    | 全球价值链     | 不同地点承担增加价值的不同环节，并通过跨境生产和交换相互连接。      | 复数：globale Wertschöpfungsketten                       |
+| das internationale Unternehmen     | 国际型企业     | 按本讲狭义分类，主要职能集中在本国，通过出口服务国际市场。        | 复数：internationale Unternehmen                         |
+| das multinationale Unternehmen     | 多国型企业     | 在多个国家设有自身生产单位，通常由母国总部统筹全球活动。         | 复数：multinationale Unternehmen                         |
+| das transnationale Unternehmen     | 跨国网络型企业   | 本讲狭义上指重要职能和协调权限也分布在不同国家的企业组织。        | 复数：transnationale Unternehmen；广义统计用法与狭义分类不同           |
+| die Muttergesellschaft             | 母公司       | 持有其他企业权益并与其形成控制或管理关系的公司。             | 复数：Muttergesellschaften                               |
+| das Tochterunternehmen             | 子公司       | 由母公司持有并施加相应控制或管理影响的企业。               | 复数：Tochterunternehmen                                 |
+| die Produktionsorganisation        | 生产组织      | 企业如何安排生产环节、地点、职能与相互协调的方式。            | 复数：Produktionsorganisationen                          |
+| der Heimatmarkt                    | 本国市场      | 企业起源或总部所在国家的主要市场。                    | 复数：Heimatmärkte                                       |
+| die Produktionsstätte              | 生产基地      | 具体开展制造等生产活动的场所，可分布在不同国家。             | 复数：Produktionsstätten                                 |
+| die Koordinationsaufgabe           | 协调职能      | 使不同地点和部门的活动能够衔接的组织任务。                | 复数：Koordinationsaufgaben                              |
+| die Kapitalverflechtung            | 资本联系      | 企业或地区通过投资、持股和控制关系形成的经济联系。            | 复数：Kapitalverflechtungen                              |
+| die globale Produktionskette       | 全球生产链     | 产品的不同制造和配套环节分布于多个国家或地区的联系链条。         | 复数：globale Produktionsketten                          |
+| das Outsourcing                    | 外包        | 把某些环节交由其他组织承担，不一定伴随活动移到国外。           | 通常无复数；英语借词                                            |
+| das Service-Offshoring             | 服务离岸化     | 把服务活动转移到境外开展，可由企业内部或外部单位承担。          | 通常无复数；英语复合词                                           |
+| die Sonderwirtschaftszone          | 经济特区      | 采用特定经济政策和管理安排以吸引投资等活动的区域。            | 复数：Sonderwirtschaftszonen                             |
+| der Freihafen                      | 自由港       | 在关税和贸易管理上采用特殊安排的港口区域。                | 复数：Freihäfen                                          |
+| die Freihandelszone                | 自由贸易区     | 采用减免部分贸易壁垒等特殊安排的区域，具体制度需依语境区分。       | 复数：Freihandelszonen                                   |
+| die Stagnation                     | 停滞        | 产出、投资或相关活动长期缺乏明显增长的状态。               | 复数：Stagnationen                                       |
+| hierarchisch                       | 等级制的      | 通过上下级权力关系组织和协调活动。                    | 形容词                                                   |
+| dezentral                          | 分散管理的     | 重要职能或决策分布在多个单位或地点，不只集中于单一总部。         | 形容词                                                   |
+| grenzüberschreitend                | 跨境的       | 越过国家或其他行政边界开展联系与活动。                  | 形容词                                                   |
+| transnational                      | 跨国界的      | 强调跨越国家边界的关系及组织方式，而非仅比较各国。            | 形容词                                                   |
+| intensivieren                      | 强化        | 使联系、交换或相互作用更加密集和深入。                  | 动词；intensiviert – intensivierte – hat intensiviert    |
