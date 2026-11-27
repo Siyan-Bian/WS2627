@@ -370,3 +370,228 @@
 | sich ausdehnen | 膨胀 | 物体的长度或体积增大，如空气受热膨胀。 | 可分反身动词；dehnt sich aus – dehnte sich aus – hat sich ausgedehnt |
 | erwärmen | 加热 | 向物体提供能量，使其温度升高。 | 动词；erwärmt – erwärmte – hat erwärmt |
 | abkühlen | 冷却 | 使物体温度降低，可由能量向外传递引起。 | 可分动词；kühlt ab – kühlte ab – hat abgekühlt |
+
+# 辐射收支、大气与潜热
+
+| 单词 | 中文 | 解释 | 词形与用法 |
+| --- | --- | --- | --- |
+| das Planck’sche Strahlungsgesetz | 普朗克辐射定律 | 描述黑体在给定温度下，辐射能量如何随波长或频率分布。 | 固定定律名称；温度使用 K |
+| das Planck’sche Wirkungsquantum | 普朗克常数 | 联系光子能量与频率的自然常数，E = hf。 | 符号：h；单位：J·s |
+| die Boltzmann-Konstante | 玻尔兹曼常数 | 把微观粒子的能量尺度与温度联系起来的常数。 | 符号：kB；单位：J/K |
+| das Photon | 光子 | 电磁辐射的能量量子，能量与频率成正比。 | 复数：Photonen |
+| der Sonnenwind | 太阳风 | 太阳向外释放的带电粒子流，区别于以光子传递的太阳辐射。 | 通常单数 |
+| die Photosphäre | 光球层 | 太阳辐射的重要发出层，本讲用于说明太阳辐射及其变化。 | 复数：Photosphären |
+| die Exzentrizität der Erdbahn | 地球轨道偏心率 | 表征地球轨道偏离圆形程度的参数，使日地距离在一年中变化。 | 词组；无量纲 |
+| der Einfallswinkel | 入射角 | 入射光线与受照面法线之间的夹角，影响单位面积获得的能量。 | 复数：Einfallswinkel |
+| die Sonnenhöhe | 太阳高度角 | 太阳光线相对当地水平面的夹角，与太阳天顶角互余。 | 复数：Sonnenhöhen；角度量 |
+| die Deklination der Sonne | 太阳赤纬 | 太阳相对于天球赤道的南北角位置，用于计算太阳高度。 | 词组；区别于 GIS 中的磁偏角 |
+| das Lambert’sche Kosinusgesetz | 朗伯余弦定律 | 平面所接收的直射辐照度与光线相对法线入射角的余弦成正比。 | 固定定律名称；也可用太阳高度角的正弦表示 |
+| die Atmosphärenobergrenze | 大气顶 | 辐射收支中选取的上边界，用于区分大气外输入与地球向外的能量输出。 | 通常单数；缩写：TOA，对应 Top of Atmosphere |
+| die Primärenergie | 一次能源 | 未经人为转换的能源形式或相应能量，用于比较社会能耗与太阳输入。 | 复数：Primärenergien |
+| die Kilowattstunde | 千瓦时 | 功率为 1 kW 持续 1 小时所对应的能量，不是功率单位。 | 复数：Kilowattstunden；符号：kWh；1 kWh = 3.6 MJ |
+| die Ausstrahlung | 出射辐射 | 某表面向外发出的辐射，本讲重点讨论地表长波辐射。 | 复数：Ausstrahlungen |
+| die Uratmosphäre | 原始大气 | 地球早期的大气，组成与现代大气不同。 | 通常单数 |
+| die Ausgasung | 脱气 | 气体从地球内部或物质中释放出来的过程。 | 复数：Ausgasungen |
+| das Cyanobakterium | 蓝细菌 | 能够进行产氧光合作用的细菌，与早期地球氧气来源有关。 | 复数：Cyanobakterien |
+| die oxygene Photosynthese | 产氧光合作用 | 以水等为电子来源并释放氧气的光合作用。 | 通常无复数 |
+| die Oxidation | 氧化 | 物质失去电子的化学过程，本讲以铁的氧化说明早期氧气被消耗。 | 复数：Oxidationen |
+| das Bändererz | 条带状铁矿 | 富铁层与其他层交替形成的沉积，本讲联系海洋中铁的氧化讨论。 | 复数：Bändererze |
+| die Sauerstoffsenke | 氧汇 | 消耗或固定氧气的过程或储库，可影响大气氧气含量。 | 复数：Sauerstoffsenken |
+| die Troposphäre | 对流层 | 大气最低层，包含大部分空气质量及绝大多数天气现象。 | 通常单数 |
+| die Tropopause | 对流层顶 | 对流层与平流层之间的过渡边界，通常限制强烈的垂直交换。 | 通常单数 |
+| die Stratosphäre | 平流层 | 对流层上方的大气层，含主要臭氧层，温度总体随高度上升。 | 通常单数 |
+| die Stratopause | 平流层顶 | 平流层与中间层之间的边界。 | 通常单数 |
+| die Mesosphäre | 中间层 | 平流层上方、热层下方的大气层，温度总体随高度下降。 | 通常单数 |
+| die Mesopause | 中间层顶 | 中间层与热层之间的边界，是高层大气的重要温度低值区。 | 通常单数 |
+| die Thermosphäre | 热层 | 中间层上方、气体稀薄且粒子平均动能可很高的大气层。 | 通常单数 |
+| die Exosphäre | 外逸层 | 大气最外部的稀薄区域，部分粒子能够向太空逃逸。 | 通常单数 |
+| die Homosphäre | 均质层 | 各主要气体因混合而具有较稳定相对比例的大气区域。 | 通常单数 |
+| die Heterosphäre | 非均质层 | 高空中不同气体随高度发生明显分异的大气区域。 | 通常单数 |
+| die Homopause | 均质层顶 | 均质层与非均质层之间的过渡区，不等同于绝对物理边界。 | 通常单数 |
+| die Neutrosphäre | 中性层 | 按电离程度划分时，以中性粒子为主的大气区域。 | 通常单数 |
+| die Ionosphäre | 电离层 | 含有较多自由电子与离子、影响电波传播的大气区域。 | 通常单数 |
+| der Ionisierungsgrad | 电离度 | 粒子被电离的程度，是划分中性层与电离层的依据之一。 | 复数：Ionisierungsgrade |
+| die Temperaturschichtung | 温度层结 | 温度随高度的分布状况，影响大气稳定性和垂直运动。 | 复数：Temperaturschichtungen |
+| die Mächtigkeit | 厚度 | 地理和地学语境中，某层沿规定方向的厚度，不表示权力。 | 复数：Mächtigkeiten |
+| die Entmischung | 分离或分异 | 不同气体不再保持均匀混合、其相对组成随高度变化的过程。 | 复数：Entmischungen |
+| das Ozon | 臭氧 | 由三个氧原子构成的气体，能吸收紫外线和部分红外辐射。 | 通常无复数；化学式：O₃ |
+| das Stickstoffdioxid | 二氧化氮 | 参与大气光化学反应的氮氧化物，本讲联系近地面臭氧形成讨论。 | 通常无复数；化学式：NO₂ |
+| das Stickstoffmonoxid | 一氧化氮 | 能与臭氧反应的氮氧化物，参与大气臭氧生成与消耗过程。 | 通常无复数；化学式：NO |
+| das Oxidationsmittel | 氧化剂 | 能够使其他物质失去电子、而自身被还原的反应物。 | 复数：Oxidationsmittel |
+| exotherm | 放热的 | 反应过程向周围释放热量。 | 形容词 |
+| das Aerosol | 气溶胶 | 悬浮在空气中的固体或液体微粒，能影响辐射和云的形成。 | 复数：Aerosole |
+| die Turbulenz | 湍流 | 具有不规则涡旋和速度波动的流动，可促进大气混合和能量交换。 | 复数：Turbulenzen |
+| der Stickstoff | 氮 | 现代干空气中含量最多的元素所形成的主要气体成分。 | 通常无复数；元素符号：N；氮气：N₂ |
+| der Wasserstoff | 氢 | 最轻的化学元素，讲义涉及原始大气及高层大气组成。 | 通常无复数；元素符号：H；氢气：H₂ |
+| das Helium | 氦 | 轻质稀有气体元素，讲义涉及原始大气。 | 通常无复数；元素符号：He |
+| das Argon | 氩 | 现代空气中的一种稀有气体成分。 | 通常无复数；元素符号：Ar |
+| das Kohlendioxid | 二氧化碳 | 参与碳循环并能吸收地球长波辐射的温室气体。 | 通常无复数；化学式：CO₂ |
+| das Kohlenmonoxid | 一氧化碳 | 由碳与氧构成的气体，与二氧化碳是不同物质。 | 通常无复数；化学式：CO |
+| das Methan | 甲烷 | 含碳温室气体，参与大气辐射与化学过程。 | 通常无复数；化学式：CH₄ |
+| das Schwefeldioxid | 二氧化硫 | 含硫气体，来源可包括火山和燃烧过程。 | 通常无复数；化学式：SO₂ |
+| das Lachgas | 氧化亚氮 | 能够影响气候的含氮气体，区别于 NO 和 NO₂。 | 通常无复数；化学式：N₂O |
+| das Treibhausgas | 温室气体 | 能够吸收和发射地球长波辐射、影响地表与大气能量收支的气体。 | 复数：Treibhausgase |
+| die atmosphärische Durchlässigkeit | 大气透过性 | 辐射穿过大气的程度，会随波长和大气成分改变。 | 通常无复数 |
+| das atmosphärische Fenster | 大气窗口 | 大气对某些波段吸收较弱、辐射较容易穿过的波长范围。 | 复数：atmosphärische Fenster |
+| die Streuung | 散射 | 辐射与粒子等相互作用后传播方向改变的现象。 | 复数：Streuungen |
+| die Rayleigh-Streuung | 瑞利散射 | 远小于波长的粒子引起的散射，通常对短波辐射更强。 | 通常无复数 |
+| die atmosphärische Gegenstrahlung | 大气逆辐射 | 大气和云向地表发出的向下长波辐射。 | 通常无复数；单位：W/m² |
+| der natürliche Treibhauseffekt | 自然温室效应 | 天然大气对长波辐射的吸收和发射，使地表较无此作用时更温暖。 | 通常单数 |
+| der anthropogene Treibhauseffekt | 人为增强温室效应 | 人类改变温室气体等因素后，在原有温室效应基础上产生的增强作用。 | 通常单数 |
+| der Strahlungsantrieb | 辐射强迫 | 某因素变化引起的地球能量收支扰动，正值通常具有增暖作用。 | 通常单数；单位：W/m² |
+| die Konzentration | 浓度 | 某成分在混合物中的相对含量，气体比较时须明确体积比等口径。 | 复数：Konzentrationen |
+| die CO₂-Emission | 二氧化碳排放 | 向大气释放二氧化碳的过程或排放量，不等于大气浓度。 | 复数：CO₂-Emissionen |
+| der sozioökonomische Entwicklungspfad | 社会经济发展路径 | 气候情景中对人口、经济和社会发展条件的系统设定。 | 复数：sozioökonomische Entwicklungspfade；缩写：SSP，Shared Socioeconomic Pathways |
+| das CMIP6 | 第六阶段耦合模式比较计划 | 组织气候模型实验与结果比较的研究计划，是本讲情景图的背景。 | 缩写专名；Coupled Model Intercomparison Project Phase 6 |
+| der fühlbare Wärmestrom | 感热通量 | 通过温差及湍流交换在地表与空气之间传递、与温度变化直接相关的能量通量。 | 复数：fühlbare Wärmeströme；本讲符号：L；单位：W/m² |
+| der latente Wärmestrom | 潜热通量 | 伴随水分输送和相变交换的能量通量，不能只用温差描述。 | 复数：latente Wärmeströme；本讲符号：V；单位：W/m² |
+| der Austauschkoeffizient | 交换系数 | 用于参数化地表与空气之间物质或能量交换效率的系数。 | 复数：Austauschkoeffizienten；单位随公式定义而定 |
+| die latente Energie | 潜热能 | 与物态改变相关的能量，本讲区别于直接表现为升温的感热。 | 通常无复数；不是力学中的 Lageenergie |
+| der Phasenübergang | 相变 | 物质在固态、液态、气态等相之间转变的过程。 | 复数：Phasenübergänge |
+| die Schmelzwärme | 熔化潜热 | 物质在熔点熔化所需的能量，凝固时相应能量释放。 | 通常无复数；比熔化潜热单位：J/kg |
+| die Verdampfungswärme | 汽化潜热 | 液体转为气体所需的能量，凝结时相应能量释放。 | 通常无复数；比汽化潜热单位：J/kg |
+| die Sublimationswärme | 升华潜热 | 固体直接转为气体所需的能量。 | 通常无复数；比升华潜热单位：J/kg |
+| der Schmelzpunkt | 熔点 | 给定压力下固液两相平衡时的温度。 | 复数：Schmelzpunkte |
+| der Siedepunkt | 沸点 | 液体蒸气压达到外界压力、发生沸腾时的温度。 | 复数：Siedepunkte |
+| die spezifische Feuchte | 比湿 | 水汽质量与湿空气总质量之比，用于描述空气含水量。 | 通常无复数；单位：kg/kg |
+| die spezifische Verdampfungsenergie | 比汽化能 | 单位质量液态水转为水汽所需的能量，会随温度改变。 | 通常无复数；本讲符号：Hv；单位：J/kg |
+| das Phasendiagramm | 相图 | 表示物质在不同温度、压力等条件下物态及相平衡关系的图。 | 复数：Phasendiagramme |
+| der Tripelpunkt | 三相点 | 固、液、气三相能够同时平衡共存的温度和压力条件。 | 复数：Tripelpunkte |
+| die Strahlungsbilanz | 净辐射收支 | 入射与出射辐射的差额，由短波和长波两部分共同构成。 | 复数：Strahlungsbilanzen；本讲单位：W/m² |
+| die kurzwellige Strahlungsbilanz | 短波净辐射 | 接收的短波辐射减去反射的短波辐射。 | 公式：QK = G(1 − α)；单位：W/m² |
+| die langwellige Strahlungsbilanz | 长波净辐射 | 按本讲向下为正的约定，大气逆辐射减去地表长波出射辐射。 | 公式：QL = AG − AO；单位：W/m² |
+| die Globalstrahlung | 总太阳辐射 | 地表水平面接收的太阳直接辐射与散射辐射之和。 | 通常无复数；本讲符号：G；单位：W/m² |
+| die Reflexstrahlung | 反射辐射 | 本讲指地表将入射太阳辐射反射回去的部分。 | 通常无复数；本讲符号：R；单位：W/m² |
+| die effektive Ausstrahlung | 有效出射辐射 | 表示地表与大气长波交换的净效果，使用时须检查符号约定。 | 本讲写作 AE = AG − AO；其他资料可能采用相反符号 |
+| die chemische Energie | 化学能 | 储存在物质化学结构中的能量，可通过光合作用形成并在反应中转化。 | 通常无复数 |
+| die Dissipation | 耗散 | 有序运动等形式的机械能转为内能的过程，如摩擦。 | 复数：Dissipationen |
+| schmelzen | 熔化 | 物质由固态转为液态，通常需吸收熔化潜热。 | 不及物动词；schmilzt – schmolz – ist geschmolzen |
+| erstarren | 凝固 | 物质由液态转为固态，相应能量向周围释放。 | 动词；erstarrt – erstarrte – ist erstarrt |
+| verdampfen | 汽化 | 物质由液态转为气态，需吸收能量。 | 不及物动词；verdampft – verdampfte – ist verdampft |
+| kondensieren | 凝结 | 物质由气态转为液态，释放相应潜热。 | 不及物动词；kondensiert – kondensierte – ist kondensiert |
+| sublimieren | 升华 | 物质不经液态、直接由固态转为气态。 | 不及物动词；sublimiert – sublimierte – ist sublimiert |
+| reversibel | 可逆的 | 本讲指相变存在相反方向的变化，不表示实际过程必然在热力学上完全可逆。 | 形容词 |
+
+# 物质结构与原子过程
+
+| 单词 | 中文 | 解释 | 词形与用法 |
+| --- | --- | --- | --- |
+| die Gravitationskonstante | 万有引力常数 | 万有引力定律中的比例常数，区别于随地点变化的重力加速度。 | 通常单数；符号：G；单位：m³/(kg·s²) |
+| das Gravitationsgesetz | 万有引力定律 | 两物体间的引力与两者质量乘积成正比，与距离平方成反比。 | 复数：Gravitationsgesetze；F = Gm₁m₂/r² |
+| die Normalschwere | 正常重力 | 参考地球模型上计算的重力加速度，随纬度等位置条件变化。 | 通常无复数 |
+| die Gewichtskraft | 重力 | 物体在当地重力场中受到的力，随质量和当地重力加速度变化。 | 复数：Gewichtskräfte；F = mg；单位：N |
+| die Proportionalitätskonstante | 比例常数 | 将两个成比例的物理量联系起来的固定系数。 | 复数：Proportionalitätskonstanten |
+| die Raumzeit | 时空 | 将三维空间与时间统一描述的物理概念。 | 通常单数 |
+| die allgemeine Relativitätstheorie | 广义相对论 | 以物质和能量引起的时空弯曲描述引力的理论。 | 通常单数 |
+| die chemische Reaktion | 化学反应 | 原子重新组合、化学键发生变化并生成新物质的过程。 | 复数：chemische Reaktionen |
+| das chemische Element | 化学元素 | 由质子数相同的原子构成的类别。 | 复数：chemische Elemente |
+| der Atomkern | 原子核 | 位于原子中心、由质子和中子组成并集中了绝大部分原子质量的部分。 | 复数：Atomkerne |
+| die Elektronenhülle | 电子壳层 | 原子核外电子所处的空间区域及其状态的总称。 | 复数：Elektronenhüllen |
+| das Elektron | 电子 | 带负电的基本粒子，参与原子的成键和能量交换。 | 复数：Elektronen；符号：e⁻ |
+| das Proton | 质子 | 带一个正元电荷的核子，其数量决定元素种类。 | 复数：Protonen；符号：p |
+| das Neutron | 中子 | 不带净电荷的核子，与质子共同构成原子核。 | 复数：Neutronen；符号：n |
+| die elektrische Ladung | 电荷 | 决定电磁相互作用的一种物理量，可为正或负。 | 复数：elektrische Ladungen；符号：Q；单位：C |
+| die Elementarladung | 元电荷 | 质子所带正电荷的大小，也是电子负电荷的绝对值。 | 复数：Elementarladungen；符号：e；约 1.602 × 10⁻¹⁹ C |
+| das Coulomb | 库仑 | 电荷的国际单位。 | 单位名；符号：C；1 C = 1 A·s |
+| neutral | 中性的；电中性的 | 本讲指正负电荷相互抵消、总电荷为零的状态。 | 形容词；电中性：elektrisch neutral |
+| das Bohr’sche Atommodell | 玻尔原子模型 | 用离散的允许能级解释原子中电子状态及光谱的早期模型。 | 复数：Bohr’sche Atommodelle |
+| die Quantentheorie | 量子理论 | 描述微观系统中离散能量及概率性行为的物理理论。 | 复数：Quantentheorien |
+| der Quantensprung | 量子跃迁 | 微观系统在两个离散能量状态之间发生的转变。 | 复数：Quantensprünge |
+| der Energiezustand | 能量状态 | 系统所处的、具有特定能量的状态。 | 复数：Energiezustände |
+| der Lichtquant | 光量子 | 电磁辐射的一个能量量子，即光子。 | 复数：Lichtquanten；同义词：Photon |
+| der stationäre Zustand | 定态 | 量子系统中能量确定、概率密度不随时间变化的状态。 | 复数：stationäre Zustände |
+| die Elektronenschale | 电子层 | 按主量子数划分的电子状态集合。 | 复数：Elektronenschalen |
+| das Schalenmodell | 壳层模型 | 将原子核外电子按不同电子层组织起来的模型。 | 复数：Schalenmodelle |
+| die Elektronenwolke | 电子云 | 用空间分布表示电子出现概率的形象说法。 | 复数：Elektronenwolken |
+| die Aufenthaltswahrscheinlichkeit | 出现概率 | 在给定空间区域内发现电子的概率。 | 复数：Aufenthaltswahrscheinlichkeiten |
+| die Wellenfunktion | 波函数 | 描述量子状态的函数，其模平方给出位置概率密度。 | 复数：Wellenfunktionen；符号：ψ |
+| das Orbitalmodell | 轨道模型 | 用原子轨道及其电子概率分布描述原子电子结构的模型。 | 复数：Orbitalmodelle |
+| das Orbital | 原子轨道 | 描述电子空间状态的波函数，一个轨道最多容纳两个自旋相反的电子。 | 复数：Orbitale |
+| die Elektronenkonfiguration | 电子排布 | 电子在各电子层、亚层和轨道中的分配方式。 | 复数：Elektronenkonfigurationen |
+| die Unterschale | 电子亚层 | 同一主电子层内按角动量量子数进一步划分的状态集合。 | 复数：Unterschalen；s、p、d、f 亚层分别最多容纳 2、6、10、14 个电子 |
+| die Hauptquantenzahl | 主量子数 | 标识电子主层的量子数，取正整数。 | 复数：Hauptquantenzahlen；符号：n |
+| die Nebenquantenzahl | 角量子数 | 标识同一主层内不同亚层及轨道角动量的量子数。 | 复数：Nebenquantenzahlen；符号：l；取值 0 至 n−1 |
+| die Bindungsenergie | 结合能 | 将束缚体系拆分为分离组分所需的能量。 | 复数：Bindungsenergien；本讲涉及电子与原子核的束缚 |
+| das Energieniveau | 能级 | 量子系统允许具有的某一能量值。 | 复数：Energieniveaus |
+| der Kernradius | 核半径 | 表征原子核大小的长度尺度，大致随质量数的立方根增大。 | 复数：Kernradien；R ∝ A¹ᐟ³ |
+| die Atommasse | 原子质量 | 单个原子的质量，主要来自原子核。 | 复数：Atommassen；可用 kg 或 u 表示 |
+| die relative Atommasse | 相对原子质量 | 原子质量与统一原子质量单位之比，为无量纲量。 | 复数：relative Atommassen；符号：Aᵣ |
+| die Atommasseneinheit | 原子质量单位 | 碳-12 原子质量的十二分之一，常用于表示原子和粒子的质量。 | 复数：Atommasseneinheiten；符号：u；约 1.661 × 10⁻²⁷ kg |
+| das Valenzelektron | 价电子 | 通常位于最外层、对原子的成键与化学性质起关键作用的电子。 | 复数：Valenzelektronen |
+| das Elektronen-Punktdiagramm | 电子点式 | 以元素符号周围的点表示价电子的图示。 | 复数：Elektronen-Punktdiagramme；也称 Lewis-Symbol |
+| das Hauptgruppenelement | 主族元素 | 周期表中属于主族的元素，其价电子排布具有规律性。 | 复数：Hauptgruppenelemente |
+| die Reaktionsfreudigkeit | 反应活性 | 物质容易发生化学反应的程度。 | 通常无复数 |
+| das Periodensystem | 元素周期表 | 按原子序数排列元素、体现电子结构与化学性质周期性变化的表。 | 复数：Periodensysteme；缩写：PSE |
+| die Ordnungszahl | 原子序数 | 原子核中的质子数，用于确定元素在周期表中的位置。 | 复数：Ordnungszahlen；符号：Z |
+| die Protonenzahl | 质子数 | 一个原子核中质子的数量，与原子序数相同。 | 复数：Protonenzahlen |
+| die Kernladungszahl | 核电荷数 | 以元电荷为单位表示的原子核正电荷数，等于质子数。 | 复数：Kernladungszahlen；符号：Z |
+| die Massenzahl | 质量数 | 原子核中质子数与中子数之和，为整数。 | 复数：Massenzahlen；符号：A；A = Z + N |
+| die Nukleonenzahl | 核子数 | 一个原子核内质子和中子的总数，即质量数。 | 复数：Nukleonenzahlen |
+| die Periode | 周期 | 本讲指周期表中的一横行，体现电子层填充的规律。 | 复数：Perioden |
+| die Gruppe | 族 | 本讲指周期表中的一纵列，同族元素常具有相似的价电子结构。 | 复数：Gruppen |
+| das Alkalimetall | 碱金属 | 周期表第一族中氢以外的金属，通常易失去一个价电子。 | 复数：Alkalimetalle |
+| das Halogen | 卤素 | 周期表第 17 族元素，常易获得一个电子形成负离子。 | 复数：Halogene |
+| das Edelgas | 稀有气体 | 周期表第 18 族元素，最外电子层充满，通常化学活性较低。 | 复数：Edelgase |
+| das Metall | 金属 | 通常具有良好导电性、导热性和金属光泽的一类物质。 | 复数：Metalle |
+| das Nichtmetall | 非金属 | 具有不同于典型金属性质的一类元素。 | 复数：Nichtmetalle |
+| das Halbmetall | 类金属 | 部分性质介于典型金属与非金属之间的元素类别。 | 复数：Halbmetalle |
+| der Halbleiter | 半导体材料 | 导电能力介于导体与绝缘体之间、可受温度或掺杂等影响的材料。 | 复数：Halbleiter |
+| das Lithium | 锂 | 原子序数为 3 的碱金属，其电子排布可用于说明新电子层的开始。 | 元素名，通常无复数；符号：Li |
+| der Kohlenstoff | 碳 | 构成有机物骨架的重要元素，具有多种同位素。 | 元素名，通常无复数；符号：C |
+| das Natrium | 钠 | 常形成一价阳离子的碱金属，也是常见的生物必需元素。 | 元素名，通常无复数；符号：Na |
+| das Kalium | 钾 | 常形成一价阳离子的碱金属，也是重要的生物必需元素。 | 元素名，通常无复数；符号：K |
+| das Magnesium | 镁 | 常形成二价阳离子的金属，也是叶绿素的组成元素。 | 元素名，通常无复数；符号：Mg |
+| das Calcium | 钙 | 常形成二价阳离子的金属，是骨骼和多种矿物的组成元素。 | 元素名，通常无复数；符号：Ca |
+| der Phosphor | 磷 | 参与核酸、细胞膜和生物能量传递的重要元素。 | 元素名，通常无复数；符号：P |
+| der Schwefel | 硫 | 存在于部分氨基酸和多种矿物中的元素。 | 元素名，通常无复数；符号：S |
+| das Chlor | 氯 | 属于卤素，常以氯离子的形式存在于盐类和生物体内。 | 元素名，通常无复数；符号：Cl |
+| das Eisen | 铁 | 广泛存在于地壳矿物中，也是血红蛋白等的组成元素。 | 元素名，通常无复数；符号：Fe |
+| das Zink | 锌 | 参与多种酶功能的金属元素，在生物体中通常属于微量元素。 | 元素名，通常无复数；符号：Zn |
+| das Kupfer | 铜 | 具有良好导电性的金属，也是部分生物酶所需的微量元素。 | 元素名，通常无复数；符号：Cu |
+| das Jod | 碘 | 卤素元素，是人体合成甲状腺激素所需的微量元素。 | 元素名，通常无复数；符号：I |
+| das Blei | 铅 | 原子序数为 82 的重金属，部分铀系衰变链最终生成铅的稳定同位素。 | 元素名，通常无复数；符号：Pb |
+| das Mengenelement | 常量元素 | 生物体所需量相对较大的必需元素，如钙和钾。 | 复数：Mengenelemente |
+| das Spurenelement | 微量元素 | 在生物体中含量很低的元素，其中部分是生命活动必需的。 | 复数：Spurenelemente |
+| das Enzym | 酶 | 促进生物化学反应而不被反应净消耗的生物催化剂。 | 复数：Enzyme |
+| das Hämoglobin | 血红蛋白 | 红细胞中含铁、参与氧运输的蛋白质。 | 通常单数 |
+| der Grundzustand | 基态 | 量子系统能够处于的最低能量状态。 | 复数：Grundzustände |
+| die Anregung | 激发 | 系统吸收能量并进入较高能量状态的过程。 | 复数：Anregungen |
+| der angeregte Zustand | 激发态 | 能量高于基态的量子状态。 | 复数：angeregte Zustände |
+| die Flammenfärbung | 焰色 | 某些元素受热激发后发出的特征颜色，可用于鉴别。 | 复数：Flammenfärbungen |
+| die Spektrallinie | 谱线 | 光谱中对应特定波长的窄线，反映离散能级间的跃迁。 | 复数：Spektrallinien |
+| die Natrium-D-Linie | 钠 D 线 | 钠原子在约 589 nm 附近的特征黄色谱线，实际为相邻双线。 | 复数：Natrium-D-Linien |
+| die Fraunhofer-Linie | 夫琅禾费线 | 太阳光谱中的暗吸收线，与特定元素或分子的吸收有关。 | 复数：Fraunhofer-Linien |
+| das Nukleon | 核子 | 构成原子核的粒子，包括质子和中子。 | 复数：Nukleonen |
+| das Nuklid | 核素 | 由确定的质子数和中子数所界定的原子种类。 | 复数：Nuklide |
+| das Isotop | 同位素 | 质子数相同而中子数不同的核素。 | 复数：Isotope |
+| das Radionuklid | 放射性核素 | 原子核不稳定、会自发发生放射性衰变的核素。 | 复数：Radionuklide |
+| die Radioaktivität | 放射性 | 不稳定原子核自发转变并发出粒子或电磁辐射的性质。 | 通常无复数 |
+| radioaktiv | 放射性的 | 具有自发核衰变性质的。 | 形容词 |
+| die ionisierende Strahlung | 电离辐射 | 能量足以使原子或分子失去电子并形成离子的辐射。 | 复数：ionisierende Strahlungen |
+| die Fluoreszenz | 荧光 | 物质吸收能量后迅速发光、停止激发后很快消失的现象。 | 复数：Fluoreszenzen |
+| der Alpha-Zerfall | α 衰变 | 原子核发射一个氦-4 核，质量数减少 4、核电荷数减少 2。 | 复数：Alpha-Zerfälle；符号：α |
+| das Alpha-Teilchen | α 粒子 | 由两个质子和两个中子组成的氦-4 原子核。 | 复数：Alpha-Teilchen |
+| der Beta-Minus-Zerfall | β⁻ 衰变 | 核内中子转化为质子并放出电子和电子反中微子，质量数不变。 | 复数：Beta-Minus-Zerfälle；核电荷数增加 1 |
+| der Beta-Plus-Zerfall | β⁺ 衰变 | 核内质子转化为中子并放出正电子和电子中微子，质量数不变。 | 复数：Beta-Plus-Zerfälle；核电荷数减少 1 |
+| das Positron | 正电子 | 电子的反粒子，质量与电子相同、电荷为正。 | 复数：Positronen；符号：e⁺ |
+| das Elektron-Neutrino | 电子中微子 | 可在 β⁺ 衰变等过程中产生的一类不带电的轻子。 | 复数：Elektron-Neutrinos；符号：νₑ |
+| das Elektron-Antineutrino | 电子反中微子 | 电子中微子的反粒子，可在 β⁻ 衰变中产生。 | 复数：Elektron-Antineutrinos；符号：ν̄ₑ |
+| der Gamma-Zerfall | γ 衰变 | 激发态原子核通过发射高能光子退激，质量数和核电荷数均不改变。 | 复数：Gamma-Zerfälle；符号：γ |
+| das Gammaquant | γ 光子 | 原子核退激等过程产生的高能电磁辐射量子。 | 复数：Gammaquanten |
+| der Mutterkern | 母核 | 放射性衰变开始前的原子核。 | 复数：Mutterkerne |
+| der Tochterkern | 子核 | 由母核衰变生成的原子核。 | 复数：Tochterkerne |
+| das Zerfallsprodukt | 衰变产物 | 放射性衰变后生成的核素或其他产物。 | 复数：Zerfallsprodukte |
+| die Kernumwandlung | 核转变 | 原子核的组成或能量状态发生变化的过程。 | 复数：Kernumwandlungen |
+| das Zerfallsgesetz | 衰变定律 | 描述大量同类放射性原子核的剩余数量随时间指数减少的规律。 | 复数：Zerfallsgesetze；N(t) = N₀·exp(−λt) |
+| die Zerfallskonstante | 衰变常数 | 表征某核素单位时间内衰变概率的常数。 | 复数：Zerfallskonstanten；符号：λ；单位：s⁻¹ |
+| die Zerfallsrate | 衰变率 | 单位时间内发生衰变的原子核数，即放射性活度。 | 复数：Zerfallsraten；A = λN；单位：Bq = s⁻¹ |
+| die Halbwertszeit | 半衰期 | 大量同类放射性原子核的数量减少到原来一半所需的时间。 | 复数：Halbwertszeiten；T₁/₂ = ln(2)/λ |
+| die Exponentialfunktion | 指数函数 | 自变量出现在指数位置的函数，可描述放射性衰变等过程。 | 复数：Exponentialfunktionen |
+| exponentiell | 指数的；呈指数变化的 | 变化速度与当前数量成比例的变化形式。 | 形容词；指数衰减：exponentieller Zerfall |
+| die Radiokarbonmethode | 放射性碳定年法 | 利用有机遗存中碳-14 的衰变估算其停止与环境交换碳以来的时间。 | 通常单数；也称 ¹⁴C-Methode；年代结果需校准 |
+| das Isotopenverhältnis | 同位素比值 | 同一元素的不同同位素数量之比，可用于定年和来源研究。 | 复数：Isotopenverhältnisse |
+| die kosmische Strahlung | 宇宙射线 | 来自宇宙的高能粒子及其产生的次级辐射，参与大气中碳-14 的生成。 | 通常单数 |
+| die Altersbestimmung | 定年；年龄测定 | 利用物理或化学指标确定样品形成或某一事件发生的时间。 | 复数：Altersbestimmungen |
+| zerfallen | 衰变 | 不稳定原子核自发转变为其他核状态或核素。 | 不可分动词；zerfällt – zerfiel – ist zerfallen |
+| ionisieren | 使电离 | 使原子或分子失去或获得电子而带电。 | 动词；ionisiert – ionisierte – hat ionisiert |
+| anregen | 激发 | 向系统传递能量，使其进入较高能量状态。 | 可分动词；regt an – regte an – hat angeregt |
