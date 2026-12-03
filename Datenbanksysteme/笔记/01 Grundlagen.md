@@ -15,7 +15,27 @@
 | 事务、并发同步、恢复 | 事务把多个操作组成一个逻辑单位。并发同步协调同时执行的事务，恢复机制处理系统崩溃后的数据 |
 | 查询、报表和接口 | 支持临时查询、生成报表，也提供应用编程接口及与其他数据库系统的接口 |
 
-第 12 页还提到 **Codd 的十二条规则（Codds zwölf Regeln）**，作为关系数据库系统的背景。
+### Codd 的十二条规则（Codds zwölf Regeln）
+
+Codd 用第 1–12 条判断一个 DBMS 是否完整支持关系模型，第 0 条是总原则
+
+| 编号 | 规则（中文／Deutsch） | 中文要点 | Kernaussage auf Deutsch |
+| --- | --- | --- | --- |
+| 0 | 基础规则／Grundregel | 关系型 DBMS 必须能够完全依靠自身的关系功能管理数据库 | Ein relationales DBMS muss Datenbanken vollständig mit seinen relationalen Funktionen verwalten können |
+| 1 | 信息规则／Informationsregel | 在逻辑层，数据库中的所有信息都以表中的值表示 | Auf logischer Ebene werden alle Informationen als Werte in Tabellen dargestellt |
+| 2 | 保证访问规则／Regel des garantierten Zugriffs | 每个原子值都可以通过表名、主键值和列名定位 | Jeder atomare Wert ist über Tabellenname, Primärschlüsselwert und Spaltenname logisch zugänglich |
+| 3 | 系统化处理空值／Systematische Behandlung von Nullwerten | 系统以不依赖数据类型的 `NULL` 表示缺失或不适用的信息。`NULL` 与零、空字符串和空格串有区别 | `NULL` steht unabhängig vom Datentyp für fehlende oder nicht anwendbare Angaben und unterscheidet sich von Null, der leeren Zeichenkette und einer Folge von Leerzeichen |
+| 4 | 动态关系目录／Dynamischer relationaler Online-Katalog | 元数据像普通数据一样以关系形式存储，授权用户可用同一种关系语言查询目录 | Der Katalog stellt Metadaten wie gewöhnliche Daten relational dar. Berechtigte können ihn mit derselben relationalen Sprache abfragen |
+| 5 | 完备的数据语言／Umfassende Datensprache | 至少有一种定义明确的关系语言，支持数据和视图定义、数据查询与修改、完整性约束、授权以及事务的开始、提交和回滚 | Mindestens eine klar definierte relationale Sprache unterstützt Daten- und Sichtdefinition, Datenabfrage und -änderung, Integritätsbedingungen, Berechtigungen sowie Beginn, Abschluss und Rücknahme von Transaktionen |
+| 6 | 视图更新规则／Regel zur Aktualisierbarkeit von Sichten | 凡是理论上可更新的视图，系统都应支持更新。如果视图中的插入、修改或删除能明确映射到基表，系统就应允许该操作 | Das System unterstützt Einfügen, Ändern und Löschen über alle Sichten, bei denen sich die jeweilige Änderung eindeutig auf die Basistabellen abbilden lässt |
+| 7 | 集合级插入、更新与删除／Mengenorientiertes Einfügen, Ändern und Löschen | 查询、插入、更新和删除都能把基关系或派生关系作为整体处理。一次操作可以涉及多行 | Abfragen, Einfügen, Ändern und Löschen können eine Basisrelation oder eine abgeleitete Relation als Ganzes behandeln |
+| 8 | 物理数据独立性／Physische Datenunabhängigkeit | 改变存储方式或访问方法时，应用逻辑仍可照常运行。例如为课程号增加索引 | Änderungen an Speicherformaten oder Zugriffsmethoden wie Indizes lassen die Anwendungslogik unberührt |
+| 9 | 逻辑数据独立性／Logische Datenunabhängigkeit | 对基表作无信息损失的调整时，只要理论上可以保留原接口，现有应用就应能继续使用。例如拆表后用视图维持原接口 | Informationserhaltende Änderungen an Basistabellen lassen Anwendungen unverändert nutzbar, sofern sich ihre bisherige Schnittstelle erhalten lässt |
+| 10 | 完整性独立性／Integritätsunabhängigkeit | 用关系语言声明完整性约束，由数据库目录保存、DBMS 统一执行。例如声明外键约束 | Integritätsbedingungen werden in der relationalen Sprache definiert, im Katalog gespeichert und vom DBMS durchgesetzt |
+| 11 | 分布独立性／Verteilungsunabhängigkeit | 数据首次分布到多个节点或重新分布时，应用应能继续用原有逻辑访问数据 | Die Anwendungslogik bleibt bei erstmaliger Verteilung oder späterer Umverteilung der Daten unverändert nutzbar |
+| 12 | 不可绕过规则／Nichtunterwanderungsregel | 如果系统还提供逐条记录操作的底层接口，该接口也必须遵守通过关系语言定义的完整性约束 | Eine eventuell vorhandene Schnittstelle für Einzeloperationen darf die in der relationalen Sprache festgelegten Integritätsbedingungen nicht umgehen |
+
+与讲义第 12 页的术语对照，**数据目录（Datenkatalog）** 对应第 4 条，**数据访问与事务（Datenzugriff und Transaktionen）** 可联系第 2、5、7 条，**用户／应用视图（Benutzer- und Anwendungssichten）** 可联系第 5、6 条，**完整性约束（Integritätsbedingungen）** 可联系第 5、10、12 条。第 8、9 条可结合下一节的数据独立性一起复习。
 
 ## 二. 数据库怎样抽象数据？
 
