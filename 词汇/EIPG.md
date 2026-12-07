@@ -595,3 +595,155 @@
 | zerfallen | 衰变 | 不稳定原子核自发转变为其他核状态或核素。 | 不可分动词；zerfällt – zerfiel – ist zerfallen |
 | ionisieren | 使电离 | 使原子或分子失去或获得电子而带电。 | 动词；ionisiert – ionisierte – hat ionisiert |
 | anregen | 激发 | 向系统传递能量，使其进入较高能量状态。 | 可分动词；regt an – regte an – hat angeregt |
+
+# 化学键、矿物、水与有机物
+
+| 单词 | 中文 | 解释 | 词形与用法 |
+| --- | --- | --- | --- |
+| die Substanz | 物质 | 具有一定组成和性质的材料，本讲讨论天然物质的多样性。 | 复数：Substanzen |
+| die chemische Verbindung | 化合物 | 由两种或更多元素按一定组成关系结合形成的纯物质。 | 复数：chemische Verbindungen |
+| die chemische Bindung | 化学键 | 将原子或离子结合成分子、晶体等结构的相互作用。 | 复数：chemische Bindungen |
+| die Edelgaskonfiguration | 稀有气体电子构型 | 与相邻稀有气体相似的满价电子层结构，可帮助解释许多元素的成键倾向。 | 复数：Edelgaskonfigurationen |
+| die Ionenbindung | 离子键 | 带相反电荷的离子之间的静电吸引作用，常形成离子晶体。 | 复数：Ionenbindungen |
+| die metallische Bindung | 金属键 | 金属中正离子实与离域电子之间的结合，是金属导电等性质的基础。 | 复数：metallische Bindungen |
+| die kovalente Bindung | 共价键 | 原子通过共用电子对形成的化学键。 | 复数：kovalente Bindungen；也称 Atombindung |
+| die elektrostatische Kraft | 静电力 | 电荷之间的吸引或排斥作用，参与离子等的结合。 | 复数：elektrostatische Kräfte |
+| die Elektronenübertragung | 电子转移 | 电子从一个原子或粒子转移到另一个的过程，本讲以钠和氯为例。 | 复数：Elektronenübertragungen |
+| das Elektronenpaar | 电子对 | 成对的两个电子，共价键可由两个原子共用电子对形成。 | 复数：Elektronenpaare |
+| das Natriumchlorid | 氯化钠 | 由钠离子和氯离子构成的离子化合物，固态时形成晶格。 | 通常无复数；化学式：NaCl；俗名：Kochsalz |
+| das Natriumkation | 钠阳离子 | 钠原子失去一个电子后形成的带一个正电荷的离子。 | 复数：Natriumkationen；符号：Na⁺ |
+| das Chloridanion | 氯阴离子 | 氯原子获得一个电子后形成的带一个负电荷的离子。 | 复数：Chloridanionen；符号：Cl⁻ |
+| die Ionenbildung | 离子形成 | 原子或原子团通过得失电子等过程形成带电粒子。 | 通常单数 |
+| der Ionenkristall | 离子晶体 | 正负离子按一定空间规律排列形成的晶体。 | 复数：Ionenkristalle |
+| der Kristall | 晶体 | 内部组成粒子按一定空间规律有序排列的固体。 | 复数：Kristalle |
+| das Kristallgitter | 晶格 | 描述晶体内部周期性空间排列的格子结构。 | 复数：Kristallgitter |
+| der Ionenradius | 离子半径 | 表征离子大小的尺度，影响晶体的排列与结合。 | 复数：Ionenradien |
+| die Packungsdichte | 堆积密度 | 本讲指原子或离子在晶体空间中排列的紧密程度。 | 复数：Packungsdichten |
+| die Kristallstruktur | 晶体结构 | 晶体内部原子、离子或分子的有序空间排列。 | 复数：Kristallstrukturen |
+| der Diamant | 金刚石 | 碳原子形成牢固三维共价网络的矿物，莫氏硬度为 10。 | 复数：Diamanten；化学式：C |
+| der Graphit | 石墨 | 碳原子形成层状结构的矿物，层间结合较弱，易沿层滑动。 | 复数：Graphite；化学式：C |
+| die Härte | 硬度 | 矿物抵抗刻划的能力，是鉴定矿物的重要性质。 | 复数：Härten；本讲采用莫氏相对硬度 |
+| die Mohsskala | 莫氏硬度表 | 依据矿物相互刻划能力排列的 1 至 10 级相对硬度标尺。 | 通常单数；级差不代表等量的硬度差 |
+| der Korund | 刚玉 | 莫氏硬度为 9 的氧化铝矿物，红宝石和蓝宝石属于其变种。 | 复数：Korunde；化学式：Al₂O₃ |
+| der Topas | 黄玉 | 莫氏硬度为 8 的硅酸盐矿物，是硬度表中的标准矿物。 | 复数：Topase |
+| der Orthoklas | 正长石 | 钾长石的一种，莫氏硬度为 6。 | 复数：Orthoklase；化学式：KAlSi₃O₈ |
+| der Apatit | 磷灰石 | 含磷酸根的矿物族，是莫氏硬度 5 的标准矿物。 | 复数：Apatite |
+| der Fluorit | 萤石 | 由钙和氟构成的卤化物矿物，莫氏硬度为 4。 | 复数：Fluorite；化学式：CaF₂ |
+| der Talk | 滑石 | 质软的层状硅酸盐矿物，莫氏硬度为 1。 | 复数：Talke |
+| die Kristallisation | 结晶作用 | 物质形成具有有序晶体结构的固体的过程，可发生于熔体、溶液等。 | 复数：Kristallisationen |
+| der Festkörper | 固体 | 具有相对稳定形状和体积的物体，矿物通常属于晶态固体。 | 复数：Festkörper |
+| die chemische Zusammensetzung | 化学组成 | 物质所含元素或化学组分及其相对比例。 | 复数：chemische Zusammensetzungen |
+| die Kristallfläche | 晶面 | 晶体外部规则的平面，反映内部有序结构。 | 复数：Kristallflächen |
+| kristallin | 晶质的 | 内部组成粒子具有长程有序排列的。 | 形容词 |
+| anorganisch | 无机的 | 属于无机物或无机化学范畴的，本讲用于描述多数矿物。 | 形容词 |
+| gesteinsbildend | 造岩的 | 作为岩石主要或常见组成部分的。 | 形容词；常见搭配：gesteinsbildende Minerale |
+| die Ausfällung | 沉淀析出 | 溶液中的组分形成难溶固体并析出的过程。 | 复数：Ausfällungen |
+| das Magma | 岩浆 | 地下的高温岩石熔体，可含晶体和气体，冷却可形成矿物。 | 复数：Magmen |
+| die Sedimentation | 沉积作用 | 搬运中的颗粒等在一定环境中堆积的过程。 | 复数：Sedimentationen |
+| die Durchsichtigkeit | 透明性 | 矿物允许光穿透的程度，可辅助鉴定矿物。 | 通常无复数 |
+| der Glanz | 光泽 | 矿物表面反射光线时呈现的外观，如金属光泽或玻璃光泽。 | 通常单数 |
+| der Bruch | 断口 | 矿物沿非解理面破裂后形成的表面及其形态。 | 复数：Brüche |
+| die Spaltbarkeit | 解理性 | 矿物沿特定晶体方向较容易裂开的性质。 | 通常无复数 |
+| muschelig | 贝壳状的 | 断口呈弯曲、类似贝壳内面的形态。 | 形容词；常见搭配：muscheliger Bruch |
+| faserig | 纤维状的 | 呈细长纤维形态的，可描述矿物结构或断口。 | 形容词 |
+| splitterig | 碎片状的 | 破裂后形成细长、尖锐碎片的。 | 形容词 |
+| die Salzsäure | 盐酸 | 氯化氢的水溶液，可用于观察碳酸盐矿物的起泡反应。 | 通常无复数；溶质化学式：HCl |
+| die Mineralgruppe | 矿物类群 | 按组成或结构等共同特征归为一类的矿物集合。 | 复数：Mineralgruppen |
+| das Silikat | 硅酸盐 | 以硅氧四面体及其连接结构为基础的一类化合物或矿物。 | 复数：Silikate |
+| das Inselsilikat | 岛状硅酸盐 | 硅氧四面体彼此不直接共享氧、相对独立存在的一类硅酸盐。 | 复数：Inselsilikate；基本阴离子：SiO₄⁴⁻ |
+| das Gruppensilikat | 双四面体硅酸盐 | 两个硅氧四面体共享一个氧，形成独立双四面体组的一类硅酸盐。 | 复数：Gruppensilikate；基本阴离子：Si₂O₇⁶⁻ |
+| das Schichtsilikat | 层状硅酸盐 | 硅氧四面体连接成片层结构的一类硅酸盐。 | 复数：Schichtsilikate |
+| das Kettensilikat | 链状硅酸盐 | 硅氧四面体连接成链的一类硅酸盐，单链与双链结构有所不同。 | 复数：Kettensilikate |
+| der Quarz | 石英 | 由二氧化硅构成的常见造岩矿物，硬度较高且耐化学风化。 | 复数：Quarze；化学式：SiO₂；莫氏硬度：7 |
+| verwitterungsbeständig | 耐风化的 | 不易在地表环境中被风化分解或改变的。 | 形容词 |
+| der Feldspat | 长石 | 地壳中非常常见的铝硅酸盐矿物族，包括斜长石和碱性长石。 | 复数：Feldspäte |
+| der Plagioklas | 斜长石 | 以钠、钙端元之间的成分变化为特征的长石系列。 | 复数：Plagioklase |
+| der Alkalifeldspat | 碱性长石 | 主要含钾、钠的长石类群。 | 复数：Alkalifeldspäte |
+| der Amphibol | 角闪石 | 具有双链硅氧结构的矿物族，常见于多种火成岩和变质岩。 | 复数：Amphibole |
+| der Pyroxen | 辉石 | 具有单链硅氧结构的矿物族，常见于玄武岩等火成岩。 | 复数：Pyroxene |
+| das magmatische Gestein | 火成岩 | 岩浆或熔岩冷却固结形成的岩石。 | 复数：magmatische Gesteine |
+| der Granit | 花岗岩 | 常由石英、长石及云母等多种矿物构成的深成火成岩。 | 复数：Granite |
+| der Basalt | 玄武岩 | 常呈深色、颗粒较细的火山岩，辉石等是其常见组分。 | 复数：Basalte |
+| der Glimmer | 云母 | 具有层状结构、容易沿一个方向剥成薄片的硅酸盐矿物族。 | 复数：Glimmer |
+| der Biotit | 黑云母 | 颜色通常较深、富含铁和镁的云母类矿物。 | 复数：Biotite |
+| der Muskovit | 白云母 | 颜色通常较浅、富含钾和铝的云母矿物。 | 复数：Muskovite |
+| das Tonmineral | 黏土矿物 | 粒度常很细、通常具有层状结构的一类矿物，影响土壤保水和养分保持。 | 复数：Tonminerale |
+| der Illit | 伊利石 | 常见的含钾层状黏土矿物。 | 复数：Illite |
+| der Kaolinit | 高岭石 | 由硅氧四面体片与铝氧八面体片组成 1:1 型层结构的黏土矿物。 | 复数：Kaolinite |
+| die Schichtstruktur | 层状结构 | 结构单元按层排列的组织形式，可影响解理及层间相互作用。 | 复数：Schichtstrukturen |
+| feinstkörnig | 极细粒的 | 组成颗粒非常细小的，本讲用于描述黏土矿物。 | 形容词 |
+| die chemische Verwitterung | 化学风化 | 矿物通过溶解、水解、氧化等反应改变组成或结构的过程。 | 通常无复数 |
+| die Bodenfruchtbarkeit | 土壤肥力 | 土壤支持植物生长并提供水分和养分等条件的能力。 | 通常无复数 |
+| das Sedimentgestein | 沉积岩 | 沉积物经固结等成岩过程形成的岩石。 | 复数：Sedimentgesteine |
+| das Nichtsilikat | 非硅酸盐矿物 | 不属于硅酸盐类的矿物总称，包括碳酸盐、氧化物等。 | 复数：Nichtsilikate；讲义拼写：Nicht-Silikate |
+| das Erz | 矿石 | 含有可供经济提取的有用矿物或元素的天然物质集合。 | 复数：Erze |
+| das Karbonat | 碳酸盐 | 含碳酸根的化合物或矿物类别，如方解石和白云石。 | 复数：Karbonate；阴离子：CO₃²⁻ |
+| der Calcit | 方解石 | 碳酸钙的一种晶体形式，常见于石灰岩，莫氏硬度为 3。 | 复数：Calcite；化学式：CaCO₃ |
+| der Dolomit | 白云石；白云岩 | 既可指钙镁碳酸盐矿物，也可指主要由该矿物组成的岩石，须按语境区分。 | 复数：Dolomite；矿物化学式：CaMg(CO₃)₂ |
+| der Aragonit | 文石 | 与方解石化学组成相同、晶体结构不同的碳酸钙矿物。 | 复数：Aragonite；化学式：CaCO₃ |
+| das Calciumcarbonat | 碳酸钙 | 可形成方解石或文石等矿物，是石灰及水泥生产的重要原料。 | 通常无复数；化学式：CaCO₃；讲义也写 Calcium-Karbonat |
+| das Calciumoxid | 氧化钙 | 碳酸钙受热分解可生成的氧化物，同时释放二氧化碳。 | 通常无复数；化学式：CaO；俗名：Branntkalk |
+| der Zement | 水泥 | 与水混合后可硬化的建筑胶凝材料，其生产涉及碳酸盐原料的分解。 | 复数：Zemente |
+| das Halogenid | 卤化物 | 以卤素负离子为主要阴离子的一类化合物或矿物。 | 复数：Halogenide；如氯化物 |
+| der Halit | 石盐 | 氯化钠的天然矿物形式，可由含盐水蒸发结晶形成。 | 复数：Halite；化学式：NaCl |
+| das Sediment | 沉积物 | 由搬运、沉降或化学、生物过程等形成的堆积物。 | 复数：Sedimente |
+| das Oxid | 氧化物 | 氧与另一元素结合形成的化合物，矿物中包含多种重要金属氧化物。 | 复数：Oxide |
+| der Hämatit | 赤铁矿 | 重要的氧化铁矿物和铁矿石组分。 | 复数：Hämatite；化学式：Fe₂O₃ |
+| der Magnetit | 磁铁矿 | 具有明显磁性的氧化铁矿物，是重要铁矿石组分。 | 复数：Magnetite；化学式：Fe₃O₄ |
+| das Sulfat | 硫酸盐 | 含硫酸根的化合物或矿物类别，如石膏。 | 复数：Sulfate；阴离子：SO₄²⁻ |
+| der Gips | 石膏 | 含结晶水的硫酸钙矿物，可由含盐水蒸发等过程形成。 | 复数：Gipse；化学式：CaSO₄·2H₂O；莫氏硬度：2 |
+| das Sulfid | 硫化物 | 硫与金属等形成的一类化合物，许多成员是重要矿石矿物。 | 复数：Sulfide |
+| der Galenit | 方铅矿 | 铅的硫化物矿物，是重要的铅矿石组分。 | 复数：Galenite；化学式：PbS；同义名：Bleiglanz |
+| das Aggregat | 集合体 | 多个矿物颗粒或其他组分结合形成的整体，各组分保留自身特征。 | 复数：Aggregate |
+| die Mineralogie | 矿物学；矿物组成 | 既指研究矿物的学科，本讲也用来表示岩石所含矿物及其相对比例。 | 通常单数 |
+| das Gefüge | 岩石组构 | 岩石中各组成部分的大小、形状及空间排列特征。 | 复数：Gefüge |
+| das Wassermolekül | 水分子 | 由两个氢原子和一个氧原子组成的弯曲形极性分子。 | 复数：Wassermoleküle；化学式：H₂O |
+| die Knallgasreaktion | 氢氧化合反应 | 氢气与氧气反应生成水并释放能量的化学反应。 | 复数：Knallgasreaktionen；2 H₂ + O₂ → 2 H₂O |
+| der Dipol | 偶极子 | 具有空间上分离的正负电荷中心的体系，水分子具有永久电偶极。 | 复数：Dipole |
+| das Dipolmoment | 偶极矩 | 表征正负电荷分离程度及方向的物理量。 | 复数：Dipolmomente |
+| die Partialladung | 部分电荷 | 共价键中电子分布不均造成的局部正负电荷，不等于完整离子电荷。 | 复数：Partialladungen；符号：δ⁺、δ⁻ |
+| die Wasserstoffbrückenbindung | 氢键 | 与电负性较强原子成键的氢与另一适当原子之间的吸引作用，连接水分子等。 | 复数：Wasserstoffbrückenbindungen |
+| die Van-der-Waals-Kraft | 范德华力 | 原子或分子之间由永久或瞬时电荷分布等引起的较弱相互作用。 | 复数：Van-der-Waals-Kräfte |
+| die Nebenvalenzbindung | 次价键 | 对分子间较弱结合的传统称呼，本讲以氢键为例。 | 复数：Nebenvalenzbindungen |
+| der Cluster | 团簇 | 多个水分子等通过相互作用暂时结合形成的集合。 | 复数：Cluster |
+| intermolekular | 分子间的 | 发生在不同分子之间的，如水分子之间的氢键作用。 | 形容词 |
+| die Kohäsion | 内聚作用 | 同种物质内部粒子相互吸引的作用。 | 通常无复数 |
+| die Oberflächenspannung | 表面张力 | 液体表面倾向于缩小面积的性质，与表面分子的受力状态有关。 | 复数：Oberflächenspannungen；单位：N/m |
+| die Dichteanomalie | 密度反常 | 水在通常压力下约 4 °C 时密度最大、结冰时体积增大的特性。 | 复数：Dichteanomalien |
+| das Lösungsmittel | 溶剂 | 溶解其他物质、形成溶液的介质，水是重要的极性溶剂。 | 复数：Lösungsmittel |
+| die Lösung | 溶液；溶解 | 可指物质均匀分散形成的混合物，也可指形成这种混合物的过程。 | 复数：Lösungen；须按语境区分 |
+| die Löslichkeit | 溶解度 | 给定条件下某物质能够溶解于某溶剂中的程度。 | 复数：Löslichkeiten；受温度及物质种类等影响 |
+| der Reinstoff | 纯物质 | 具有确定组成和特征性质的单一物质。 | 复数：Reinstoffe |
+| die Destillation | 蒸馏 | 利用组分挥发性差异，经汽化和冷凝进行分离的方法。 | 复数：Destillationen |
+| das destillierte Wasser | 蒸馏水 | 通过蒸馏获得、溶解盐类等杂质大幅减少的水。 | 物质名，通常无复数 |
+| die Säure | 酸 | 可向其他粒子提供质子的物质，本讲讨论其水溶液性质。 | 复数：Säuren |
+| die Base | 碱 | 可接受质子的物质，在水中可使氢氧根离子增多。 | 复数：Basen |
+| die Dissoziation | 解离 | 化合物分离成离子或其他较小组分的过程。 | 复数：Dissoziationen |
+| die Kohlensäure | 碳酸 | 二氧化碳与水反应形成的弱酸，参与天然水的酸碱平衡。 | 通常无复数；化学式：H₂CO₃ |
+| das Hydrogencarbonat | 碳酸氢根；碳酸氢盐 | 本讲反应式中指碳酸失去一个质子后形成的阴离子，也可指含该离子的盐。 | 复数：Hydrogencarbonate；离子式：HCO₃⁻ |
+| das Hydroxidion | 氢氧根离子 | 带一个负电荷的离子，在水溶液酸碱平衡中起重要作用。 | 复数：Hydroxidionen；符号：OH⁻ |
+| der pH-Wert | pH 值 | 衡量溶液酸碱性的指标，等于氢离子活度的负十进对数。 | 复数：pH-Werte；稀溶液中可用氢离子浓度近似；25 °C 时中性水约为 pH 7 |
+| sauer | 酸性的 | 本讲指水溶液中氢离子活度高于中性条件的状态。 | 形容词；同温度下 pH 越低，酸性越强 |
+| basisch | 碱性的 | 本讲指水溶液中氢氧根相对增多、pH 高于同温度中性值的状态。 | 形容词 |
+| das Trockeneis | 干冰 | 固态二氧化碳，在常压下受热直接升华。 | 物质名，无复数；化学式：CO₂ |
+| die Verbrennung | 燃烧 | 物质与氧化剂反应并释放能量的过程，本讲涉及碳的燃烧。 | 复数：Verbrennungen |
+| die Respiration | 呼吸作用 | 生物通过代谢释放有机物中能量的过程，有氧呼吸可产生二氧化碳。 | 通常无复数 |
+| die organische Verbindung | 有机化合物 | 以碳骨架为基础的一大类化合物，包括多种生命物质。 | 复数：organische Verbindungen |
+| die Glukose | 葡萄糖 | 一种单糖，是植物光合作用形成的重要有机产物。 | 通常无复数；化学式：C₆H₁₂O₆ |
+| die Stärke | 淀粉 | 由葡萄糖单元构成的多糖，是植物的重要储能物质。 | 此义通常无复数 |
+| die Cellulose | 纤维素 | 由葡萄糖单元连接形成的结构多糖，是植物细胞壁的重要组分。 | 通常无复数；也写 Zellulose |
+| das Lignin | 木质素 | 增强植物细胞壁刚性和支撑能力的复杂有机高分子。 | 通常单数 |
+| das Lipid | 脂质 | 通常难溶于水的一大类有机物，可参与膜结构、储能和信号传递。 | 复数：Lipide |
+| das Protein | 蛋白质 | 由氨基酸连接形成的生物大分子，具有催化、运输和结构等功能。 | 复数：Proteine；同义词：Eiweiß |
+| die Aminosäure | 氨基酸 | 含氨基和羧基的有机物，其中一部分是构成蛋白质的基本单元。 | 复数：Aminosäuren |
+| die Membran | 膜 | 分隔细胞与外界或细胞内部区域、调节物质交换的结构。 | 复数：Membranen |
+| der Katalysator | 催化剂 | 加快反应速率而在反应整体中不被净消耗的物质。 | 复数：Katalysatoren |
+| die Nukleinsäure | 核酸 | 由核苷酸组成、参与遗传信息储存和表达的生物大分子。 | 复数：Nukleinsäuren；包括 DNA、RNA |
+| das Nukleotid | 核苷酸 | 由含氮碱基、糖和磷酸基构成的核酸基本单元。 | 复数：Nukleotide |
+| die Desoxyribonukleinsäure | 脱氧核糖核酸 | 储存细胞生物遗传信息的核酸。 | 通常单数；缩写：DNA；德语也用 DNS |
+| die Ribonukleinsäure | 核糖核酸 | 参与遗传信息表达和调控等过程的核酸。 | 通常单数；缩写：RNA；德语也用 RNS |
+| das Chromosom | 染色体 | 由 DNA 及相关蛋白等组成、承载遗传信息的结构。 | 复数：Chromosomen |
+| die Erbinformation | 遗传信息 | 以核酸序列等形式保存、可传递给后代的信息。 | 复数：Erbinformationen |
+| sich lösen | 溶解 | 物质分散进入溶剂并形成均匀混合物，不一定发生离子解离。 | 反身动词；löst sich – löste sich – hat sich gelöst |
+| kristallisieren | 结晶 | 形成具有有序内部结构的晶体。 | 不及物动词；kristallisiert – kristallisierte – ist kristallisiert |
+| dissoziieren | 解离 | 物质分离为离子或其他较小组分。 | 动词；dissoziiert – dissoziierte – ist dissoziiert |
