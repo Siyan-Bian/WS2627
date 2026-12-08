@@ -588,3 +588,216 @@
 | grenzüberschreitend                | 跨境的       | 越过国家或其他行政边界开展联系与活动。                  | 形容词                                                   |
 | transnational                      | 跨国界的      | 强调跨越国家边界的关系及组织方式，而非仅比较各国。            | 形容词                                                   |
 | intensivieren                      | 强化        | 使联系、交换或相互作用更加密集和深入。                  | 动词；intensiviert – intensivierte – hat intensiviert    |
+
+# 发展地理
+
+| 单词 | 中文 | 解释 | 词形与用法 |
+| --- | --- | --- | --- |
+| die Entwicklungsforschung | 发展研究 | 研究发展与欠发展的形成、差异及其理论和实践的领域。 | 通常无复数 |
+| die Entwicklungsgeographie | 发展地理学 | 研究发展差异及其空间、历史、社会和权力关系的地理学领域。 | 通常单数 |
+| die Entwicklung | 发展 | 不仅指数量增加，还包括经济和社会结构、生活条件等的变化。 | 复数：Entwicklungen |
+| der Fortschritt | 进步 | 被视为向更好状态的变化，其评价取决于采用的价值标准。 | 复数：Fortschritte |
+| das Wirtschaftswachstum | 经济增长 | 一个经济体在一定时期内经济产出规模的增加。 | 通常无复数 |
+| der Fortschrittsoptimismus | 进步乐观主义 | 相信科学技术与社会进步将持续改善人类生活的态度。 | 通常无复数 |
+| die Modernisierung | 现代化 | 社会、经济和技术结构向所谓现代形式转变的过程，具体标准具有历史性。 | 复数：Modernisierungen |
+| die Entwicklungshilfe | 发展援助 | 向有关国家或群体提供资金、技术等支持的实践，讲义也批判其权力关系。 | 通常无复数 |
+| die Subsistenzwirtschaft | 自给经济 | 生产主要用于满足生产者及其家庭自身需要的经济形式。 | 通常无复数 |
+| die Dritte Welt | 第三世界 | 历史上用于划分世界的概念，后来常被用于指称贫困国家，现具有明显争议。 | 历史性称谓；不宜视为内部同质的国家类别 |
+| das Entwicklungsland | 发展中国家 | 按某些经济社会指标归类的国家称谓，讲义强调其概括性及等级化风险。 | 复数：Entwicklungsländer |
+| die Unterentwicklung | 欠发展 | 在特定发展框架下被判定为落后的状态，讲义强调其解释与评价并不中立。 | 通常无复数 |
+| das Entwicklungsmodell | 发展模式 | 关于发展目标、路径及其因果关系的概括性框架。 | 复数：Entwicklungsmodelle |
+| die Hierarchisierung | 等级化 | 按优劣或高低将社会、国家等排列为等级的过程。 | 复数：Hierarchisierungen |
+| der Sammelbegriff | 统称 | 将不同对象归入同一名称的概念，可能掩盖内部差异。 | 复数：Sammelbegriffe |
+| das Einkommensniveau | 收入水平 | 个人、群体或地区收入所处的数量水平。 | 复数：Einkommensniveaus |
+| der Wohlstand | 物质富裕程度 | 个人或社会拥有和享用物质资源的程度，不直接等于幸福或公平。 | 通常无复数 |
+| die Einkommensungleichheit | 收入不平等 | 不同个人或群体之间收入分配的不均等程度。 | 复数：Einkommensungleichheiten |
+| die Vermögensverteilung | 财富分配 | 资产及净财富在个人或群体之间的分布状况。 | 复数：Vermögensverteilungen |
+| der Human Development Index | 人类发展指数 | 综合健康、教育和生活水平三个维度衡量平均人类发展成就的指标。 | 通常单数；缩写：HDI |
+| die Schulbesuchsdauer | 受教育年限 | 接受学校教育的年数，HDI 区分平均年限与预期年限。 | 通常单数；平均：durchschnittlich；预期：erwartet |
+| das Bruttonationaleinkommen | 国民总收入 | 一国常住单位取得的初次收入总额，HDI 使用其人均指标衡量生活水平。 | 通常单数；缩写：BNE；区别于按境内生产计量的 BIP |
+| der Lebensstandard | 生活水平 | 可获得的物质生活条件及服务水平。 | 复数：Lebensstandards |
+| die Lebensqualität | 生活质量 | 对生活条件及个人生活体验的综合评价，范围通常超出收入。 | 通常无复数 |
+| die Cantril-Leiter | 坎特里尔阶梯量表 | 让受访者在最差到最好生活之间为自身生活打分的主观评价量表。 | 复数：Cantril-Leitern；通常为 0 至 10 分 |
+| die Modernisierungstheorie | 现代化理论 | 主要从社会内部结构和价值观解释发展差异、强调向现代社会转型的理论。 | 复数：Modernisierungstheorien |
+| das Entwicklungshemmnis | 发展障碍 | 被认为阻碍某种发展目标实现的条件或机制。 | 复数：Entwicklungshemmnisse |
+| die Wertvorstellung | 价值观念 | 关于何为重要、理想或值得追求的共同认识。 | 复数：Wertvorstellungen |
+| endogen | 内生的 | 由所研究社会或系统内部产生的，本讲用于解释发展差异的因素。 | 形容词 |
+| exogen | 外生的 | 来自所研究社会或系统外部的，本讲包括国际依赖等因素。 | 形容词 |
+| die Dependenztheorie | 依附理论 | 从殖民历史及不平等的国际依赖关系解释欠发展的理论。 | 复数：Dependenztheorien |
+| das Modernisierungsparadigma | 现代化范式 | 将现代化视为主要发展方向的研究和政策框架。 | 复数：Modernisierungsparadigmen |
+| die Abhängigkeit | 依赖关系 | 某一主体的选择或发展受到其他主体控制或制约的关系。 | 复数：Abhängigkeiten |
+| das Industrieland | 工业化国家 | 工业化程度及收入水平通常较高的国家类别，内部仍存在差异。 | 复数：Industrieländer |
+| die autozentrierte Entwicklung | 自主中心型发展 | 依附理论中强调以内部联系和自身需求为中心、降低外部依赖的发展思路。 | 通常单数 |
+| der Post-Development-Ansatz | 后发展主义路径 | 批判发展话语的普遍性和权力作用，并探索发展之外的多元生活方式。 | 复数：Post-Development-Ansätze |
+| der Machtdiskurs | 权力话语 | 参与界定何为正常、先进或落后，并影响支配关系的话语体系。 | 复数：Machtdiskurse |
+| der Entwicklungsdiskurs | 发展话语 | 围绕发展目标、问题和解决方式形成的知识与表达体系。 | 复数：Entwicklungsdiskurse |
+| hegemonial | 霸权性的 | 将特定群体的标准和观点确立为普遍尺度并维持其主导地位的。 | 形容词 |
+| die Entwicklungspraxis | 发展实践 | 发展项目和政策在具体情境中的实际实施过程。 | 通常单数 |
+| die Ideologie | 意识形态 | 组织社会理解和行动的一套观念，也可使特定权力关系显得理所当然。 | 复数：Ideologien |
+| der Postkolonialismus | 后殖民主义 | 研究殖民统治结束后仍延续的社会、文化、经济及知识权力关系的思想领域。 | 通常无复数 |
+| die Kolonialepoche | 殖民时代 | 殖民统治及其制度广泛存在的历史时期。 | 复数：Kolonialepochen |
+| die Unterdrückung | 压迫 | 通过权力限制他人的权利、行动空间或表达机会。 | 复数：Unterdrückungen |
+| der Widerstand | 抵抗 | 对支配、压迫或既定秩序的反对及相应行动。 | 此义通常单数；区别于物理学中的电阻 |
+| die Dichotomie | 二元对立 | 将复杂现实划分为两种相互对立类别的思维方式。 | 复数：Dichotomien |
+| die Diskursanalyse | 话语分析 | 研究语言和知识如何构成对象、身份及权力关系的方法。 | 复数：Diskursanalysen |
+| das Buen Vivir | 美好生活理念 | 源自拉美原住民思想等背景、强调共同生活及人与自然关系的多元理念。 | 固定概念；不是单纯增加个人财富 |
+| die Akkumulation | 积累 | 财富、资本或其他资源持续集中和增加的过程。 | 复数：Akkumulationen |
+| der Universalismus | 普遍主义 | 认为某些标准或模式可普遍适用于不同社会的立场。 | 通常无复数 |
+| die Linearität | 线性 | 本讲指将发展设想为沿单一方向或固定阶段推进的性质。 | 通常无复数 |
+| die Pluralität | 多元性 | 多种价值、群体或生活方式共同存在的状态。 | 通常无复数 |
+| die Entwicklungsalternative | 发展替代方案 | 在发展框架内部提出的其他路径，区别于对发展框架本身的超越。 | 复数：Entwicklungsalternativen |
+| die Alternative zur Entwicklung | 发展之外的替代选择 | 不再把单一发展模式当作必要目标，而探索其他组织生活的方式。 | 复数：Alternativen zur Entwicklung |
+| die Armut | 贫困 | 缺乏满足基本需要或参与社会生活所需资源和机会的状态。 | 通常无复数 |
+| die Verwundbarkeit | 脆弱性 | 个人或群体易受冲击损害、且应对能力受限的程度。 | 通常无复数；相关英文：vulnerability |
+| die Existenzsicherung | 生计保障 | 维持生活所需资源、活动及获得这些资源的能力。 | 通常无复数 |
+| der Ressourcenverbrauch | 资源消耗 | 生产与生活中对自然资源的使用和耗用。 | 通常无复数 |
+| die Umweltverschmutzung | 环境污染 | 污染物或其他有害影响进入环境并造成质量下降的过程。 | 复数：Umweltverschmutzungen |
+| der Globale Süden | 全球南方 | 强调全球不平等、殖民历史和跨国关系的概念，不等于地理南半球。 | 固定概念；介词形式：im Globalen Süden |
+| die Entwicklungsdifferenz | 发展差异 | 不同地区或群体在发展条件及结果上的差别。 | 复数：Entwicklungsdifferenzen |
+| das Beziehungsgefüge | 关系网络结构 | 多个主体之间相互联系、相互制约形成的整体。 | 复数：Beziehungsgefüge |
+| die Ausgrenzung | 排斥 | 个人或群体被限制参与社会生活、资源分配或决策的过程。 | 复数：Ausgrenzungen |
+| die Marginalisierung | 边缘化 | 群体在经济、社会或政治关系中被推向不利边缘位置的过程。 | 复数：Marginalisierungen |
+| die Relationalität | 关系性 | 将现象理解为由其与其他主体的关系共同构成的性质。 | 通常无复数 |
+| die Reflexivität | 反思性 | 研究者审视自身位置、假设和研究活动对知识生产的影响。 | 通常无复数 |
+| die Entwicklungszusammenarbeit | 发展合作 | 不同主体围绕改善生活条件等目标进行的跨国合作实践。 | 通常无复数；缩写：EZ |
+| die Hilfe zur Selbsthilfe | 帮助自助 | 通过增强参与者自身能力和行动条件，使其能够自主解决问题的支持思路。 | 固定词组，通常无复数 |
+| der ethnographische Blick | 民族志视角 | 通过关注具体日常实践和参与者理解来研究社会过程的视角。 | 通常单数 |
+| die Aushandlung | 协商建构 | 不同主体通过互动、争论和妥协形成意义、规则或安排的过程。 | 复数：Aushandlungen |
+| die Politikempfehlung | 政策建议 | 研究或实践中提出的政策行动方案。 | 复数：Politikempfehlungen |
+| die Umsetzungspraxis | 实施实践 | 政策或项目在实际环境中被执行、调整和解释的过程。 | 通常单数 |
+| die Instrumentalisierung | 工具化利用 | 将某种概念或政策用作实现其他利益或巩固权力的工具。 | 复数：Instrumentalisierungen |
+| die Machtposition | 权力地位 | 主体在影响决策、解释和资源分配方面所处的位置。 | 复数：Machtpositionen |
+| das Geberland | 援助提供国 | 提供发展援助资金或其他资源的国家。 | 复数：Geberländer |
+| das Empfängerland | 援助接受国 | 接受发展援助资金或其他支持的国家。 | 复数：Empfängerländer |
+| die Rücküberweisung | 侨汇；汇回款 | 移民等向原居地家庭或其他接收者汇回的资金。 | 复数：Rücküberweisungen |
+| die öffentliche Entwicklungshilfe | 官方发展援助 | 符合有关统计标准、以促进发展和福利为主要目标的官方援助。 | 通常无复数；缩写：ODA，Official Development Assistance |
+| der Beschaffungsmarkt | 采购市场 | 主体获取生产或项目所需商品和服务的市场。 | 复数：Beschaffungsmärkte |
+| die Korruption | 腐败 | 将受托权力用于私人利益的行为，可影响援助资源分配。 | 通常无复数 |
+| die Machtasymmetrie | 权力不对称 | 不同主体在影响力、资源控制和谈判能力上的不均衡。 | 复数：Machtasymmetrien |
+| der Analphabetismus | 文盲现象 | 缺乏基本读写能力的状况。 | 通常无复数 |
+| der Cash-Transfer | 现金转移支付 | 直接向个人或家庭提供现金支持的措施。 | 复数：Cash-Transfers |
+| das Impact-Investment | 影响力投资 | 在追求财务回报的同时，意图产生可衡量的社会或环境效果的投资。 | 复数：Impact-Investments |
+| die öffentlich-private Partnerschaft | 公私合作伙伴关系 | 公共部门与私人主体合作提供项目或服务的安排。 | 复数：öffentlich-private Partnerschaften；缩写：PPP |
+| das kodifizierte Wissen | 编码化知识 | 通过文字、规则或符号明确表达，因而较易记录和传递的知识。 | 通常无复数 |
+| das implizite Wissen | 隐性知识 | 与经验和实践紧密相连、难以完全用语言明确表达的知识。 | 通常无复数 |
+| das lokale Wissen | 地方知识 | 在特定地方的生活经验、实践和社会关系中形成的知识。 | 通常无复数 |
+| die Wissensproduktion | 知识生产 | 知识在社会实践和具体情境中形成、检验和传播的过程。 | 通常无复数 |
+| die Routine | 惯例 | 在日常行动中反复执行并逐渐稳定下来的做法。 | 复数：Routinen |
+| die Bewässerung | 灌溉 | 人为向土地或作物供水的活动，本讲比较不同知识背景下的灌溉方式。 | 复数：Bewässerungen |
+| die Wassernutzung | 用水 | 人类为生活、农业等目的使用水资源的活动。 | 通常无复数 |
+| die Instandhaltung | 维护保养 | 为保持设施正常运行而进行的检查、保养和修复。 | 复数：Instandhaltungen |
+| die Resilienz | 韧性 | 系统或群体在冲击下维持、调整或恢复关键功能的能力。 | 通常无复数 |
+| die indigene Gruppe | 原住民群体 | 与特定地域及其历史、文化和知识传统保持联系的原住民共同体。 | 复数：indigene Gruppen |
+| die lokale Gegebenheit | 地方实际条件 | 某地特有的自然、社会或文化条件，影响项目是否适合当地。 | 复数：lokale Gegebenheiten |
+| aushandeln | 协商形成 | 不同主体通过互动商定规则、解释或利益安排。 | 可分动词；handelt aus – handelte aus – hat ausgehandelt |
+| verankern | 嵌入；扎根 | 使知识或实践与特定地方、关系和日常活动紧密结合。 | 动词；verankert – verankerte – hat verankert |
+
+# 城市地理
+
+| 单词 | 中文 | 解释 | 词形与用法 |
+| --- | --- | --- | --- |
+| die Stadtgeographie | 城市地理学 | 以城市及城市地区为研究空间，综合研究其结构、功能和发展过程的地理学领域。 | 通常单数 |
+| die Stadtplanung | 城市规划 | 对城市空间布局、土地使用及设施发展进行组织和协调的活动。 | 复数：Stadtplanungen |
+| der Städtebau | 城市建设与设计 | 关注建筑群、街道及公共空间等城市形态的组织和塑造。 | 通常无复数 |
+| die Stadtgeschichte | 城市史 | 研究城市形成、变化及其社会历史背景的领域。 | 通常单数 |
+| die Stadtsoziologie | 城市社会学 | 研究城市中的社会关系、群体和社会结构的学科。 | 通常单数 |
+| die Teildisziplin | 分支学科 | 一个学科内部按问题或研究对象划分的领域。 | 复数：Teildisziplinen |
+| die Fragmentierung | 碎片化 | 城市空间或社会被分割成联系不均、差异明显的多个部分的过程。 | 复数：Fragmentierungen |
+| die Polarisierung | 两极化 | 社会群体之间财富、权力或生活条件差距向两端扩大的过程。 | 复数：Polarisierungen |
+| der Stadtbegriff | 城市概念 | 界定何为城市的标准体系，可采用历史、统计、形态或社会学等视角。 | 复数：Stadtbegriffe |
+| die Selbstverwaltung | 自治 | 共同体在一定权限内自行处理公共事务的制度或实践。 | 复数：Selbstverwaltungen |
+| der Territorialherrscher | 领地主 | 历史上对某地域行使统治权的世俗或宗教统治者。 | 复数：Territorialherrscher |
+| die Befestigung | 防御工事；设防 | 历史城市为防御而修建的城墙等设施，或修建设施的行为。 | 复数：Befestigungen |
+| das Marktrecht | 市场权 | 历史上设立和举办市场的特许权，是部分城市地位的重要内容。 | 复数：Marktrechte |
+| die Einwohnerzahl | 人口数量 | 某个城市或地区的居民总数，常用于统计性城市划分。 | 复数：Einwohnerzahlen |
+| die Bebauungsdichte | 建筑密度 | 一定土地面积上建筑开发的集中程度，具体指标需明确口径。 | 复数：Bebauungsdichten |
+| die Geschlossenheit | 连续紧凑性 | 本讲指建成区在空间上相互连接、较为紧凑的形态特征。 | 通常无复数 |
+| die Zentriertheit | 中心集聚性 | 聚落布局和活动向一个或多个中心集中的特征。 | 通常无复数 |
+| die Mehrstöckigkeit | 多层建筑特征 | 建筑普遍具有多个楼层的形态特征。 | 通常无复数 |
+| die Binnendifferenzierung | 内部空间分异 | 城市内部按住宅、办公等用途或社会特征形成不同区域。 | 复数：Binnendifferenzierungen |
+| das Wohnviertel | 住宅街区 | 居住功能占主要地位的城市片区。 | 复数：Wohnviertel |
+| das Büroviertel | 办公街区 | 办公活动和相关建筑较集中的城市片区。 | 复数：Büroviertel |
+| der Bedeutungsüberschuss | 超额中心服务功能 | 城市提供的商品或服务超出本地居民需求，并吸引周边地区使用的特征。 | 复数：Bedeutungsüberschüsse |
+| die Zentralität | 中心性 | 城市或地点对周边地区提供服务、组织联系并发挥吸引作用的程度。 | 复数：Zentralitäten |
+| die Arbeitsplatzdichte | 就业岗位密度 | 单位面积内就业岗位的数量，可反映经济活动的集聚。 | 复数：Arbeitsplatzdichten |
+| der Einpendlerüberschuss | 通勤流入盈余 | 流入某地工作的通勤者人数多于流出人数的状况。 | 复数：Einpendlerüberschüsse |
+| der Bodenpreis | 土地价格 | 土地在市场中的价格，影响城市土地使用和开发强度。 | 复数：Bodenpreise |
+| der primäre Wirtschaftssektor | 第一产业部门 | 以直接获取自然资源为主要活动的经济部门，如农业、林业等。 | 通常单数；相关称呼：Primärsektor |
+| die Anonymität | 匿名性 | 城市居民彼此不熟识、个人身份不被普遍了解的社会特征。 | 通常无复数 |
+| die Toleranz | 宽容 | 容许不同生活方式、价值和群体共存的态度或实践。 | 通常单数 |
+| die Gleichgültigkeit | 冷漠；不关心 | 对他人或周围事物缺少关注和情感参与的状态。 | 通常无复数 |
+| die gesellschaftliche Differenzierung | 社会分化 | 社会中职业、生活方式、群体等不断形成差别的过程。 | 通常单数 |
+| die Ethnie | 族群 | 以共同身份认同及文化、历史等联系界定的社会群体。 | 复数：Ethnien |
+| die Lebensform | 生活形式 | 个人或群体组织居住、家庭及日常生活的方式。 | 复数：Lebensformen |
+| das Erkenntnisinteresse | 研究认识旨趣 | 研究者希望理解或解释的问题方向，影响概念和视角的选择。 | 复数：Erkenntnisinteressen |
+| das Stadtmodell | 城市模型 | 对城市内部结构、扩展和发展机制的简化表示。 | 复数：Stadtmodelle |
+| die Stadtgliederung | 城市内部区划 | 城市按功能、社会结构或形态等形成的空间分区。 | 复数：Stadtgliederungen |
+| die Stadtexpansion | 城市扩展 | 城市建成区或城市活动向外扩大的过程。 | 复数：Stadtexpansionen |
+| das Ordnungsprinzip | 组织原则 | 用于解释空间要素为何按某种方式排列的规则或机制。 | 复数：Ordnungsprinzipien |
+| die Chicagoer Schule | 芝加哥学派 | 以芝加哥城市研究为代表、强调社会生态过程与城市空间关系的学术传统。 | 固定学派名称 |
+| das Burgess-Modell | 伯吉斯模型 | 用中心向外的同心地带描述城市结构及扩展的理想模型。 | 复数：Burgess-Modelle；也称 Ringmodell |
+| die postmoderne Stadt | 后现代城市 | 强调多中心、碎片化及消费景观等特征的城市解释框架。 | 复数：postmoderne Städte |
+| der Handelsposten | 贸易站 | 历史上用于物资交换和贸易联系的据点。 | 复数：Handelsposten |
+| der Handelsplatz | 贸易集散地 | 商品交换和贸易联系集中的地点。 | 复数：Handelsplätze |
+| der Schlachthof | 屠宰场 | 集中进行牲畜屠宰及相关加工的设施，讲义以芝加哥工业发展为例。 | 复数：Schlachthöfe |
+| das Fließbandprinzip | 流水线原则 | 将生产分为连续工序、按固定顺序组织作业的方式。 | 复数：Fließbandprinzipien |
+| das vertikale Stadtwachstum | 城市垂直增长 | 通过增加建筑高度和楼层使城市容量扩大的过程。 | 通常单数 |
+| der Wohnraum | 居住空间；住房 | 用于居民居住的空间或住房供给。 | 此集合意义通常单数 |
+| der Mietpreis | 租金价格 | 使用住房等租赁空间需支付的价格。 | 复数：Mietpreise |
+| das Umland | 周边地区 | 与城市保持通勤、服务等联系的周围区域。 | 复数：Umländer |
+| die sozialökologische Stadtforschung | 社会生态城市研究 | 借用生态学概念解释群体竞争、区位分布和城市空间变化的研究传统。 | 通常单数 |
+| der Sozialdarwinismus | 社会达尔文主义 | 将生物竞争和选择的解释移用于社会的历史思想，本讲用于审视早期城市模型。 | 通常无复数；属特定理论语境 |
+| der Anpassungsdruck | 适应压力 | 环境或社会条件促使群体调整行为和空间位置的压力。 | 通常无复数 |
+| die Schichtzugehörigkeit | 阶层归属 | 个人或群体在社会分层中所处的位置。 | 复数：Schichtzugehörigkeiten |
+| die sozialräumliche Einheit | 社会空间单元 | 具有一定社会群体或活动特征的空间片区。 | 复数：sozialräumliche Einheiten |
+| die Bevölkerungsgruppe | 人口群体 | 按收入、族群、年龄等某种特征识别的人群。 | 复数：Bevölkerungsgruppen |
+| das Hauptgeschäftszentrum | 中央商务区 | 商业、办公等高等级服务活动集中的城市核心区。 | 复数：Hauptgeschäftszentren；缩写：CBD，Central Business District |
+| die Übergangszone | 过渡地带 | 伯吉斯模型中紧邻中心、工业和老旧住宅混合且用途易变化的地带。 | 复数：Übergangszonen；英文：transition zone |
+| die Unterschicht | 下层社会群体 | 社会分层中经济资源和社会地位相对较低的群体。 | 复数：Unterschichten |
+| die Oberschicht | 上层社会群体 | 社会分层中经济资源和社会地位相对较高的群体。 | 复数：Oberschichten |
+| die Pendlerzone | 通勤地带 | 伯吉斯模型中较外围、居民与中心保持通勤联系的地带。 | 复数：Pendlerzonen |
+| der Sozialgradient | 社会梯度 | 收入、地位等社会特征随城市空间位置呈现的系统变化。 | 复数：Sozialgradienten |
+| die Nutzung | 用地或使用功能 | 空间被用于居住、工业、商业等活动的方式。 | 复数：Nutzungen |
+| die Verdrängung | 挤出；迁离压力 | 群体或原有用途因竞争、价格或用途变化而被迫让位的过程。 | 复数：Verdrängungen |
+| die Invasion | 侵入 | 社会生态城市理论中，新的用途或群体进入相邻地带的过程。 | 复数：Invasionen；与既有词 Sukzession 配合理解 |
+| das Partialmodell | 局部模型 | 只解释整体现象的一部分或适用于特定条件的模型。 | 复数：Partialmodelle |
+| die Industriestadt | 工业城市 | 工业生产在形成过程或经济结构中占重要地位的城市。 | 复数：Industriestädte |
+| die Los Angeles School of Urbanism | 洛杉矶城市研究学派 | 以洛杉矶等为参照，强调全球联系、分散开发和城市碎片化的研究取向。 | 固定学派名称；简称：L.A. School |
+| die Stadtregion | 城市区域 | 核心城市及与其联系紧密的周边地区构成的地域整体。 | 复数：Stadtregionen |
+| die Obdachlosigkeit | 无家可归状况 | 缺乏固定、可稳定使用住所的生活处境。 | 通常无复数 |
+| der Sweatshop | 血汗工场 | 劳动条件恶劣、报酬低且常伴随剥削的生产或服务场所。 | 复数：Sweatshops |
+| die Siedlungsfläche | 聚落用地 | 被住宅、生产和服务等聚落活动占用的土地面积。 | 复数：Siedlungsflächen |
+| das Hinterland | 腹地 | 与某中心存在经济、服务或组织联系的外围地区。 | 通常单数 |
+| der Keno-Kapitalismus | 基诺资本主义 | 用近似随机落点的比喻，描述资本在分散地点推动碎片化城市开发的概念。 | 通常无复数；与传统由中心向外扩展的模型比较 |
+| die Edge City | 边缘城市 | 都市外围集聚办公、零售和就业功能，并被识别为相对独立中心的地区。 | 复数：Edge Cities |
+| die Bürofläche | 办公面积 | 用于办公活动的建筑面积。 | 复数：Büroflächen |
+| die Einzelhandelsfläche | 零售面积 | 用于面向最终消费者销售商品的商业空间面积。 | 复数：Einzelhandelsflächen |
+| die Schlafstadt | 卧城 | 以居住为主、许多居民到其他地区工作的聚落。 | 复数：Schlafstädte |
+| das Brachland | 闲置地 | 未被使用或原有用途停止后暂未重新利用的土地。 | 通常无复数 |
+| die Ringautobahn | 环城高速公路 | 环绕城市或都市区的高速公路，节点可吸引外围开发。 | 复数：Ringautobahnen |
+| die Zubringerstraße | 连接道路 | 将交通引向高速公路或主要干道的道路。 | 复数：Zubringerstraßen |
+| die Schattenregierung | 影子治理机构 | 本讲指在正式地方政府之外实际执行管理、收费等职能的私人或准公共组织。 | 复数：Schattenregierungen |
+| die Zuständigkeit | 管辖权；职责范围 | 某机构对特定事务拥有决定或管理权限的范围。 | 复数：Zuständigkeiten |
+| die Rechenschaft | 责任说明；问责 | 对行为、资金使用和决策向有关主体作出说明并承担责任。 | 通常无复数；搭配：Rechenschaft ablegen |
+| die Gated Community | 封闭式社区 | 通过围墙、门禁等控制进入，并常由私人组织管理服务的住宅社区。 | 复数：Gated Communities |
+| Privatopia | 私有治理乌托邦 | 以私人产权、业主组织和内部规则治理住宅社区的概念。 | 概念专名；本讲联系 CID，Common-Interest Development |
+| der Interessenverband | 利益团体 | 围绕共同利益组织起来并代表成员开展行动的团体。 | 复数：Interessenverbände；讲义也写 Interessensverband |
+| die Hausordnung | 社区或楼宇管理规约 | 规范居民和访客行为的内部规则。 | 复数：Hausordnungen |
+| die Abgabe | 缴费；征收款 | 居民或使用者按规定向管理主体缴纳的款项。 | 复数：Abgaben |
+| der Themenpark | 主题公园 | 围绕特定主题组织景观、娱乐和消费体验的空间。 | 复数：Themenparks |
+| der Archetyp | 原型 | 被视为某类现象典型范式或基本样式的对象。 | 复数：Archetypen |
+| die Minorität | 少数群体 | 在某社会人口构成或权力结构中处于少数地位的群体。 | 复数：Minoritäten |
+| die Enklave | 飞地；嵌入式聚居区 | 本讲指在较大城市环境中具有相对独特身份或文化特征的片区。 | 复数：Enklaven |
+| die Identität | 认同；身份 | 个人或群体对自身归属和特征的理解。 | 复数：Identitäten |
+| die Improvisation | 因地制宜的应变 | 在缺乏预先固定方案时，利用现有条件作出调整和行动。 | 复数：Improvisationen |
+| der Rassismus | 种族主义 | 依据被种族化的差别将人群划分等级并实施排斥或歧视的观念和实践。 | 通常无复数 |
+| die Massenunruhe | 大规模骚乱 | 大量人群参与、扰动既有公共秩序的集体事件。 | 复数：Massenunruhen |
+| die Kernstadt | 核心城市 | 城市区域中较集中的主要城市核心部分。 | 复数：Kernstädte |
+| Postsuburbia | 后郊区空间 | 郊区从单一依附核心城市走向多功能、多中心及更复杂联系的空间形态。 | 通常无复数 |
+| der funktionelle Knoten | 功能节点 | 城市区域内集中某类服务、生产或交通功能并连接其他空间的地点。 | 复数：funktionelle Knoten |
+| der öffentliche Raum | 公共空间 | 供公众进入、活动和交往的城市空间，其可达性可能受到实际规则限制。 | 复数：öffentliche Räume |
+| die Übertragbarkeit | 可迁移适用性 | 模型或解释能够适用于其他时间、地区及情境的程度。 | 通常无复数 |
+| die Grundannahme | 基本假设 | 模型或理论展开解释时预先接受的核心前提。 | 复数：Grundannahmen |
+| das Menschenbild | 人的观念 | 关于人如何行动、选择及与社会发生关系的基本理解。 | 复数：Menschenbilder |
+| die Inhaftierungsquote | 监禁率 | 一定人口中被监禁者的比例，比较时需明确统计范围和时点。 | 复数：Inhaftierungsquoten |
+| verdrängen | 挤出；取代 | 使原有群体或用途离开某空间并由其他群体或用途占据。 | 动词；verdrängt – verdrängte – hat verdrängt |
