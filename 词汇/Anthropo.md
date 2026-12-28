@@ -801,3 +801,200 @@
 | das Menschenbild | 人的观念 | 关于人如何行动、选择及与社会发生关系的基本理解。 | 复数：Menschenbilder |
 | die Inhaftierungsquote | 监禁率 | 一定人口中被监禁者的比例，比较时需明确统计范围和时点。 | 复数：Inhaftierungsquoten |
 | verdrängen | 挤出；取代 | 使原有群体或用途离开某空间并由其他群体或用途占据。 | 动词；verdrängt – verdrängte – hat verdrängt |
+
+# 社会地理
+
+| 单词 | 中文 | 解释 | 词形与用法 |
+| --- | --- | --- | --- |
+| die Sozialgeographie | 社会地理学 | 研究社会关系、人的行动与空间之间联系的地理学领域，内部有多种理论取向。 | 通常单数 |
+| die empirische Sozialforschung | 实证社会研究 | 通过访谈、观察、调查等方法系统研究社会现象。 | 通常无复数 |
+| die Gesellschaft | 社会 | 由行动、交往及制度等联系形成的社会关系整体。 | 复数：Gesellschaften |
+| das Mensch-Raum-Verhältnis | 人地空间关系 | 人与空间条件之间相互影响，以及人通过行动形成空间的关系。 | 复数：Mensch-Raum-Verhältnisse |
+| der Geodeterminismus | 地理环境决定论 | 将社会与文化特征主要归结于自然环境决定的历史解释取向。 | 通常无复数；讲义对其作批判性讨论 |
+| die Raumproduktion | 空间生产 | 社会通过经济活动、制度和日常行动等塑造空间关系的过程。 | 通常无复数 |
+| die Raumkonstruktion | 空间建构 | 人们通过认知、意义赋予和社会实践形成空间理解及秩序的过程。 | 复数：Raumkonstruktionen |
+| der Possibilismus | 可能论 | 将环境视为提供多种可能性、强调人能主动选择和改造环境的地理思想。 | 通常无复数 |
+| die Soziologie | 社会学 | 研究社会关系、社会行动及社会结构的学科。 | 通常单数 |
+| die Sozialisation | 社会化 | 个人在一生中学习、内化或调整社会规范和行动方式的过程。 | 通常无复数 |
+| die Handlungsfähigkeit | 行动能力 | 主体在具体条件下作出选择并采取行动的能力。 | 通常无复数 |
+| die Aneignung | 习得；占有 | 本讲既可指学习社会规则，也可指通过使用等使空间成为生活的一部分。 | 复数：Aneignungen |
+| die Gepflogenheit | 惯常做法 | 群体中形成并被日常遵循的习惯和行为方式。 | 复数：Gepflogenheiten |
+| das soziale Handeln | 社会行动 | 具有主观意义，并以他人行为或社会关系为参照的行动。 | 通常无复数 |
+| die soziale Struktur | 社会结构 | 社会关系、位置和规则等相对稳定的组织形式。 | 复数：soziale Strukturen |
+| die Handlungswissenschaft | 行动科学 | 以人的行动、意图及其条件和后果为中心的研究取向。 | 复数：Handlungswissenschaften；本讲搭配：raumorientierte Handlungswissenschaft |
+| die Alltagspraktik | 日常实践 | 在日常生活中反复开展、嵌入社会与物质条件的做法。 | 复数：Alltagspraktiken |
+| die Intention | 意图 | 主体希望通过行动实现的目的或设想。 | 复数：Intentionen |
+| das Handlungsziel | 行动目标 | 具体行动所指向的预期结果，影响主体如何理解情境。 | 复数：Handlungsziele |
+| das räumliche Verhältnis | 空间关系 | 不同地点、主体和活动之间形成的区位、距离及组织联系。 | 复数：räumliche Verhältnisse |
+| die Segregation | 隔离；居住分异 | 不同社会群体在空间上分离、集中于不同区域的现象或过程。 | 复数：Segregationen |
+| die Kriminalität | 犯罪现象 | 某社会或地区中犯罪行为的整体状况。 | 通常无复数 |
+| die alltägliche Regionalisierung | 日常地域化 | 人通过日常生产消费、规则和意义赋予不断形成空间联系与区域的过程。 | 通常单数；Werlen 的理论概念 |
+| die produktiv-konsumtive Regionalisierung | 生产消费型地域化 | 通过工作、购物、生产和旅行等活动形成空间联系的过程。 | 通常单数 |
+| die normativ-politische Regionalisierung | 规范政治型地域化 | 通过法律、边界、权限和社会规范组织空间关系的过程。 | 通常单数 |
+| die informativ-signifikative Regionalisierung | 信息意义型地域化 | 通过信息传播、感知和象征意义赋予形成空间关系的过程。 | 通常单数 |
+| die Bedeutungszuschreibung | 意义赋予 | 人们将某种评价、情感或象征联系到地点及事物上的过程。 | 复数：Bedeutungszuschreibungen |
+| der Angstraum | 恐惧空间 | 被特定群体感知为不安全、因而可能回避的空间。 | 复数：Angsträume |
+| das Heimatgefühl | 家园归属感 | 对某地形成的熟悉、依恋和归属体验。 | 复数：Heimatgefühle |
+| die Sozialraumanalyse | 社会空间分析 | 利用指标等研究城市内部社会特征、生活条件及不平等的空间分布。 | 复数：Sozialraumanalysen |
+| die Funktionsraumanalyse | 功能空间分析 | 从生活功能及其活动空间出发分析社会与空间关系的方法。 | 复数：Funktionsraumanalysen |
+| die handlungstheoretische Sozialgeographie | 行动理论社会地理学 | 从主体行动、意义和社会情境出发解释空间关系及后果的研究取向。 | 通常单数 |
+| die Erwerbstätigkeit | 就业活动 | 以获得收入为目的开展的工作活动。 | 复数：Erwerbstätigkeiten |
+| die Nahversorgung | 近邻生活服务供应 | 在居住地附近提供食品、日用品等日常所需商品和服务。 | 通常无复数 |
+| die Grünanlage | 绿地设施 | 为休闲、游憩等设置的城市绿化空间。 | 复数：Grünanlagen |
+| die Entsorgungsanlage | 废弃物处理设施 | 用于收集、处理或处置废弃物的设施。 | 复数：Entsorgungsanlagen |
+| die räumliche Ungerechtigkeit | 空间不公 | 资源、服务、环境负担或参与机会在空间上被不公平地分配。 | 复数：räumliche Ungerechtigkeiten |
+| die Umweltgerechtigkeit | 环境正义 | 关注不同群体在环境利益、污染负担和环境决策参与上的公平。 | 通常无复数；讲义表述：ökologische Gerechtigkeit |
+| die Nationalitätenkarte | 国籍分布图 | 表示不同国籍人口空间分布的地图，分类方式须按历史背景理解。 | 复数：Nationalitätenkarten |
+| die humanökologische Forschung | 人类生态研究 | 借用生态学视角分析人口群体、活动与城市空间的研究传统。 | 通常无复数 |
+| das Realexperiment | 现实实验 | 在真实社会环境中出现或开展、可用于观察过程的实验性情境。 | 复数：Realexperimente |
+| die Lärmkarte | 噪声地图 | 表示不同地点噪声强度或噪声暴露水平的地图。 | 复数：Lärmkarten |
+| die Münchner Schule der Sozialgeographie | 慕尼黑社会地理学派 | 以社会群体、基本生活功能和活动空间为核心的社会地理学传统。 | 固定学派名称 |
+| der Aktionsraum | 活动空间 | 个人或群体开展日常活动所涉及的空间范围及地点联系。 | 复数：Aktionsräume |
+| die Sozialgruppe | 社会群体 | 按共同社会特征或行为识别的一组人；慕尼黑学派强调功能和活动空间。 | 复数：Sozialgruppen |
+| die Daseinsgrundfunktion | 基本生活功能 | 组织日常生活的基本活动类别，如居住、工作、供给和休闲。 | 复数：Daseinsgrundfunktionen；本讲划分为七项 |
+| die sozialgeographische Gruppe | 社会地理群体 | 慕尼黑学派中，在相同活动空间履行相同生活功能的人群。 | 复数：sozialgeographische Gruppen；成员不必彼此认识 |
+| die Raumwirksamkeit | 空间作用效应 | 某种社会活动塑造空间布局、设施和联系的程度或方式。 | 通常无复数 |
+| die Raumplanung | 空间规划 | 对不同地区的用地、设施及空间发展进行协调的活动。 | 复数：Raumplanungen |
+| die Gesellschaftskonzeption | 社会观框架 | 关于社会由什么构成、如何运作的基本理解。 | 复数：Gesellschaftskonzeptionen |
+| die Daseinsentfaltung | 生活展开 | 人们实现和组织各类生活活动的过程，本讲联系基本生活功能讨论。 | 通常无复数 |
+| der soziale Kontext | 社会情境 | 影响行动意义和可能性的社会关系、规范及制度背景。 | 复数：soziale Kontexte |
+| das handelnde Subjekt | 行动主体 | 具有目的和解释能力、在具体社会条件下行动的人。 | 复数：handelnde Subjekte |
+| die Gentrifikation | 绅士化 | 城市片区因投资及较高收入群体进入而发生社会升级，并可能挤出原有居民的过程。 | 通常无复数 |
+| die Integration | 融入；整合 | 个人或群体获得参与社会生活和社会关系的机会，并形成相互联系的过程。 | 复数：Integrationen |
+| die Exklusion | 排斥 | 个人或群体被限制或排除在资源、制度和社会活动之外的过程。 | 复数：Exklusionen |
+| Re-Scaling | 尺度重组 | 治理权限、社会关系或活动在地方、国家、全球等尺度间重新组织的过程。 | 概念用语；也写 Rescaling |
+| der virtuelle Raum | 虚拟空间 | 由数字通信和媒介等形成的交往空间，与现实日常活动相互联系。 | 复数：virtuelle Räume |
+| die Alltagswelt | 日常生活世界 | 人们在日常行动中经验、理解并习惯性参与的生活环境。 | 复数：Alltagswelten |
+| das Brückenfach | 桥梁学科 | 连接不同学科视角的领域，本讲讨论社会地理连接自然与社会研究的可能及争议。 | 复数：Brückenfächer |
+| die Mensch-Umwelt-Beziehung | 人地环境关系 | 人类社会与自然环境之间相互影响和相互塑造的联系。 | 复数：Mensch-Umwelt-Beziehungen |
+| die Bürgerbeteiligung | 公民参与 | 居民通过协商、意见表达等方式参与公共规划和决策。 | 复数：Bürgerbeteiligungen |
+| die Handlungstheorie | 行动理论 | 从主体的意义、目标及社会条件解释行动的理论。 | 复数：Handlungstheorien |
+| die Verhaltenstheorie | 行为理论 | 解释可观察行为及其条件和机制的理论取向。 | 复数：Verhaltenstheorien |
+| der Paradigmenpluralismus | 范式多元主义 | 一个学科中多种理论框架与研究方法并存的状态或立场。 | 通常无复数 |
+| praxiszentriert | 以实践为中心的 | 将日常实践及其社会条件作为研究的出发点。 | 形容词 |
+| raumzentriert | 以空间为中心的 | 将空间结构或空间本身置于分析中心的。 | 形容词 |
+| handlungszentriert | 以行动为中心的 | 以主体的行动、目标及意义作为解释出发点的。 | 形容词 |
+| anwendungsbezogen | 应用导向的 | 重视研究对规划或实际问题解决的用途。 | 形容词 |
+| raumwirksam | 影响空间的 | 能够改变空间组织、分布或联系的。 | 形容词 |
+| wohnen | 居住 | 在某地组织日常生活，是慕尼黑学派基本生活功能之一。 | 动词；wohnt – wohnte – hat gewohnt |
+| arbeiten | 工作 | 从事生产或服务等活动，是基本生活功能之一。 | 动词；arbeitet – arbeitete – hat gearbeitet |
+| sich versorgen | 获取生活供给 | 取得食物、日用品等生活所需，是基本生活功能之一。 | 反身动词；versorgt sich – versorgte sich – hat sich versorgt |
+| sich bilden | 接受教育 | 学习知识与能力，是基本生活功能之一。 | 反身动词；bildet sich – bildete sich – hat sich gebildet |
+| sich erholen | 休闲恢复 | 通过休息或游憩恢复身心，是基本生活功能之一。 | 反身动词；erholt sich – erholte sich – hat sich erholt |
+| mobil sein | 具有移动能力 | 能够在不同活动地点之间移动，是基本生活功能之一。 | 动词词组；ist mobil – war mobil – ist mobil gewesen |
+| in Gemeinschaft leben | 共同生活 | 与他人形成并参与共同体生活，是基本生活功能之一。 | 动词词组；lebt – lebte – hat gelebt |
+| reproduzieren | 再生产 | 本讲指社会与空间关系通过重复的日常实践持续被维持和重建。 | 动词；reproduziert – reproduzierte – hat reproduziert |
+
+# 交通与流动性地理
+
+| 单词 | 中文 | 解释 | 词形与用法 |
+| --- | --- | --- | --- |
+| die Verkehrsgeographie | 交通地理学 | 研究人、货物及信息移动的空间格局、设施与组织关系的领域。 | 通常单数 |
+| die Mobilitätsgeographie | 流动性地理学 | 研究移动及其可能性、日常实践和社会条件的地理学领域。 | 通常单数 |
+| die Mobilität | 流动性；移动能力 | 人、物等在时空中移动的能力与实际移动，既包括潜能也包括实现的移动。 | 通常无复数 |
+| der Verkehr | 交通 | 可观察、可汇总的人、货物或信息移动，可视为流动性的实际实现。 | 通常无复数 |
+| die Erreichbarkeit | 可达性 | 在交通、用地、时间与个人条件共同作用下，到达活动地点和机会的可能性。 | 通常无复数 |
+| der Weg | 出行 | 一个人从起点到目的地的一次移动，可以包含多种交通方式。 | 复数：Wege；交通调查中往返通常分开计数 |
+| die Etappe | 出行分段 | 一次出行中使用同一种交通方式的路段，换乘通常开启新分段。 | 复数：Etappen |
+| das Verkehrsmittel | 交通工具；交通方式 | 用于完成出行的工具或方式类别，如汽车、公交、自行车等。 | 复数：Verkehrsmittel |
+| der Verkehrsaufwand | 交通周转量；出行距离总量 | 一定范围或时期内各次出行距离的总和。 | 通常单数；个人指标可用 km/(人·日) 表示 |
+| das Mobilitätszeitbudget | 出行时间预算 | 个人在一定时期内用于出行的总时间。 | 复数：Mobilitätszeitbudgets；常用单位：分钟/(人·日) |
+| die durchschnittliche Wegelänge | 平均出行距离 | 出行距离总和除以出行次数得到的平均值。 | 复数：durchschnittliche Wegelängen；区别于人均每日总出行距离 |
+| der Modal Split | 交通方式分担率 | 不同交通方式在总出行中的比例，比较时须明确按出行次数还是距离计算。 | 通常单数；讲义也写 Modalsplit |
+| die Verkehrsmittelverfügbarkeit | 交通工具可用性 | 个人在需要时能否实际获得并使用某种交通工具或服务。 | 通常无复数 |
+| die Flächennutzung | 土地使用 | 住宅、就业和服务等在空间中的布局及用途，影响活动地点的可达性。 | 复数：Flächennutzungen |
+| das Verkehrsangebot | 交通服务供给 | 可供使用的线路、班次、设施和运输服务等。 | 复数：Verkehrsangebote |
+| die Öffnungszeit | 开放时间 | 活动场所允许进入或提供服务的时间，影响出行能否与活动衔接。 | 复数：Öffnungszeiten |
+| die Daseinsvorsorge | 基本公共服务保障 | 保障居民基本生活所需服务和设施的供给。 | 通常无复数 |
+| die soziale Teilhabe | 社会参与 | 参与工作、交往、服务和公共生活等社会活动的实际机会。 | 通常无复数 |
+| die Teilhabesicherung | 参与机会保障 | 维持或改善人们参与社会生活的条件和机会。 | 通常无复数 |
+| die Mobilitätsoption | 移动选择 | 个人在具体条件下能够采用的移动方式或方案。 | 复数：Mobilitätsoptionen |
+| die Mobilitätsbarriere | 移动障碍 | 限制个人移动、到达活动地点或参与社会生活的条件。 | 复数：Mobilitätsbarrieren |
+| die mobilitätsbezogene soziale Exklusion | 与流动性有关的社会排斥 | 由于移动和可达性障碍而难以获得服务、商品或参与社会活动的过程。 | 通常无复数 |
+| die Mobilitätsarmut | 流动性贫困 | 涵盖交通选择不足、难以到达机会、费用负担及交通外部影响等问题的总括概念。 | 通常无复数；本讲对应 Transport poverty |
+| die Verkehrsarmut | 交通供给与能力匮乏 | 缺乏适合自身需要、可实际使用的交通工具或交通服务。 | 通常无复数；本讲对应 Mobility poverty |
+| die Erreichbarkeitsarmut | 可达性贫困 | 难以在合理条件下到达工作、服务或社会活动等必要机会的状况。 | 通常无复数；英文：Accessibility poverty |
+| die Erschwinglichkeit | 可负担性 | 购买商品或服务的费用相对可支配资源是否能够承担。 | 通常无复数；本讲搭配：Erschwinglichkeit von Mobilität |
+| die Verkehrsbelastung | 交通负担 | 交通带来的噪声、污染、事故风险或空间占用等影响。 | 复数：Verkehrsbelastungen |
+| die Verkehrsexternalität | 交通外部效应 | 交通活动对未直接参与者产生、未完全反映在交易中的成本或收益。 | 复数：Verkehrsexternalitäten |
+| die Erreichbarkeitsexplosion | 可达性扩张 | 交通等条件改善使可触及的活动范围和机会快速扩大，但不同群体获益不均的过程。 | 通常单数 |
+| die Mobilitätsexplosion | 移动规模扩张 | 社会移动范围、速度或强度显著增长的现象，须明确具体衡量指标。 | 通常单数 |
+| die Intersektionalität | 交叉性 | 不同社会位置和歧视或限制因素相互交织，共同塑造不平等的关系。 | 通常无复数 |
+| die finanzielle Armut | 经济贫困 | 可支配经济资源不足，限制生活选择及社会参与的状况。 | 通常无复数 |
+| das Armutsrisiko | 贫困风险 | 个人或群体陷入贫困或处于贫困状态的可能性。 | 复数：Armutsrisiken |
+| die alleinerziehende Person | 单亲抚养者 | 主要独自承担子女日常抚养和照顾责任的家长。 | 复数：alleinerziehende Personen；常见名词化形式：Alleinerziehende |
+| die Sozialleistung | 社会福利给付 | 公共社会保障体系提供的现金、实物或服务等支持。 | 复数：Sozialleistungen |
+| der Feldzugang | 田野进入途径 | 研究者接触研究环境和参与者、开展实地研究的条件与渠道。 | 复数：Feldzugänge |
+| das problemzentrierte Interview | 问题中心访谈 | 围绕特定研究问题，同时重视受访者经验与叙述的质性访谈方法。 | 复数：problemzentrierte Interviews |
+| die Mobilitätspraktik | 移动实践 | 在日常生活中形成、连接工具、能力和意义的移动做法。 | 复数：Mobilitätspraktiken |
+| die Praktikentheorie | 实践理论 | 从日常实践及其物质、能力和意义等要素解释社会生活的理论取向。 | 复数：Praktikentheorien |
+| die Materialität | 物质性；物质条件 | 物体、设施及其属性在实践中的作用，如自行车及道路。 | 复数：Materialitäten |
+| die Kompetenz | 能力；技能 | 开展某种实践所需的知识和技能，如骑车或修车。 | 复数：Kompetenzen |
+| die Bedeutung | 意义 | 参与者赋予某种实践或事物的理解、价值与情感。 | 复数：Bedeutungen |
+| das Praktikenbündel | 实践束 | 彼此联系、共同组织日常生活的一组实践，如骑车与修车。 | 复数：Praktikenbündel |
+| die qualitative Inhaltsanalyse | 质性内容分析 | 按明确分析步骤系统解释访谈等文本内容的方法。 | 复数：qualitative Inhaltsanalysen |
+| die typenbildende Analyse | 类型建构分析 | 比较案例的共同点和差别，将其归纳为若干经验类型的分析方法。 | 复数：typenbildende Analysen |
+| autozentriert | 以汽车为中心的 | 日常活动或交通系统主要围绕汽车使用组织的。 | 形容词 |
+| autoreduziert | 减少汽车使用的 | 本讲指保有汽车，但因费用等条件而减少使用的移动实践类型。 | 形容词；讲义类型标签：Auto reduziert |
+| ÖPNV-orientiert | 以公交为导向的 | 主要依靠公共交通安排必要出行的。 | 形容词 |
+| die nicht motorisierte Mobilität | 非机动移动 | 主要通过步行、骑行等不依靠机动车的方式出行。 | 通常无复数 |
+| der öffentliche Personennahverkehr | 公共近程客运 | 以公交、地铁及区域轨道等为居民提供的公共近程运输服务。 | 通常单数；缩写：ÖPNV |
+| der Personenkraftwagen | 乘用汽车 | 主要用于载人的汽车，本讲讨论其出行、停放和空间占用。 | 复数：Personenkraftwagen；缩写：Pkw |
+| der Führerscheinbesitz | 驾驶执照持有情况 | 个人是否拥有有效驾驶执照，是可选择汽车出行的条件之一。 | 通常无复数 |
+| die Fixkosten | 固定成本 | 在一定范围内不随使用次数直接变化的支出，本讲以固定购票支出为例。 | 复数名词 |
+| die Tankkosten | 燃油支出 | 为汽车等购买燃油所付出的费用。 | 复数集合用语 |
+| der Zeitdruck | 时间压力 | 可用时间不足、需要在有限时间内完成多项活动的约束。 | 通常无复数 |
+| die Bewältigungsstrategie | 应对策略 | 个人或家庭为处理资源不足等困难采用的安排。 | 复数：Bewältigungsstrategien |
+| die Alltagsbewältigung | 日常生活应对 | 在经济、时间及身体等条件下维持日常生活活动的过程。 | 通常无复数 |
+| der Verzicht | 放弃；克制使用 | 因为资源限制等原因不进行某项活动或不使用某种工具。 | 通常单数；搭配：Verzicht auf + 第四格 |
+| der Abwägungsprozess | 权衡过程 | 在费用、时间和需要等相互冲突的条件之间进行比较选择的过程。 | 复数：Abwägungsprozesse |
+| das soziale Netzwerk | 社会关系网络 | 亲友、邻里等关系构成的联系结构，可提供出行或经济支持。 | 复数：soziale Netzwerke |
+| die Multimodalität | 多模式出行使用 | 个人在一定时期内使用多种交通方式的行为特征。 | 通常无复数；不要求在同一次出行中换乘 |
+| der finanzielle Zwang | 经济约束 | 因资金不足而被迫缩小选择范围的条件。 | 复数：finanzielle Zwänge |
+| die Fachplanung | 专项规划 | 针对交通、社会服务等特定领域开展的规划。 | 复数：Fachplanungen |
+| die Unterrepräsentation | 代表性不足 | 某群体在调查或研究样本中所占比例低于应有或相关水平的状况。 | 通常无复数 |
+| das 9-Euro-Ticket | 9 欧元票 | 讲义案例中的德国临时低价公共交通月票，用于研究费用与社会参与的关系。 | 历史票种专名；实施期：2022 年 6 至 8 月 |
+| die Fahrpreisreduzierung | 票价降低 | 降低交通服务使用价格的措施。 | 复数：Fahrpreisreduzierungen |
+| der Geltungsbereich | 适用范围 | 票证或规则在地域、服务类型等方面有效的范围。 | 复数：Geltungsbereiche |
+| der Aktionsradius | 活动半径；活动范围 | 个人能够或实际开展日常活动的空间范围。 | 复数：Aktionsradien |
+| die Freizeitfahrt | 休闲出行 | 为游憩、探访或其他休闲活动而进行的出行。 | 复数：Freizeitfahrten |
+| die unterdrückte Nachfrage | 受抑制需求 | 因价格或其他障碍而未能实现、在条件改善后可能显现的需求。 | 通常单数 |
+| der induzierte Verkehr | 诱增交通 | 交通条件变化后新增的出行或交通量，具体成因与评价需结合情境。 | 通常单数 |
+| die Verkehrsverlagerung | 交通方式转移 | 出行从一种交通方式转向另一种方式的过程。 | 复数：Verkehrsverlagerungen |
+| die Flächenkonkurrenz | 空间争用 | 不同活动或群体对有限土地和公共空间使用权的竞争。 | 通常单数 |
+| das Parken | 停车 | 车辆停止使用并占据某一空间的状态及相关实践。 | 名词化动词，通常无复数 |
+| die Parkplatzsuche | 寻找停车位 | 驾驶者寻找可停放车辆的空间的活动，可增加行驶和街道冲突。 | 通常无复数 |
+| die Stehzeit | 停放时间 | 车辆处于静止停放状态的持续时间。 | 复数：Stehzeiten |
+| der Stellplatz | 停车位 | 供一辆车停放的指定或实际使用空间。 | 复数：Stellplätze |
+| der Fußgänger | 步行者 | 以步行方式参与道路交通的人。 | 复数：Fußgänger；女性形式：Fußgängerin |
+| der Verkehrsteilnehmer | 交通参与者 | 参与道路交通的人，包括步行者、骑行者和机动车驾驶者等。 | 复数：Verkehrsteilnehmer；女性形式：Verkehrsteilnehmerin |
+| das Sicherheitsrisiko | 安全风险 | 某种条件导致伤害或危险事件的可能性及其后果。 | 复数：Sicherheitsrisiken |
+| der Perspektivenwechsel | 视角转换 | 改变观察对象和提问方式，本讲从驾驶行为转向停车车辆持续产生的影响。 | 复数：Perspektivenwechsel |
+| die Automobilität | 汽车流动体系 | 围绕汽车形成的交通实践、设施、技术及社会制度整体。 | 通常无复数 |
+| die sozial-ökologische Transformation | 社会生态转型 | 同时改变社会关系和资源环境影响的系统性转变。 | 复数：sozial-ökologische Transformationen |
+| die Verkehrsvermeidung | 交通避免 | 通过改善空间布局或活动组织等减少不必要的出行和运输需求。 | 通常无复数 |
+| der motorisierte Individualverkehr | 机动个体交通 | 主要以私人汽车等机动车进行的个体化出行。 | 通常单数；缩写：MIV |
+| der Aktivverkehr | 主动交通 | 通过身体活动完成的交通方式，主要包括步行和骑行。 | 通常单数 |
+| der Fußverkehr | 步行交通 | 以步行为方式开展的人员移动。 | 通常无复数 |
+| der Radverkehr | 自行车交通 | 以自行车为主要工具开展的交通活动。 | 通常无复数 |
+| die Antriebswende | 动力系统转型 | 主要更换车辆动力技术及其配套设施的转型，未必改变汽车使用规模。 | 通常单数 |
+| die Verkehrswende | 交通转型 | 减少私人汽车出行并转向公共交通、步行和骑行等方式的变化。 | 通常单数 |
+| die Mobilitätswende | 流动性转型 | 进一步改变产生移动需求和约束的社会、经济及空间条件的系统性转型。 | 通常单数 |
+| die Antriebstechnologie | 驱动技术 | 为车辆提供动力的技术方式，如电驱动等。 | 复数：Antriebstechnologien |
+| die Ladeinfrastruktur | 充电基础设施 | 为电动车辆补充电能所需的设备及配套系统。 | 复数：Ladeinfrastrukturen |
+| die Klimaneutralität | 气候中和 | 在规定范围和时期内，人类活动对气候系统的净影响被平衡的状态。 | 通常无复数；评价车辆时需明确运行及生命周期边界 |
+| die virtuelle Mobilität | 虚拟移动 | 通过数字通信等跨越空间开展联系和活动的方式。 | 通常无复数 |
+| die Raumüberwindung | 空间跨越 | 借助移动或通信克服地点间分离的过程。 | 通常无复数 |
+| die Autonomie | 自主性 | 主体能够依据自身需要和判断作出行动选择的能力与条件。 | 通常无复数 |
+| die Selbstbestimmung | 自我决定 | 个人或群体对自身生活及行动方向作出决定的权利和能力。 | 通常无复数 |
+| die doppelte Gerechtigkeitslücke | 双重公平缺口 | 本讲指贫困群体较多承受交通污染等负担，却相对较少造成这些影响的不平等。 | 通常单数 |
+| der Verkehrslärm | 交通噪声 | 交通工具运行等活动产生的环境噪声。 | 通常无复数 |
+| das Abgas | 尾气；废气 | 燃烧及发动机等过程排出的气体混合物。 | 复数：Abgase |
+| das autonome Fahren | 自动驾驶 | 车辆借助技术系统执行部分或全部驾驶任务的方式，具体能力依自动化等级而异。 | 通常无复数 |
+| erschwinglich | 负担得起的 | 费用处于个人或家庭可承担范围内的。 | 形容词 |
+| nahräumlich | 近邻范围的 | 发生在较近生活空间范围内的。 | 形容词 |
+| unterrepräsentiert | 代表不足的 | 在样本、调查或公共讨论中未获得相应呈现的。 | 形容词 |
+| pendeln | 通勤 | 在居住地与工作或学习地点之间规律往返。 | 动词；pendelt – pendelte – ist gependelt |
+| mitfahren | 搭乘同行 | 作为乘客与他人一起乘车出行。 | 可分动词；fährt mit – fuhr mit – ist mitgefahren |
+| zurücklegen | 走完；行经 | 完成一定路程，本讲常用于描述出行距离。 | 可分动词；legt zurück – legte zurück – hat zurückgelegt |
+| verlagern | 转移 | 将出行等从一种方式或位置转到另一种。 | 动词；verlagert – verlagerte – hat verlagert |

@@ -747,3 +747,306 @@
 | sich lösen | 溶解 | 物质分散进入溶剂并形成均匀混合物，不一定发生离子解离。 | 反身动词；löst sich – löste sich – hat sich gelöst |
 | kristallisieren | 结晶 | 形成具有有序内部结构的晶体。 | 不及物动词；kristallisiert – kristallisierte – ist kristallisiert |
 | dissoziieren | 解离 | 物质分离为离子或其他较小组分。 | 动词；dissoziiert – dissoziierte – ist dissoziiert |
+
+# 地球内部结构与地质年代
+
+| 单词 | 中文 | 解释 | 词形与用法 |
+| --- | --- | --- | --- |
+| die Schalenstruktur | 圈层结构 | 地球内部按组成或物理性质分为不同层次的结构。 | 复数：Schalenstrukturen |
+| die chemische Differentiation | 化学分异 | 早期地球内部不同物质发生分离、形成组成不同圈层的过程。 | 通常无复数 |
+| die Gesteinsschmelze | 岩石熔体 | 岩石受热熔融后形成的液态物质，可在冷却后结晶。 | 复数：Gesteinsschmelzen |
+| das Nickel | 镍 | 地核的重要金属组分之一。 | 元素名，通常无复数；符号：Ni |
+| das Aluminium | 铝 | 大陆地壳中较丰富的金属元素，参与长石等矿物的组成。 | 元素名，通常无复数；符号：Al |
+| die kontinentale Kruste | 大陆地壳 | 构成大陆主体的地壳，通常比洋壳厚、平均密度较低。 | 通常单数 |
+| die ozeanische Kruste | 大洋地壳 | 构成洋底的较薄地壳，主要岩性包括玄武岩和辉长岩。 | 通常单数 |
+| der Granodiorit | 花岗闪长岩 | 组成介于花岗岩与闪长岩之间的深成火成岩。 | 复数：Granodiorite |
+| der Gabbro | 辉长岩 | 在地下较缓慢冷却形成的深色、较粗粒火成岩，是洋壳的重要组成。 | 复数：Gabbros |
+| plutonisch | 深成的 | 岩浆在地下较深处冷却结晶形成的。 | 形容词 |
+| effusiv | 喷出的 | 岩浆到达地表后以熔岩形式流出并冷却形成的。 | 形容词 |
+| der mittelozeanische Rücken | 大洋中脊 | 海洋板块分离、新洋壳不断形成的海底山脉系统。 | 复数：mittelozeanische Rücken |
+| die Subduktion | 俯冲 | 一个岩石圈板块向另一板块下方下沉、进入地幔的过程。 | 复数：Subduktionen |
+| die Lithosphäre | 岩石圈 | 由地壳和最上部刚性地幔构成的地球外层，分割为多个板块。 | 通常单数 |
+| der Lithosphärenmantel | 岩石圈地幔 | 位于地壳以下、属于刚性岩石圈的最上部地幔。 | 通常单数 |
+| der Erdmantel | 地幔 | 地壳与地核之间的主要由硅酸盐岩石组成的圈层。 | 通常单数 |
+| der obere Mantel | 上地幔 | 地幔较浅的部分，包含岩石圈地幔、软流圈及过渡带等区域。 | 通常单数 |
+| der untere Mantel | 下地幔 | 位于地幔过渡带之下、延伸至核幔边界的地幔部分。 | 通常单数 |
+| die Mohorovičić-Diskontinuität | 莫霍面 | 地壳与地幔之间以地震波速度变化识别的边界。 | 通常单数；简称：Moho；不是岩石圈底界 |
+| die Asthenosphäre | 软流圈 | 上地幔中相对易发生长期塑性流动的区域，整体主要仍是固态。 | 通常单数 |
+| die Lithosphärenplatte | 岩石圈板块 | 由刚性岩石圈构成、相对其他板块运动的构造单元。 | 复数：Lithosphärenplatten |
+| die Mantelkonvektion | 地幔对流 | 地幔物质在长时间尺度上发生的缓慢流动及热量输送。 | 通常无复数 |
+| die Mantelübergangszone | 地幔过渡带 | 上、下地幔之间以矿物相变和性质变化为特征的区域。 | 通常单数 |
+| der Peridotit | 橄榄岩 | 富含橄榄石等矿物的超镁铁质岩石，是上地幔的重要岩性。 | 复数：Peridotite |
+| mafisch | 镁铁质的 | 富含镁、铁相关暗色矿物的岩石或矿物性质。 | 形容词 |
+| ultramafisch | 超镁铁质的 | 镁铁质矿物比例很高、二氧化硅含量较低的岩石性质。 | 形容词 |
+| die D″-Schicht | D 双撇层 | 核幔边界上方、物理性质较复杂的最底部地幔边界层。 | 通常单数；读作：D-zwei-Strich-Schicht |
+| der Erdkern | 地核 | 地球内部以铁为主的金属圈层，分为外核和内核。 | 通常单数 |
+| der äußere Kern | 外核 | 地核中处于液态的部分，其导电流体运动参与地磁场产生。 | 通常单数 |
+| der innere Kern | 内核 | 地核中因高压而保持固态的中心部分。 | 通常单数 |
+| die seismische Welle | 地震波 | 在地球内部或表面传播的弹性扰动，可用于推断内部结构。 | 复数：seismische Wellen |
+| die Laufzeit | 传播时间 | 波从震源等起点传播到观测点所需的时间。 | 复数：Laufzeiten |
+| der Geodynamo | 地磁发电机 | 外核导电流体运动维持地球主磁场的机制。 | 通常单数 |
+| die geomagnetische Exkursion | 地磁漂移事件 | 地磁场方向显著偏离通常状态、随后恢复的短期事件。 | 复数：geomagnetische Exkursionen |
+| die Polumkehr | 磁极反转 | 地球主磁场极性发生反转的过程，其发生时间并不规则。 | 复数：Polumkehrungen；讲义也用 Polsprung |
+| die Restwärme | 残余热 | 地球形成和早期分异等过程留下、尚未完全散失的内部热量。 | 通常无复数 |
+| die Wärmequelle | 热源 | 产生或提供热量的过程或区域，地球内部包括放射性衰变等来源。 | 复数：Wärmequellen |
+| das Temperaturprofil | 温度剖面 | 温度随深度或沿某路径变化的分布。 | 复数：Temperaturprofile |
+| das Gigapascal | 吉帕斯卡 | 表示地球内部高压等条件的压力单位。 | 单位名；符号：GPa；1 GPa = 10⁹ Pa |
+| die plastische Verformung | 塑性变形 | 受力后发生、卸载后不能完全恢复的形状改变。 | 复数：plastische Verformungen |
+| duktil | 延性的 | 在破裂前能够发生较大塑性变形的。 | 形容词 |
+| viskos | 黏性的 | 流动时具有内部阻力的，本讲用于描述地幔物质的长期力学行为。 | 形容词 |
+| der Granat | 石榴子石 | 一组硅酸盐矿物，部分成员是地幔及变质岩的重要组分。 | 复数：Granate |
+| der Spinell | 尖晶石 | 一类氧化物矿物的代表，也是部分上地幔岩石的矿物组分。 | 复数：Spinelle |
+| der Olivin | 橄榄石 | 富含镁和铁的岛状硅酸盐矿物，是上地幔的重要组分。 | 复数：Olivine |
+| die Geochronologie | 地质年代学 | 研究地质事件的时间、年龄和持续时间的学科。 | 通常单数 |
+| die Chronostratigraphie | 年代地层学 | 按形成时间对岩层进行划分、对比和排序的地层学领域。 | 通常单数 |
+| die Erdgeschichte | 地球历史 | 地球形成以来地质环境及生命等的演变过程。 | 通常单数 |
+| die Gebirgsbildung | 造山作用 | 地壳变形、隆升等过程共同形成山脉的地质作用。 | 复数：Gebirgsbildungen |
+| der Meteoriteneinschlag | 陨石撞击 | 陨石等天体撞击地表的事件，可留下撞击构造及沉积证据。 | 复数：Meteoriteneinschläge |
+| der Aufschluss | 露头 | 岩层或岩石在地表天然出露或被人工揭露的位置。 | 复数：Aufschlüsse |
+| die Stratigraphie | 地层学 | 研究岩层及其先后顺序、划分和对比关系的学科。 | 通常单数 |
+| die stratigraphische Abfolge | 地层序列 | 岩层按形成或叠置关系构成的先后次序。 | 复数：stratigraphische Abfolgen |
+| das Prinzip der ursprünglichen Horizontalität | 原始水平性原理 | 沉积层形成时通常近似水平，后来的明显倾斜或褶皱可反映后期变形。 | 固定原理名称；讲义表述：Prinzip der ursprünglich horizontalen Ablagerung |
+| das Prinzip der Lagerungsfolge | 地层叠覆原理 | 未倒转、未受扰动的沉积序列中，下层通常比上层形成得早。 | 固定原理名称 |
+| die Sedimentschicht | 沉积层 | 在一次或一段沉积过程中形成、具有一定界限的沉积物或沉积岩层。 | 复数：Sedimentschichten |
+| die Faltung | 褶皱作用 | 岩层受力后发生弯曲的构造变形过程。 | 复数：Faltungen |
+| die Fazies | 相；沉积相 | 反映形成环境的岩石及古生物等特征组合。 | 单复数同形：Fazies |
+| der Ablagerungsraum | 沉积环境空间 | 沉积物形成和堆积的区域，其条件影响沉积特征。 | 复数：Ablagerungsräume |
+| die Ablagerungsgeschwindigkeit | 沉积速率 | 单位时间内沉积物累积的厚度或数量。 | 复数：Ablagerungsgeschwindigkeiten |
+| äolisch | 风成的 | 由风搬运或堆积形成的。 | 形容词 |
+| das relative Alter | 相对年龄 | 只确定先后关系、不直接给出数值年代的年龄判断。 | 复数：relative Alter |
+| die absolute Altersdatierung | 绝对年龄测定 | 估计地质事件或样品的数值年龄及其误差的定年方法。 | 复数：absolute Altersdatierungen |
+| die Biostratigraphie | 生物地层学 | 利用化石分布及其演替顺序划分和对比地层。 | 通常单数 |
+| das Prinzip der Faunenabfolge | 动物群演替原理 | 不同时代的化石群具有一定先后顺序，可用于地层对比。 | 固定原理名称 |
+| das Fossil | 化石 | 保存在地质记录中的过去生物遗体、遗迹或活动证据。 | 复数：Fossilien |
+| das Körperfossil | 实体化石 | 由生物身体部分保存或转化形成的化石。 | 复数：Körperfossilien |
+| das Spurenfossil | 遗迹化石 | 反映生物活动的地质记录，如足迹、洞穴或粪化石。 | 复数：Spurenfossilien |
+| die Paläontologie | 古生物学 | 研究地质历史中的生物及其演化和环境关系的学科。 | 通常单数 |
+| der Stromatolith | 叠层石 | 由微生物活动促进沉积捕获或矿物沉淀形成的层状构造。 | 复数：Stromatolithe |
+| die Lithostratigraphie | 岩石地层学 | 依据岩石特征及其组合划分和对比地层。 | 通常单数 |
+| die Magnetostratigraphie | 磁性地层学 | 利用岩层记录的古地磁方向或极性变化进行地层划分与对比。 | 通常单数 |
+| die Klimatostratigraphie | 气候地层学 | 依据地质记录中的气候变化特征划分和对比地层。 | 通常单数 |
+| die Thermolumineszenz | 热释光 | 矿物受热释放此前累积的俘获电荷能量并发光的现象，可用于定年。 | 通常单数；缩写：TL |
+| die optisch stimulierte Lumineszenz | 光释光 | 用光激发矿物中俘获电荷产生发光信号，可用于估算沉积埋藏时间。 | 通常单数；缩写：OSL |
+| die Dendrochronologie | 树轮年代学 | 通过树木年轮序列的对应关系进行定年和环境重建的方法。 | 通常单数 |
+| die Warvenchronologie | 纹泥年代学 | 利用沉积物年度层理的计数和对比建立年代的方法。 | 通常单数 |
+| die radiometrische Datierung | 放射性定年 | 利用放射性核素及衰变产物的比例等估算年龄的方法。 | 复数：radiometrische Datierungen |
+| das Mutterisotop | 母同位素 | 放射性定年中发生衰变的原始同位素。 | 复数：Mutterisotope |
+| das Tochterisotop | 子同位素 | 由母同位素衰变生成、可参与年龄估算的同位素。 | 复数：Tochterisotope |
+| die Uran-Blei-Datierung | 铀铅定年 | 利用铀同位素衰变为铅及其同位素关系估算矿物年龄的方法。 | 通常单数；缩写：U-Pb-Datierung |
+| die Kalium-Argon-Datierung | 钾氩定年 | 利用钾-40 衰变形成的氩-40 与钾的关系进行定年。 | 通常单数；缩写：K-Ar-Datierung |
+| die geologische Zeitskala | 地质年代表 | 将地球历史按层级划分、并与地层和数值年代联系起来的时间框架。 | 通常单数 |
+| der Äon | 宙 | 地质年代划分中的高级时间单位，其下可划分代。 | 复数：Äonen |
+| das Äonothem | 宇 | 与一个地质宙相对应、在该时间范围内形成的岩层总称。 | 复数：Äonotheme；对应时间单位：Äon |
+| die Ära | 代 | 宙之下的地质时间单位，如古生代、中生代和新生代。 | 复数：Ären |
+| das Ärathem | 界 | 与一个地质代相对应、在该时间范围内形成的岩层总称。 | 复数：Äratheme；对应时间单位：Ära |
+| die Serie | 统 | 与一个地质世相对应、在该时间范围内形成的岩层单位。 | 复数：Serien；对应时间单位：Epoche |
+| die Stufe | 阶 | 统之下的年代地层单位，与一个地质期相对应的岩层。 | 复数：Stufen |
+| das Präkambrium | 前寒武纪 | 寒武纪以前漫长地球历史的统称，包括冥古宙、太古宙和元古宙。 | 地质年代专名，无复数 |
+| das Hadaikum | 冥古宙 | 地球形成初期的地质时间单元。 | 地质年代专名，无复数；也写 Hadeikum |
+| das Archaikum | 太古宙 | 冥古宙之后、元古宙之前的地质宙，与早期地壳及生命记录有关。 | 地质年代专名，无复数 |
+| das Proterozoikum | 元古宙 | 太古宙之后、显生宙之前的地质宙，经历大气氧化和生命复杂化等变化。 | 地质年代专名，无复数 |
+| das Phanerozoikum | 显生宙 | 包括古生代、中生代和新生代的地质宙，具有丰富的可见生物化石记录。 | 地质年代专名，无复数 |
+| das Paläozoikum | 古生代 | 显生宙的第一个代，从寒武纪延续至二叠纪末。 | 地质年代专名，无复数 |
+| das Mesozoikum | 中生代 | 由三叠纪、侏罗纪和白垩纪组成的地质代。 | 地质年代专名，无复数 |
+| das Känozoikum | 新生代 | 白垩纪末之后延续至今的地质代，包括古近纪、新近纪和第四纪。 | 地质年代专名，无复数 |
+| das Kambrium | 寒武纪 | 古生代的第一个纪，与早期动物类群快速多样化密切相关。 | 地质年代专名，无复数 |
+| das Ordovizium | 奥陶纪 | 寒武纪之后、志留纪之前的地质纪。 | 地质年代专名，无复数 |
+| das Silur | 志留纪 | 奥陶纪之后、泥盆纪之前的地质纪。 | 地质年代专名，无复数 |
+| das Devon | 泥盆纪 | 志留纪之后、石炭纪之前的地质纪。 | 地质年代专名，无复数 |
+| das Karbon | 石炭纪 | 泥盆纪之后、二叠纪之前的地质纪，以广泛煤系沉积记录等著称。 | 地质年代专名，无复数 |
+| das Perm | 二叠纪 | 古生代的最后一个纪，末期发生重大生物灭绝事件。 | 地质年代专名，无复数 |
+| die Trias | 三叠纪 | 中生代的第一个纪，位于二叠纪与侏罗纪之间。 | 地质年代专名，无复数 |
+| der Jura | 侏罗纪 | 三叠纪之后、白垩纪之前的地质纪。 | 地质年代专名，无复数 |
+| die Kreide | 白垩纪 | 中生代的最后一个纪，末期发生重大生物灭绝事件。 | 地质年代专名，此义无复数 |
+| das Paläogen | 古近纪 | 新生代的第一个纪，包括古新世、始新世和渐新世。 | 地质年代专名，无复数 |
+| das Neogen | 新近纪 | 古近纪之后、第四纪之前的地质纪，包括中新世和上新世。 | 地质年代专名，无复数 |
+| das Quartär | 第四纪 | 新生代延续至今的地质纪，包括更新世和全新世。 | 地质年代专名，无复数 |
+| das Paläozän | 古新世 | 古近纪的第一个世，位于白垩纪末之后。 | 地质年代专名，无复数 |
+| das Eozän | 始新世 | 古新世之后、渐新世之前的地质世。 | 地质年代专名，无复数 |
+| das Oligozän | 渐新世 | 古近纪的最后一个世，位于始新世与中新世之间。 | 地质年代专名，无复数 |
+| das Miozän | 中新世 | 新近纪的第一个世，位于渐新世与上新世之间。 | 地质年代专名，无复数 |
+| das Pliozän | 上新世 | 新近纪的最后一个世，位于中新世与更新世之间。 | 地质年代专名，无复数 |
+| das Pleistozän | 更新世 | 第四纪的较早一世，以多次冰期与间冰期交替为重要特征。 | 地质年代专名，无复数 |
+| das Holozän | 全新世 | 更新世之后延续至今的地质世。 | 地质年代专名，无复数 |
+| das Tertiär | 第三纪 | 历史上对古近纪和新近纪合称的名称。 | 历史地质年代称谓，无复数 |
+| die kambrische Explosion | 寒武纪生命大爆发 | 寒武纪早期动物类群及其形态在地质记录中快速多样化的过程。 | 通常单数 |
+| das Massenaussterben | 大规模灭绝 | 地质上较短时间内多类生物广泛消失的事件。 | 单复数同形：Massenaussterben |
+| der Superkontinent | 超级大陆 | 多个大陆块体汇聚形成的巨大大陆集合。 | 复数：Superkontinente |
+| Pangäa | 泛大陆 | 晚古生代形成、随后逐渐裂解的超级大陆。 | 地质专名；也写 Pangaea |
+| der Flutbasalt | 溢流玄武岩 | 大规模熔岩喷溢形成、可覆盖广阔地区的玄武岩。 | 复数：Flutbasalte |
+| der Sandstein | 砂岩 | 由砂级颗粒固结形成的沉积岩。 | 复数：Sandsteine |
+| der Tonstein | 黏土岩 | 以黏土级颗粒为主、经固结形成的细粒沉积岩。 | 复数：Tonsteine |
+| das Konglomerat | 砾岩 | 含较多磨圆砾石、经胶结形成的沉积岩。 | 复数：Konglomerate |
+| der Phyllit | 千枚岩 | 具有细粒片状矿物及丝绢光泽的低级变质岩。 | 复数：Phyllite |
+| der Kalkstein | 石灰岩 | 以碳酸钙矿物为主要组分的沉积岩。 | 复数：Kalksteine |
+| die Tephra | 火山碎屑物 | 火山喷发抛出的碎屑物质总称，可形成可对比的沉积层。 | 物质集合名词，通常无复数 |
+| korrelieren | 对比；建立对应 | 利用相同化石组合等证据，将不同地点的地层在时间上联系起来。 | 动词；korreliert – korrelierte – hat korreliert |
+| subduzieren | 俯冲 | 岩石圈板块向另一板块下方运动并进入地幔。 | 动词；subduziert – subduzierte – ist subduziert |
+
+# 水循环、水量平衡与水资源
+
+| 单词 | 中文 | 解释 | 词形与用法 |
+| --- | --- | --- | --- |
+| der Kreislauf | 循环 | 物质通过多个储库或状态转化后，在系统中反复交换的过程。 | 复数：Kreisläufe |
+| der Stofffluss | 物质通量 | 单位时间内在储库、区域或系统边界之间转移的物质量。 | 复数：Stoffflüsse；单位如 kg/Jahr |
+| der geochemische Kreislauf | 地球化学循环 | 化学元素及其化合物在地球各圈层间迁移和转化的过程。 | 复数：geochemische Kreisläufe |
+| der Stickstoffkreislauf | 氮循环 | 氮在环境储库和生物之间经历迁移及化学转化的循环。 | 通常单数 |
+| der Phosphatkreislauf | 磷酸盐循环 | 磷以磷酸盐等形式在岩石、土壤、水体和生物之间的迁移循环。 | 通常单数 |
+| der Schwefelkreislauf | 硫循环 | 硫在岩石、水体、大气和生物等之间迁移并改变化学形态的过程。 | 通常单数 |
+| die Wärmekraftmaschine | 热机 | 将热能部分转化为机械功的系统，本讲用来类比大气驱动水输送的作用。 | 复数：Wärmekraftmaschinen |
+| die Hydrosphäre | 水圈 | 地球上各种水体和水储库构成的整体。 | 通常单数 |
+| die Biosphäre | 生物圈 | 地球上生命存在及其活动所涉及的整体领域。 | 通常单数 |
+| die Kissenlava | 枕状熔岩 | 熔岩在水下快速冷却形成的枕状岩体，可作为水下喷发的证据。 | 复数：Kissenlaven |
+| der Komet | 彗星 | 含冰及尘埃等物质、绕太阳运动的小天体。 | 复数：Kometen |
+| der Asteroid | 小行星 | 绕太阳运行、以岩石或金属等为主的小天体。 | 复数：Asteroiden |
+| der Meteorit | 陨石 | 穿过大气后到达地表的天然天体碎块。 | 复数：Meteoriten |
+| das Protium | 氕 | 原子核仅有一个质子、没有中子的氢同位素。 | 同位素名，通常无复数；符号：¹H |
+| das Deuterium | 氘 | 原子核有一个质子和一个中子的氢同位素。 | 同位素名，通常无复数；符号：²H，也写 D |
+| der physikalische Kreislauf | 物理循环 | 主要通过位置和物态变化实现物质交换的循环，本讲以水循环为例。 | 复数：physikalische Kreisläufe |
+| der kleine Wasserkreislauf | 水的小循环 | 水在海洋上空或陆地局部蒸发、凝结并降落回原区域的循环。 | 复数：kleine Wasserkreisläufe |
+| der große Wasserkreislauf | 水的大循环 | 连接海洋、大气和陆地，包含海陆水汽输送及陆地径流返回海洋的循环。 | 复数：große Wasserkreisläufe |
+| die Evaporation | 蒸发 | 水从水面、土壤及湿润表面等转变为水汽的过程。 | 通常无复数；本讲与植物 Transpiration 区分 |
+| die Evapotranspiration | 蒸散发 | 蒸发与植物蒸腾合计的水分向大气输送过程。 | 通常无复数；缩写：ET |
+| die atmosphärische Zirkulation | 大气环流 | 大气中有组织的空气运动，参与热量和水汽的区域输送。 | 复数：atmosphärische Zirkulationen |
+| der Feuchtetransport | 水汽输送 | 水分随大气运动在不同地区之间转移的过程。 | 通常无复数 |
+| der Zwischenabfluss | 壤中流 | 入渗水在较浅土层中沿侧向流动并汇入河道的过程或水量。 | 通常单数；英文：Interflow |
+| das Grundwasser | 地下水 | 地表以下饱和带中充满岩土孔隙或裂隙的水。 | 物质名，通常无复数 |
+| die Grundwasserneubildung | 地下水补给形成 | 水到达地下饱和带、补充地下水储量的过程。 | 通常无复数 |
+| die Quelle | 泉 | 地下水自然出露并流到地表的位置。 | 复数：Quellen |
+| das Bodenwasser | 土壤水 | 储存在土壤孔隙中的水，是植物供水和陆面水分交换的重要来源。 | 物质名，通常无复数 |
+| der Wasserhaushalt | 水文收支过程 | 某区域水的输入、输出、储存和交换等过程的整体。 | 通常单数 |
+| die Wasserbilanz | 水量平衡 | 在规定边界和时间内，对水的输入、输出和储量变化进行核算。 | 复数：Wasserbilanzen |
+| die Wasserhaushaltsgleichung | 水量平衡方程 | 将降水、径流、蒸散发及储量变化联系起来的守恒关系。 | 复数：Wasserhaushaltsgleichungen；忽略侧向外部输入时：P = R + ET + ΔS |
+| der Speicher | 储库 | 在一定边界内暂时容纳水或其他物质的系统部分。 | 复数：Speicher |
+| die Speicheränderung | 储量变化 | 某一时段结束与开始时储存量的差值。 | 复数：Speicheränderungen；符号：ΔS；以增加为正时须保持方程符号一致 |
+| der Zufluss | 流入量 | 通过某边界进入区域或储库的水量或流量。 | 复数：Zuflüsse |
+| das Einzugsgebiet | 流域；集水区 | 降水等最终汇向同一出口或水体的区域。 | 复数：Einzugsgebiete |
+| die Wasserscheide | 分水岭 | 区分水流流向不同流域的边界。 | 复数：Wasserscheiden |
+| die Sättigung | 饱和 | 本讲指土壤孔隙被水充满的状态，影响继续入渗与径流形成。 | 通常单数 |
+| die Landbedeckung | 土地覆盖 | 地表被植被、水体、建筑等覆盖的实际状况。 | 复数：Landbedeckungen |
+| die Landnutzung | 土地利用 | 人类使用和管理土地的方式，会改变蒸散发、入渗和径流。 | 复数：Landnutzungen |
+| die Versiegelung | 地表封闭硬化 | 以道路、建筑等覆盖土壤，限制地表水向地下入渗的过程。 | 复数：Versiegelungen |
+| die Bodenverdichtung | 土壤压实 | 土壤受压后孔隙减少、结构趋于紧密的过程，可能降低入渗能力。 | 复数：Bodenverdichtungen |
+| der Wasserspeicher | 水储库 | 能够暂时或长期储存水的系统，如冰川、地下水和湖泊。 | 复数：Wasserspeicher |
+| das Wasservolumen | 水体积 | 某储库或区域中水所占的体积。 | 复数：Wasservolumina；单位如 m³、km³ |
+| die Verweildauer | 停留时间 | 水等物质在某储库中停留的特征时间。 | 通常单数；同义词：Verweilzeit；近似稳态时：τ ≈ 储量 / 流出通量 |
+| die Umsatzrate | 周转速率 | 单位时间内储库物质被转移或更新的数量。 | 复数：Umsatzraten |
+| der Gletscher | 冰川 | 由积雪转化形成、在重力作用下缓慢流动的多年冰体。 | 复数：Gletscher |
+| die Eiskappe | 冰帽 | 覆盖一定陆地区域、冰流向外扩展的冰体。 | 复数：Eiskappen |
+| das Oberflächengewässer | 地表水体 | 存在于地表的河流、湖泊等水体。 | 复数：Oberflächengewässer |
+| der Grundwasserleiter | 含水层 | 能够储存并传导地下水的岩土层。 | 复数：Grundwasserleiter |
+| die Schneedürre | 雪旱 | 某区域积雪水储量低于通常水平的状况。 | 复数：Schneedürren |
+| die hydrologische Dürre | 水文干旱 | 河川径流、湖库或地下水等持续低于通常水平的状况。 | 复数：hydrologische Dürren |
+| das Niedrigwasser | 低水位；枯水 | 河流等水位或流量明显偏低的状态。 | 通常单数 |
+| der Wasserstand | 水位 | 水面相对指定基准的高度。 | 复数：Wasserstände |
+| der Wasserverbrauch | 用水量；耗水量 | 为生活或生产使用、消耗的水量，须按统计口径判断是否包括回流水。 | 通常单数 |
+| das Trinkwasser | 饮用水 | 符合相应用途质量要求、供人饮用等生活用途的水。 | 物质名，通常无复数 |
+| das blaue Wasser | 蓝水 | 地表和地下的淡水资源，如河流、湖泊和含水层中的水。 | 概念用语，通常无复数 |
+| das grüne Wasser | 绿水 | 来自降水、储存在土壤等处并参与植被和地表蒸散的水。 | 概念用语，通常无复数 |
+| das graue Wasser | 灰水足迹用水量 | 按给定水质标准，将污染负荷稀释至允许水平所需的理论淡水量。 | 概念用语，通常无复数；本讲不是指生活杂排水 |
+| die Wasserqualität | 水质 | 水的物理、化学及生物等特征对特定用途的适合程度。 | 复数：Wasserqualitäten |
+| die Wasserknappheit | 水资源短缺 | 可获得且质量适用的水不足以满足有关需求的状况。 | 通常无复数 |
+| die Nahrungsmittelproduktion | 食物生产 | 生产植物性或动物性食物的活动，涉及蓝水和绿水等投入。 | 通常无复数 |
+| das Düngemittel | 肥料 | 为植物或土壤提供养分的物质，其流失可能影响水质。 | 复数：Düngemittel |
+| der Wasserfußabdruck | 水足迹 | 与消费或生产有关的直接和间接用水及水质影响指标体系。 | 复数：Wasserfußabdrücke；可区分蓝、绿、灰水组成 |
+| versickern | 下渗 | 水从地表进入土壤或岩石孔隙并向下移动。 | 动词；versickert – versickerte – ist versickert |
+| perkolieren | 渗滤；向下渗流 | 水穿过土壤或岩层孔隙继续向深部移动。 | 不及物动词；perkoliert – perkolierte – ist perkoliert |
+| verdünnen | 稀释 | 增加溶剂或低浓度介质，使某种成分的浓度降低。 | 动词；verdünnt – verdünnte – hat verdünnt |
+
+# 生物地球化学循环与碳循环
+
+| 单词 | 中文 | 解释 | 词形与用法 |
+| --- | --- | --- | --- |
+| der biogeochemische Stoffkreislauf | 生物地球化学循环 | 元素及化合物通过生物活动和物理化学过程，在生物与非生物储库之间迁移和转化。 | 复数：biogeochemische Stoffkreisläufe；讲义标题用 biochemische Stoffkreisläufe |
+| der Nährstoffkreislauf | 养分循环 | 生物所需元素在吸收、利用、分解及环境储存之间反复转移的过程。 | 复数：Nährstoffkreisläufe |
+| der Nährstoff | 养分；营养元素 | 生物生长和代谢所需的化学元素或物质。 | 复数：Nährstoffe |
+| das Nährstoffverhältnis | 营养元素比 | 不同营养元素含量之间的比例，用于比较生物组成和养分限制。 | 复数：Nährstoffverhältnisse；本讲 C:N:P = 106:16:1 是常用海洋浮游生物参考摩尔比，并非所有生物的固定组成 |
+| der Kohlenstoffkreislauf | 碳循环 | 碳在岩石、水体、大气、土壤和生物等之间迁移并改变化学形态的过程。 | 通常单数 |
+| die Kohlenstoffverbindung | 碳化合物 | 含碳元素的化合物，包括有机和无机形式。 | 复数：Kohlenstoffverbindungen |
+| gediegen | 自然单质状态的 | 元素在自然界以未与其他元素化合的形式存在的。 | 形容词；本讲例子：Diamant、Graphit |
+| das Spurengas | 痕量气体 | 在气体混合物中含量较低，但可具有重要化学或气候作用的组分。 | 复数：Spurengase |
+| der anorganische Kohlenstoff | 无机碳 | 存在于二氧化碳、碳酸氢根、碳酸盐等无机物中的碳。 | 物质类别名，通常无复数 |
+| der organische Kohlenstoff | 有机碳 | 存在于生物物质、土壤有机质及多种烃类等有机化合物中的碳。 | 物质类别名，通常无复数 |
+| die Oxidationszahl | 氧化数 | 按形式化电子分配规则赋予原子的数值，用于描述氧化还原。 | 复数：Oxidationszahlen；CH₄ 中碳为 −4，CO₂ 中碳为 +4，不等于分子的净电荷 |
+| der Kohlenwasserstoff | 碳氢化合物；烃 | 仅由碳和氢构成的化合物，是石油和天然气的重要组成。 | 复数：Kohlenwasserstoffe |
+| das Kohlenhydrat | 碳水化合物 | 包括糖和多糖等的有机物类别，具有储能或结构等作用。 | 复数：Kohlenhydrate |
+| die Kohle | 煤 | 植物等有机物经过埋藏和煤化形成的富碳固体物质。 | 物质义通常无复数 |
+| das Erdöl | 石油 | 主要由多种烃组成、经有机质地质演化形成的液态混合物。 | 物质名，通常无复数 |
+| das Erdgas | 天然气 | 主要赋存在地下、通常以甲烷为主要成分的可燃气体混合物。 | 物质名，通常无复数 |
+| der fossile Brennstoff | 化石燃料 | 由古代有机质经过长期地质过程形成、可燃烧利用的能源物质。 | 复数：fossile Brennstoffe |
+| der Kohlenstoffspeicher | 碳储库 | 在某一时间容纳一定数量碳的系统部分。 | 复数：Kohlenstoffspeicher |
+| die Kohlenstoffsenke | 碳汇 | 在规定时间内吸收的碳多于释放的碳的过程或系统。 | 复数：Kohlenstoffsenken |
+| die Kohlenstoffquelle | 碳源 | 在规定时间内释放的碳多于吸收的碳的过程或系统。 | 复数：Kohlenstoffquellen |
+| die Flussrate | 通量速率 | 单位时间内由一个储库转移至另一储库的物质量。 | 复数：Flussraten；碳循环常用 Gt C/Jahr |
+| die Speicherkapazität | 储存容量 | 系统在规定条件下能够容纳物质的能力或限度。 | 复数：Speicherkapazitäten |
+| das Kerogen | 干酪根 | 沉积岩中不溶于常用有机溶剂的复杂有机质，可在热成熟中生成油气。 | 物质名，通常无复数 |
+| der Ölschiefer | 油页岩 | 富含有机质、可通过加热等处理获得油类的细粒沉积岩。 | 复数：Ölschiefer |
+| das Gashydrat | 气体水合物 | 气体分子被包裹在水分子晶体笼状结构中的固体物质。 | 复数：Gashydrate；含甲烷时称 Methanhydrat |
+| das Karbonatgestein | 碳酸盐岩 | 以碳酸盐矿物为主要组分的岩石，如石灰岩和白云岩。 | 复数：Karbonatgesteine；讲义也写 Carbonatgestein |
+| die Pedosphäre | 土壤圈 | 地表土壤及其形成的整体圈层，连接岩石、水、空气和生物。 | 通常单数 |
+| der Torf | 泥炭 | 植物残体在湿润、缺氧环境中未完全分解而积累形成的有机物。 | 物质义通常无复数 |
+| der Oberboden | 表层土壤 | 土壤较上部的层位，常是有机质积累和生物活动较集中的部分。 | 复数：Oberböden |
+| der Kohlenstoffgehalt | 碳含量 | 样品或介质中碳的数量相对其总量的比例。 | 复数：Kohlenstoffgehalte；须明确质量比等口径 |
+| der organische Boden | 有机土 | 有机质含量很高、常与湿地及泥炭积累有关的土壤。 | 复数：organische Böden |
+| der Riffkalk | 礁灰岩 | 以造礁生物及其碳酸盐骨骼等形成的石灰岩。 | 复数：Riffkalke |
+| die Gigatonne | 吉吨；十亿吨 | 表示全球碳储量或排放等大质量的单位。 | 复数：Gigatonnen；符号：Gt；1 Gt = 10⁹ t |
+| die Kohlenstoffmasse | 碳质量 | 某物质或储库所含碳元素的质量，区别于包含氧质量的二氧化碳总质量。 | 通常单数；1 t C 对应约 3.667 t CO₂ |
+| der Gesteinskreislauf | 岩石循环 | 岩石在风化、沉积、成岩、变质和熔融等过程中相互转化的整体。 | 通常单数 |
+| die Diagenese | 成岩作用 | 沉积物在压实、胶结等过程中转变为沉积岩的作用。 | 通常无复数 |
+| die Metamorphose | 变质作用 | 岩石在温压或流体等条件变化下，主要在固态中改变矿物及结构的过程。 | 复数：Metamorphosen |
+| die Anatexis | 重熔作用 | 先存岩石在地壳等环境中发生部分或较完全熔融的过程。 | 通常无复数 |
+| der gelöste anorganische Kohlenstoff | 溶解无机碳 | 水中溶解的二氧化碳、碳酸氢根和碳酸根等无机碳形式的总量。 | 通常无复数；缩写：DIC，Dissolved Inorganic Carbon |
+| der gelöste organische Kohlenstoff | 溶解有机碳 | 按规定过滤口径归入溶解相的有机物中所含的碳。 | 通常无复数；缩写：DOC，Dissolved Organic Carbon |
+| der partikuläre organische Kohlenstoff | 颗粒有机碳 | 以悬浮或沉降颗粒形式存在的有机物中所含的碳。 | 通常无复数；缩写：POC，Particulate Organic Carbon |
+| das Karbonat-Ion | 碳酸根离子 | 碳酸体系中带两个负电荷的离子，参与水体酸碱平衡和碳酸盐形成。 | 复数：Karbonat-Ionen；符号：CO₃²⁻ |
+| die Gleichgewichtslage | 平衡状态位置 | 反应体系中各组分在给定条件下达到平衡时的相对组成。 | 复数：Gleichgewichtslagen |
+| der Partialdruck | 分压 | 气体混合物中某组分按其含量贡献的压力。 | 复数：Partialdrücke；二氧化碳分压：pCO₂ |
+| der Salzgehalt | 盐度；含盐量 | 水中溶解盐类的含量，影响气体溶解及碳酸体系。 | 复数：Salzgehalte |
+| die physikalische Kohlenstoffpumpe | 物理碳泵 | 通过气体溶解及海水下沉、环流等将碳向海洋内部输送的机制。 | 通常单数 |
+| die biologische Kohlenstoffpumpe | 生物碳泵 | 生物固定碳并通过颗粒下沉等将部分碳输送到深海的机制。 | 通常单数 |
+| die Diffusion | 扩散 | 粒子因随机运动形成的净输送，通常使浓度差趋于减小。 | 通常无复数 |
+| der Gasaustausch | 气体交换 | 气体通过水气界面等在不同介质之间转移的过程。 | 通常无复数 |
+| das Phytoplankton | 浮游植物 | 随水体运动、能够进行光合作用的微小生物群体。 | 集合名词，通常无复数 |
+| die Kalkalge | 钙化藻类 | 能够形成碳酸钙结构的藻类。 | 复数：Kalkalgen |
+| die Foraminifere | 有孔虫 | 通常具有外壳的单细胞真核生物，许多海洋种类形成碳酸钙壳。 | 复数：Foraminiferen；不属于藻类 |
+| autotroph | 自养的 | 能够利用无机碳形成自身有机物的。 | 形容词 |
+| heterotroph | 异养的 | 主要依靠已有有机物获得碳和能量来源的。 | 形容词 |
+| die Assimilation | 同化作用 | 生物吸收外来物质并将其转化为自身组成的过程，本讲主要涉及碳固定。 | 通常无复数 |
+| die Atmung | 呼吸作用 | 通过代谢释放有机物等所含能量的过程，有氧呼吸与氧消耗和二氧化碳释放相联系。 | 通常无复数；相关词 Respiration 已见前章 |
+| die Zersetzung | 分解作用 | 生物残体等有机物被微生物等分解为较简单物质的过程。 | 通常无复数 |
+| die Biomasse | 生物量 | 一定区域或系统内生物物质的总量，须明确干重、鲜重或碳量口径。 | 通常无复数 |
+| das Nahrungsnetz | 食物网 | 多个取食关系连接形成的网络，反映碳和能量在生物之间的转移。 | 复数：Nahrungsnetze |
+| der langfristige Kohlenstoffkreislauf | 长期碳循环 | 主要通过风化、沉积、埋藏、变质和火山活动等交换碳的地质尺度循环。 | 通常单数 |
+| der kurzfristige Kohlenstoffkreislauf | 短期碳循环 | 主要通过光合作用、呼吸、分解和海气交换等快速交换碳的循环。 | 通常单数 |
+| die Hebung | 抬升 | 岩体或地表相对升高的过程，可改变暴露岩石的风化条件。 | 复数：Hebungen |
+| die Vereisung | 冰川化；冰盖扩展 | 冰川或冰盖形成和扩大的过程。 | 复数：Vereisungen |
+| die Lagerstätte | 矿床；资源赋存体 | 有用矿物或能源物质在地下较集中赋存的天然地质体。 | 复数：Lagerstätten |
+| das Waldmoor | 森林沼泽 | 具有树木植被并可积累泥炭的湿地环境。 | 复数：Waldmoore |
+| das Flachmeer | 浅海 | 水深相对较浅的海域，沉积和生物活动可参与有机碳保存。 | 复数：Flachmeere |
+| das endorheische Becken | 内流盆地 | 地表水没有通向外海出口、主要在盆地内部汇集或蒸发的区域。 | 复数：endorheische Becken |
+| die Abscheidung | 析出；分离沉积 | 某种组分从流体中分离并形成固体等的过程。 | 复数：Abscheidungen |
+| anoxisch | 无氧的 | 缺乏游离氧的环境状态，可减缓某些有机质分解过程。 | 形容词 |
+| anaerob | 厌氧的 | 不依赖游离氧进行生命活动或代谢的。 | 形容词 |
+| die Milchsäuregärung | 乳酸发酵 | 不依赖氧、将糖等代谢为乳酸并获得能量的过程。 | 通常无复数 |
+| die große Sauerstoffkatastrophe | 大氧化事件 | 早期地球大气中氧含量显著上升、改变环境及生物生存条件的事件。 | 通常单数；也称 Große Oxidation |
+| die Weißfäule | 白腐 | 某些真菌能够分解木材木质素、使其颜色变浅的腐朽过程。 | 通常无复数 |
+| die Landnutzungsänderung | 土地利用变化 | 土地由一种用途或管理方式转向另一种的过程，可改变碳储量和排放。 | 复数：Landnutzungsänderungen |
+| die Brandrodung | 刀耕火种式焚垦 | 通过砍伐并焚烧植被清理土地的活动，可使植被碳快速释放。 | 复数：Brandrodungen |
+| die Entwaldung | 森林丧失 | 森林转为非森林土地用途的过程。 | 复数：Entwaldungen |
+| die Abholzung | 砍伐 | 移除树木的活动，其碳效应取决于后续利用和再生等条件。 | 复数：Abholzungen |
+| die Aufforstung | 造林 | 在原本非森林的土地上建立森林的活动。 | 复数：Aufforstungen |
+| die Wiederbewaldung | 森林恢复 | 在原有森林被移除或消失后，使森林重新形成的过程。 | 通常无复数 |
+| die Moorentwässerung | 泥炭地排水 | 降低湿地或泥炭地水位的活动，可促进泥炭氧化并释放碳。 | 复数：Moorentwässerungen |
+| der Torfbrand | 泥炭火灾 | 泥炭层发生燃烧的事件，可释放长期积累的碳。 | 复数：Torfbrände |
+| die Holzernte | 木材采收 | 砍伐并取出木材的林业活动，改变森林和木制品中的碳分配。 | 复数：Holzernten |
+| das Grünland | 草地用地 | 以草本植被为主、常用于放牧或割草的农业土地。 | 通常无复数 |
+| die Ackerfläche | 耕地 | 用于种植农作物并进行耕作的土地。 | 复数：Ackerflächen |
+| der LULUCF-Sektor | 土地利用、土地利用变化和林业 | 碳收支核算中汇总相关土地与林业活动的领域。 | 复数：LULUCF-Sektoren；缩写全称：Land Use, Land-Use Change and Forestry |
+| die Pufferwirkung | 缓冲作用 | 体系减弱外界扰动引起的酸碱或其他状态变化的能力。 | 复数：Pufferwirkungen |
+| die Durchmischung | 混合 | 不同位置的气体或水体成分被输送并趋向均匀的过程。 | 通常无复数 |
+| inert | 惰性的 | 在所讨论条件下较不容易发生化学反应的。 | 形容词 |
+| binden | 固定；结合 | 使碳进入生物物质、矿物或其他储存形式。 | 动词；bindet – band – hat gebunden |
+| freisetzen | 释放 | 使储存或结合的碳进入空气、水体等其他储库。 | 可分动词；setzt frei – setzte frei – hat freigesetzt |
+| abbauen | 分解 | 将复杂有机物等转变为较简单组分。 | 可分动词；baut ab – baute ab – hat abgebaut |
+| oxidieren | 氧化 | 物质失去电子或其原子氧化数升高的过程。 | 动词；oxidiert – oxidierte – hat oxidiert |
+| reduzieren | 还原 | 使物质获得电子或使有关原子的氧化数降低。 | 动词；reduziert – reduzierte – hat reduziert |
